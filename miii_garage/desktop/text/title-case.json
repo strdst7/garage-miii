@@ -1,0 +1,12 @@
+{
+  "id": "title-case",
+  "name": "Title Case",
+  "desc": "Convert text to Title Case",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "text",
+    "anim": "pulse"
+  },
+  "keywords": "title case case convert variable name title"
+}

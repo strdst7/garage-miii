@@ -1,0 +1,12 @@
+{
+  "id": "duration-calculator",
+  "name": "Duration Calculator",
+  "desc": "Add durations like 1h 30m + 2:20:00, convert to ISO 8601",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "clock",
+    "anim": "tick"
+  },
+  "keywords": "duration add time hours minutes iso duration pt1h"
+}

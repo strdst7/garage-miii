@@ -1,0 +1,12 @@
+{
+  "id": "slug-generator",
+  "name": "Slug Generator",
+  "desc": "Turn titles into clean URL slugs",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "text",
+    "anim": "pulse"
+  },
+  "keywords": "slug url permalink seo slugify"
+}

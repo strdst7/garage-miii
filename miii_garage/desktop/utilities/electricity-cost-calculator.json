@@ -1,0 +1,12 @@
+{
+  "id": "electricity-cost-calculator",
+  "name": "Electricity Cost Calculator",
+  "desc": "Running cost of a device per day, month and year",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "percent",
+    "anim": "pulse"
+  },
+  "keywords": "electricity cost power cost kwh energy cost watts appliance cost"
+}

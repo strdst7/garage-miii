@@ -1,0 +1,12 @@
+{
+  "id": "whitespace-visualizer",
+  "name": "Whitespace Visualizer",
+  "desc": "Reveal tabs, NBSPs and invisible characters",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "filter",
+    "anim": "squeeze"
+  },
+  "keywords": "whitespace invisible characters zero width nbsp tabs hidden characters"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "path-case",
+  "name": "path/case",
+  "desc": "Convert text to path/case",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "text",
+    "anim": "pulse"
+  },
+  "keywords": "path/case case convert variable name path"
+}

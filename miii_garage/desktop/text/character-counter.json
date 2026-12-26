@@ -1,0 +1,12 @@
+{
+  "id": "character-counter",
+  "name": "Character Counter",
+  "desc": "Characters with and without spaces, bytes",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "hash",
+    "anim": "pulse"
+  },
+  "keywords": "character count letters tweet length chars bytes"
+}

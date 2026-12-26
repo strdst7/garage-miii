@@ -1,0 +1,12 @@
+{
+  "id": "repeated-phrase-finder",
+  "name": "Repeated Phrase Finder",
+  "desc": "Phrases you used more than once",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "copy",
+    "anim": "bob"
+  },
+  "keywords": "repeated phrases n-grams duplicate sentences phrase frequency"
+}

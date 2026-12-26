@@ -1,0 +1,12 @@
+{
+  "id": "constant-case",
+  "name": "CONSTANT_CASE",
+  "desc": "Convert text to CONSTANT_CASE",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "text",
+    "anim": "pulse"
+  },
+  "keywords": "constant_case case convert variable name screamingSnake"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "emi-calculator",
+  "name": "EMI Calculator",
+  "desc": "Equated monthly installment for any loan",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "percent",
+    "anim": "pulse"
+  },
+  "keywords": "emi equated monthly installment loan emi home loan car loan"
+}

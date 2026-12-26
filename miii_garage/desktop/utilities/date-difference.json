@@ -1,0 +1,12 @@
+{
+  "id": "date-difference",
+  "name": "Date Difference",
+  "desc": "Days, weeks and business days between dates",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "clock",
+    "anim": "tick"
+  },
+  "keywords": "date difference days between age countdown business days add days"
+}

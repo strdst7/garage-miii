@@ -1,0 +1,12 @@
+{
+  "id": "trim-whitespace",
+  "name": "Trim Whitespace",
+  "desc": "Remove spaces at the start and end of every line",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "filter",
+    "anim": "squeeze"
+  },
+  "keywords": "trim whitespace leading spaces trailing spaces"
+}

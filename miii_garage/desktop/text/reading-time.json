@@ -1,0 +1,12 @@
+{
+  "id": "reading-time",
+  "name": "Reading Time",
+  "desc": "Estimate reading and speaking time",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "hash",
+    "anim": "pulse"
+  },
+  "keywords": "reading time speaking time minutes to read wpm"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "barcode-generator",
+  "name": "Barcode Generator",
+  "desc": "Code 128, EAN-13, UPC-A, EAN-8 and Code 39",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "barcode",
+    "anim": "bars"
+  },
+  "keywords": "barcode code 128 ean upc code 39 label"
+}

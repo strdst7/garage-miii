@@ -1,0 +1,12 @@
+{
+  "id": "fraction-calculator",
+  "name": "Fraction Calculator",
+  "desc": "Add, subtract, multiply and divide fractions",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "calc",
+    "anim": "pulse"
+  },
+  "keywords": "fraction fractions mixed number simplify"
+}

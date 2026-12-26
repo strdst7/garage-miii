@@ -1,0 +1,12 @@
+{
+  "id": "markdown-toc",
+  "name": "Markdown TOC Generator",
+  "desc": "Table of contents with GitHub-style anchors",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "grid",
+    "anim": "fade"
+  },
+  "keywords": "markdown toc table of contents readme toc anchors"
+}

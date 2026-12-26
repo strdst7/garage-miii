@@ -1,0 +1,12 @@
+{
+  "id": "markdown-preview",
+  "name": "Markdown Preview",
+  "desc": "Render a Markdown file full-width",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "eye",
+    "anim": "blink"
+  },
+  "keywords": "markdown preview render view md readme viewer"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "compound-interest",
+  "name": "Compound Interest",
+  "desc": "Growth with contributions, year by year",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "percent",
+    "anim": "pulse"
+  },
+  "keywords": "compound interest savings investment growth future value contributions",
+  "rank": 1
+}

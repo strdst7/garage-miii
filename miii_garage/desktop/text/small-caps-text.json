@@ -1,0 +1,12 @@
+{
+  "id": "small-caps-text",
+  "name": "Small Caps Text",
+  "desc": "sᴍᴀʟʟ ᴄᴀᴘs Unicode text",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "text",
+    "anim": "pulse"
+  },
+  "keywords": "small caps tiny text small capitals"
+}

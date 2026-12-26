@@ -1,0 +1,12 @@
+{
+  "id": "uppercase",
+  "name": "UPPERCASE",
+  "desc": "Convert text to UPPERCASE",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "text",
+    "anim": "pulse"
+  },
+  "keywords": "uppercase case convert variable name upper"
+}

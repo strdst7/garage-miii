@@ -1,0 +1,12 @@
+{
+  "id": "smart-quotes",
+  "name": "Smart Quotes to Straight",
+  "desc": "Replace curly quotes and apostrophes with straight ones",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "filter",
+    "anim": "squeeze"
+  },
+  "keywords": "smart quotes curly quotes straight quotes"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "extract-numbers",
+  "name": "Extract Numbers",
+  "desc": "Pull every number out of text",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "search",
+    "anim": "peek"
+  },
+  "keywords": "extract numbers find numbers digits"
+}

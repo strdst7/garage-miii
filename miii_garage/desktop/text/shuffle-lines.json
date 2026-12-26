@@ -1,0 +1,12 @@
+{
+  "id": "shuffle-lines",
+  "name": "Shuffle Lines",
+  "desc": "Randomize the order of lines",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "sort",
+    "anim": "bob"
+  },
+  "keywords": "shuffle lines randomize random order"
+}

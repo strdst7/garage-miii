@@ -1,0 +1,12 @@
+{
+  "id": "text-diff",
+  "name": "Text Diff",
+  "desc": "Compare two versions of any text",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "diff",
+    "anim": "swap"
+  },
+  "keywords": "text diff compare text changes track changes"
+}

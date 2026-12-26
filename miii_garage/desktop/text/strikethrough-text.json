@@ -1,0 +1,12 @@
+{
+  "id": "strikethrough-text",
+  "name": "Strikethrough Text",
+  "desc": "S̶t̶r̶i̶k̶e̶ through text with combining marks",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "text",
+    "anim": "pulse"
+  },
+  "keywords": "strikethrough cross out text strike text underline text"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "remove-empty-lines",
+  "name": "Remove Empty Lines",
+  "desc": "Delete blank lines",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "filter",
+    "anim": "squeeze"
+  },
+  "keywords": "empty lines blank lines remove gaps"
+}

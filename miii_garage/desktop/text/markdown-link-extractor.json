@@ -1,0 +1,12 @@
+{
+  "id": "markdown-link-extractor",
+  "name": "Markdown Link Extractor",
+  "desc": "Every link, image and reference in a Markdown file",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "search",
+    "anim": "peek"
+  },
+  "keywords": "markdown links extract links link checker"
+}

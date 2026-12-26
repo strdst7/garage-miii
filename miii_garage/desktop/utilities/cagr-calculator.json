@@ -1,0 +1,12 @@
+{
+  "id": "cagr-calculator",
+  "name": "CAGR Calculator",
+  "desc": "Compound annual growth rate between two values",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "calc",
+    "anim": "pulse"
+  },
+  "keywords": "cagr annual growth return investment rate"
+}

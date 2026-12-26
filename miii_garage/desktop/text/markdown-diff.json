@@ -1,0 +1,12 @@
+{
+  "id": "markdown-diff",
+  "name": "Markdown Diff",
+  "desc": "Compare two Markdown documents line by line",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "diff",
+    "anim": "swap"
+  },
+  "keywords": "markdown diff compare markdown readme diff"
+}

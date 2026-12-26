@@ -1,0 +1,12 @@
+{
+  "id": "snake-case",
+  "name": "snake_case",
+  "desc": "Convert text to snake_case",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "text",
+    "anim": "pulse"
+  },
+  "keywords": "snake_case case convert variable name snake"
+}

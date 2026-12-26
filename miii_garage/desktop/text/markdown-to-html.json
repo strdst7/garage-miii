@@ -1,0 +1,12 @@
+{
+  "id": "markdown-to-html",
+  "name": "Markdown to HTML",
+  "desc": "Convert Markdown to clean, sanitized HTML",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "grid",
+    "anim": "fade"
+  },
+  "keywords": "markdown to html md to html convert markdown"
+}

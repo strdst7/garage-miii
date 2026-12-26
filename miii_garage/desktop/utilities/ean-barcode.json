@@ -1,0 +1,12 @@
+{
+  "id": "ean-barcode",
+  "name": "EAN-13 Barcode",
+  "desc": "Retail product barcodes with automatic check digit",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "barcode",
+    "anim": "bars"
+  },
+  "keywords": "ean ean-13 ean13 product barcode gtin"
+}

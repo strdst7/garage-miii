@@ -1,0 +1,12 @@
+{
+  "id": "extract-urls",
+  "name": "Extract URLs",
+  "desc": "Pull every link out of text",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "search",
+    "anim": "peek"
+  },
+  "keywords": "extract urls links find links"
+}

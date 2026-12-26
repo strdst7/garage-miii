@@ -1,0 +1,12 @@
+{
+  "id": "markdown-table-generator",
+  "name": "Markdown Table Generator",
+  "desc": "Build, edit, align and import CSV/TSV into clean GitHub-Flavored Markdown tables",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "grid",
+    "anim": "fade"
+  },
+  "keywords": "markdown table generator csv to markdown table gfm table editor format markdown table"
+}

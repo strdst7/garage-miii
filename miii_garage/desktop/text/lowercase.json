@@ -1,0 +1,12 @@
+{
+  "id": "lowercase",
+  "name": "lowercase",
+  "desc": "Convert text to lowercase",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "text",
+    "anim": "pulse"
+  },
+  "keywords": "lowercase case convert variable name lower"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "bmi-calculator",
+  "name": "BMI Calculator",
+  "desc": "Body mass index and the healthy weight range for your height",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "percent",
+    "anim": "pulse"
+  },
+  "keywords": "bmi body mass index healthy weight bmi calculator"
+}

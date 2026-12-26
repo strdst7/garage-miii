@@ -1,0 +1,12 @@
+{
+  "id": "countdown-timer",
+  "name": "Countdown",
+  "desc": "Live countdown to (or time since) any date",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "clock",
+    "anim": "tick"
+  },
+  "keywords": "countdown days until time until event countdown"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "find-replace",
+  "name": "Find & Replace",
+  "desc": "Replace text with plain or regex search",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "search",
+    "anim": "peek"
+  },
+  "keywords": "find and replace search replace substitute bulk replace"
+}

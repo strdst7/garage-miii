@@ -1,0 +1,12 @@
+{
+  "id": "reverse-lines",
+  "name": "Reverse Lines",
+  "desc": "Flip the order of lines",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "sort",
+    "anim": "bob"
+  },
+  "keywords": "reverse lines flip invert order"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "aspect-ratio",
+  "name": "Aspect Ratio Calculator",
+  "desc": "Calculate and scale dimensions by ratio",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "calc",
+    "anim": "pulse"
+  },
+  "keywords": "aspect ratio 16:9 dimensions resolution scale"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "markdown-editor",
+  "name": "Markdown Editor",
+  "desc": "Write Markdown with a live, sanitized preview",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "pen",
+    "anim": "wiggle"
+  },
+  "keywords": "markdown md editor readme write notes",
+  "rank": 1
+}

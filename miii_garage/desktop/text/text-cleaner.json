@@ -1,0 +1,13 @@
+{
+  "id": "text-cleaner",
+  "name": "Text Cleaner",
+  "desc": "Trim, dedupe, sort and clean up messy text",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "filter",
+    "anim": "squeeze"
+  },
+  "keywords": "clean trim whitespace dedupe sort strip html",
+  "rank": 1
+}

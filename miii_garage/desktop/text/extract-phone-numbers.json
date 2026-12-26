@@ -1,0 +1,12 @@
+{
+  "id": "extract-phone-numbers",
+  "name": "Extract Phone Numbers",
+  "desc": "Find phone numbers in text",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "search",
+    "anim": "peek"
+  },
+  "keywords": "extract phone phone numbers find phones"
+}

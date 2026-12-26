@@ -1,0 +1,12 @@
+{
+  "id": "calorie-calculator",
+  "name": "Calorie Calculator (TDEE)",
+  "desc": "Daily calories to maintain, lose or gain weight",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "percent",
+    "anim": "pulse"
+  },
+  "keywords": "calories tdee bmr calorie calculator maintenance calories mifflin"
+}

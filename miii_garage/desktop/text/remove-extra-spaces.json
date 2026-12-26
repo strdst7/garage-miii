@@ -1,0 +1,12 @@
+{
+  "id": "remove-extra-spaces",
+  "name": "Remove Extra Spaces",
+  "desc": "Collapse runs of spaces into one",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "filter",
+    "anim": "squeeze"
+  },
+  "keywords": "extra spaces double spaces collapse spaces"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "word-counter",
+  "name": "Word Counter",
+  "desc": "Count words as you type or paste",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "hash",
+    "anim": "pulse"
+  },
+  "keywords": "word count count words essay length"
+}

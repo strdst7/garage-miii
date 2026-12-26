@@ -1,0 +1,12 @@
+{
+  "id": "kebab-case",
+  "name": "kebab-case",
+  "desc": "Convert text to kebab-case",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "text",
+    "anim": "pulse"
+  },
+  "keywords": "kebab-case case convert variable name kebab"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "case-converter",
+  "name": "Case Converter",
+  "desc": "UPPER, lower, Title, Sentence and code cases",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "text",
+    "anim": "pulse"
+  },
+  "keywords": "case uppercase lowercase title case sentence case"
+}

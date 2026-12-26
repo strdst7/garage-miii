@@ -1,0 +1,12 @@
+{
+  "id": "paragraph-counter",
+  "name": "Paragraph Counter",
+  "desc": "How many paragraphs, words per paragraph",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "hash",
+    "anim": "pulse"
+  },
+  "keywords": "paragraph count count paragraphs"
+}

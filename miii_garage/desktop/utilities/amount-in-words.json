@@ -1,0 +1,12 @@
+{
+  "id": "amount-in-words",
+  "name": "Amount in Words (Cheque Writer)",
+  "desc": "Money amounts written out for cheques and invoices",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "text",
+    "anim": "pulse"
+  },
+  "keywords": "cheque writer check writer amount in words dollars in words invoice amount words"
+}

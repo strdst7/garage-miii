@@ -1,0 +1,12 @@
+{
+  "id": "factorial-calculator",
+  "name": "Factorial Calculator",
+  "desc": "Exact n! for large numbers",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "calc",
+    "anim": "pulse"
+  },
+  "keywords": "factorial n! permutations"
+}

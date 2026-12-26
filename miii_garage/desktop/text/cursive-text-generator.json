@@ -1,0 +1,12 @@
+{
+  "id": "cursive-text-generator",
+  "name": "Cursive Text Generator",
+  "desc": "𝒮𝒸𝓇𝒾𝓅𝓉 and cursive Unicode letters",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "text",
+    "anim": "pulse"
+  },
+  "keywords": "cursive text script font calligraphy text handwriting font"
+}

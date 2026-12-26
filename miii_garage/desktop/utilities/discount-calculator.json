@@ -1,0 +1,12 @@
+{
+  "id": "discount-calculator",
+  "name": "Discount Calculator",
+  "desc": "Sale price, savings and stacked discounts",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "percent",
+    "anim": "pulse"
+  },
+  "keywords": "discount sale price savings percent off coupon"
+}

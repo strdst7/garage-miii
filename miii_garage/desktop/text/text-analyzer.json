@@ -1,0 +1,12 @@
+{
+  "id": "text-analyzer",
+  "name": "Text Analyzer",
+  "desc": "Words, sentences, paragraphs, reading time",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "hash",
+    "anim": "pulse"
+  },
+  "keywords": "analyze statistics readability sentences paragraphs"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "average-calculator",
+  "name": "Average Calculator",
+  "desc": "Mean, sum and count of a list of numbers",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "clock",
+    "anim": "tick"
+  },
+  "keywords": "average mean sum"
+}

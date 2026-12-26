@@ -1,0 +1,12 @@
+{
+  "id": "sentence-counter",
+  "name": "Sentence Counter",
+  "desc": "Sentences, average length and readability",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "hash",
+    "anim": "pulse"
+  },
+  "keywords": "sentence count count sentences sentences"
+}

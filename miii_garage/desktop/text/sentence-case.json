@@ -1,0 +1,12 @@
+{
+  "id": "sentence-case",
+  "name": "Sentence case",
+  "desc": "Convert text to Sentence case",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "text",
+    "anim": "pulse"
+  },
+  "keywords": "sentence case case convert variable name sentence"
+}

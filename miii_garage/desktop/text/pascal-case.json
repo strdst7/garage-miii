@@ -1,0 +1,12 @@
+{
+  "id": "pascal-case",
+  "name": "PascalCase",
+  "desc": "Convert text to PascalCase",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "text",
+    "anim": "pulse"
+  },
+  "keywords": "pascalcase case convert variable name pascal"
+}

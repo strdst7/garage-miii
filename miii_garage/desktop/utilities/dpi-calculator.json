@@ -1,0 +1,12 @@
+{
+  "id": "dpi-calculator",
+  "name": "DPI & Print Size",
+  "desc": "Pixels, inches and DPI for printing",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "dpi ppi print size inches resolution 300 dpi"
+}

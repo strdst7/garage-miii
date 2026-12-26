@@ -1,0 +1,12 @@
+{
+  "id": "camel-case",
+  "name": "camelCase",
+  "desc": "Convert text to camelCase",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "text",
+    "anim": "pulse"
+  },
+  "keywords": "camelcase case convert variable name camel"
+}

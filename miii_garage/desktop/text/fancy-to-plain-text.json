@@ -1,0 +1,12 @@
+{
+  "id": "fancy-to-plain-text",
+  "name": "Fancy Text to Plain Text",
+  "desc": "Turn Unicode-styled text back into normal letters",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "text",
+    "anim": "pulse"
+  },
+  "keywords": "remove fancy font normalize unicode plain text unstyle text nfkc"
+}

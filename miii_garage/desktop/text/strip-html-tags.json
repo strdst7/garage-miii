@@ -1,0 +1,12 @@
+{
+  "id": "strip-html-tags",
+  "name": "Strip HTML Tags",
+  "desc": "Plain text from HTML markup",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "filter",
+    "anim": "squeeze"
+  },
+  "keywords": "strip html remove tags html to text"
+}

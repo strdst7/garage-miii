@@ -1,0 +1,12 @@
+{
+  "id": "italic-text-generator",
+  "name": "Italic Text Generator",
+  "desc": "𝘐𝘵𝘢𝘭𝘪𝘤 Unicode text that pastes anywhere",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "text",
+    "anim": "pulse"
+  },
+  "keywords": "italic text italic font slanted text"
+}

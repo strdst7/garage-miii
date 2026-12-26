@@ -1,0 +1,12 @@
+{
+  "id": "extract-mentions",
+  "name": "Extract Mentions",
+  "desc": "Collect @mentions from posts",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "search",
+    "anim": "peek"
+  },
+  "keywords": "mentions handles usernames social"
+}

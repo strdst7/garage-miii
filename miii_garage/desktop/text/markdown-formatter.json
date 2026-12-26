@@ -1,0 +1,12 @@
+{
+  "id": "markdown-formatter",
+  "name": "Markdown Formatter",
+  "desc": "Consistent headings, bullets and spacing",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "list",
+    "anim": "bars"
+  },
+  "keywords": "markdown formatter format markdown prettify markdown lint markdown"
+}

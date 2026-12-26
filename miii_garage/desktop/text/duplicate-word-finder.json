@@ -1,0 +1,12 @@
+{
+  "id": "duplicate-word-finder",
+  "name": "Duplicate Word Finder",
+  "desc": "Overused words and accidental doubles like “the the”",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "copy",
+    "anim": "bob"
+  },
+  "keywords": "duplicate words repeated words overused words word frequency"
+}

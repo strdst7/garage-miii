@@ -1,0 +1,12 @@
+{
+  "id": "extract-emails",
+  "name": "Extract Emails",
+  "desc": "Find every email address",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "search",
+    "anim": "peek"
+  },
+  "keywords": "extract emails email addresses harvest"
+}

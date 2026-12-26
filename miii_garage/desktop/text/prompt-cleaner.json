@@ -1,0 +1,12 @@
+{
+  "id": "prompt-cleaner",
+  "name": "AI Prompt Cleaner & Formatter",
+  "desc": "Strip hidden unicode, normalize whitespace, redact PII and structure LLM prompts locally",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "sparkle",
+    "anim": "twinkle"
+  },
+  "keywords": "prompt cleaner llm prompt formatter clean prompt text remove invisible characters ai prompt tool"
+}

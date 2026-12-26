@@ -1,0 +1,12 @@
+{
+  "id": "remove-duplicate-lines",
+  "name": "Remove Duplicate Lines",
+  "desc": "Keep the first of every repeated line",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "copy",
+    "anim": "bob"
+  },
+  "keywords": "duplicate lines unique lines dedupe"
+}

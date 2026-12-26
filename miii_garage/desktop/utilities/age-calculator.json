@@ -1,0 +1,12 @@
+{
+  "id": "age-calculator",
+  "name": "Age Calculator",
+  "desc": "Exact age in years, months and days, and the next birthday",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "calendar",
+    "anim": "drop"
+  },
+  "keywords": "age calculator how old am i date of birth birthday age in days"
+}

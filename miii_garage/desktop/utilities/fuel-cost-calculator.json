@@ -1,0 +1,12 @@
+{
+  "id": "fuel-cost-calculator",
+  "name": "Fuel Cost Calculator",
+  "desc": "Trip fuel cost from distance, economy and price",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "percent",
+    "anim": "pulse"
+  },
+  "keywords": "fuel cost gas cost trip cost mpg petrol cost road trip"
+}

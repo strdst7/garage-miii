@@ -1,0 +1,12 @@
+{
+  "id": "line-counter",
+  "name": "Line Counter",
+  "desc": "Lines, blank lines and the longest line",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "hash",
+    "anim": "pulse"
+  },
+  "keywords": "line count count lines number of lines"
+}

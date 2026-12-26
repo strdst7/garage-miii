@@ -1,0 +1,12 @@
+{
+  "id": "dice-roller",
+  "name": "Dice Roller & Coin Flip",
+  "desc": "Roll any dice (d4–d100) or flip a coin",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "dots",
+    "anim": "fade"
+  },
+  "keywords": "dice roll dice d20 coin flip heads or tails"
+}

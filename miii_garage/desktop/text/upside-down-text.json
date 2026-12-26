@@ -1,0 +1,12 @@
+{
+  "id": "upside-down-text",
+  "name": "Upside Down Text",
+  "desc": "Flip text upside down (ʇxǝʇ uʍop ǝpısdn)",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "rotate",
+    "anim": "spin"
+  },
+  "keywords": "upside down text flip text reverse text australian text"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "dot-case",
+  "name": "dot.case",
+  "desc": "Convert text to dot.case",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "text",
+    "anim": "pulse"
+  },
+  "keywords": "dot.case case convert variable name dot"
+}

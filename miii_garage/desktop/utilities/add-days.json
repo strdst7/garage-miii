@@ -1,0 +1,12 @@
+{
+  "id": "add-days",
+  "name": "Add / Subtract Days",
+  "desc": "The date N days before or after another",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "clock",
+    "anim": "tick"
+  },
+  "keywords": "add days subtract days days from today date plus"
+}

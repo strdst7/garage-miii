@@ -1,0 +1,12 @@
+{
+  "id": "sort-lines",
+  "name": "Sort Lines",
+  "desc": "Alphabetical, natural or by length",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "sort",
+    "anim": "bob"
+  },
+  "keywords": "sort lines alphabetize order"
+}

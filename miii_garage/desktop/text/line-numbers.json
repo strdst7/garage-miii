@@ -1,0 +1,12 @@
+{
+  "id": "line-numbers",
+  "name": "Line Numbers",
+  "desc": "Add or remove line numbers",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "hash",
+    "anim": "pulse"
+  },
+  "keywords": "line numbers number lines prefix remove numbering"
+}

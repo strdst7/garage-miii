@@ -1,0 +1,12 @@
+{
+  "id": "extract-hashtags",
+  "name": "Extract Hashtags",
+  "desc": "Collect #hashtags from posts",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "search",
+    "anim": "peek"
+  },
+  "keywords": "hashtags tags social"
+}

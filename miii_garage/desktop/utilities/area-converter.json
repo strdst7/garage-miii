@@ -1,0 +1,12 @@
+{
+  "id": "area-converter",
+  "name": "Area Converter",
+  "desc": "Convert area units instantly",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "area square meters acres hectares sq ft convert"
+}

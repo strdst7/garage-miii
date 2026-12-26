@@ -1,0 +1,12 @@
+{
+  "id": "exponent-calculator",
+  "name": "Exponent & Root Calculator",
+  "desc": "Powers and nth roots",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "calc",
+    "anim": "pulse"
+  },
+  "keywords": "exponent power root nth root square"
+}

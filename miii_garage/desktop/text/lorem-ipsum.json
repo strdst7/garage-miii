@@ -1,0 +1,12 @@
+{
+  "id": "lorem-ipsum",
+  "name": "Lorem Ipsum",
+  "desc": "Placeholder paragraphs, sentences or words",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "dots",
+    "anim": "fade"
+  },
+  "keywords": "lorem ipsum placeholder dummy text filler"
+}
