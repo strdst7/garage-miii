@@ -12,6 +12,7 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link href="/_ext/fonts.googleapis.com/css2__4be0e2c8.css" rel="stylesheet">
 <link rel="stylesheet" href="/studios.css">
+<script src="/gmfs.js"></script>
 <script src="/theme-init.js"></script>
 </head>
 <body class="gm-studio">
@@ -28,7 +29,7 @@
 <main class="gm-studio-wrap">
   <div>
     <h1>Read PDFs with PDFium WebAssembly</h1>
-    <p class="st-lead">Drop a PDF to inspect its pages and metadata, render every page to PNG, WebP or JPEG, and pull out the text. Rendering uses <strong>PDFium</strong> — the same open-source C++ engine inside Google Chrome — compiled to WebAssembly, with images re-encoded by libwebp / MozJPEG WASM. Everything happens in this tab.</p>
+    <p class="st-lead">Drop a PDF to inspect its pages and metadata, render every page to PNG, WebP or JPEG, and pull out the text. Drop images instead and PDF Studio packs them into a brand-new PDF. Rendering uses <strong>PDFium</strong> — the same open-source C++ engine inside Google Chrome — compiled to WebAssembly, with images re-encoded by libwebp / MozJPEG WASM. Everything happens in this tab, and whatever you produce is saved to your desktop so you can drag it into the next app.</p>
   </div>
 
   <div class="st-grid">
@@ -36,11 +37,37 @@
       <h2>Document</h2>
       <div class="st-drop" id="st-drop" tabindex="0" role="button" aria-label="Add a PDF">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3.5h7l4 4V20.5H7z"/><path d="M14 3.5v4h4"/><path d="M12 17v-6"/><path d="M9.5 13.5L12 11l2.5 2.5"/></svg>
-        <strong>Drop a PDF here, or click to choose</strong>
-        <span>One file at a time · encrypted PDFs need the password removed first</span>
-        <input id="st-file" type="file" accept="application/pdf,.pdf">
+        <strong>Drop a PDF or images here, or click to choose</strong>
+        <span>PDFs open in PDFium · images get packed into a new PDF · encrypted PDFs need the password removed first</span>
+        <input id="st-file" type="file" accept="application/pdf,.pdf,image/*,.png,.jpg,.jpeg,.webp,.avif">
       </div>
       <p class="st-empty" id="st-empty" style="margin-top:14px">No PDF loaded yet.</p>
+
+
+      <div id="st-fromimg" hidden>
+        <h2 class="st-sub">Images &rarr; PDF</h2>
+        <p class="st-note">Images are re-encoded with MozJPEG WASM and wrapped into one PDF. The finished file is saved to your desktop — drag it back into this window to inspect or render its pages.</p>
+        <div class="st-imglist" id="st-imglist"></div>
+        <div class="st-row2">
+          <div>
+            <label class="st-label" for="st-pagesize">Page</label>
+            <select class="st-select" id="st-pagesize">
+              <option value="fit" selected>Fit to image</option>
+              <option value="a4">A4 portrait</option>
+              <option value="letter">Letter portrait</option>
+            </select>
+          </div>
+          <div>
+            <label class="st-label" for="st-margin">Margin — <span id="st-margin-out">0</span> pt</label>
+            <input class="st-range" id="st-margin" type="range" min="0" max="48" step="4" value="0">
+          </div>
+        </div>
+        <div class="st-btn-row">
+          <button class="st-btn is-primary" id="st-buildpdf" type="button">Build PDF</button>
+          <button class="st-btn is-ghost" id="st-clearimgs" type="button">Clear images</button>
+        </div>
+        <p class="st-note" id="st-buildstatus" role="status"></p>
+      </div>
 
       <div id="st-doc" hidden>
         <div class="st-pdfmeta" id="st-meta"></div>

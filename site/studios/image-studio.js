@@ -45,7 +45,16 @@ drop.addEventListener("click", () => input.click());
 drop.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); input.click(); } });
 ["dragenter", "dragover"].forEach((ev) => drop.addEventListener(ev, (e) => { e.preventDefault(); drop.classList.add("is-over"); }));
 ["dragleave", "drop"].forEach((ev) => drop.addEventListener(ev, (e) => { e.preventDefault(); drop.classList.remove("is-over"); }));
-drop.addEventListener("drop", (e) => addFiles(e.dataTransfer.files));
+drop.addEventListener("drop", (e) => { e.preventDefault(); e.stopPropagation(); drop.classList.remove("is-over"); addFiles(e.dataTransfer.files); });
+
+/* the whole studio window accepts drops too, so a file dragged from the desktop works anywhere */
+window.addEventListener("dragover", (e) => { if (e.dataTransfer && [...e.dataTransfer.types].includes("Files")) e.preventDefault(); });
+window.addEventListener("drop", (e) => {
+  if (!e.dataTransfer || !e.dataTransfer.files || !e.dataTransfer.files.length) return;
+  if (e.target.closest && e.target.closest("#st-drop")) return;
+  e.preventDefault();
+  addFiles(e.dataTransfer.files);
+});
 
 async function addFiles(fileList) {
   const files = [...fileList].filter((f) => /^image\//.test(f.type) || /\.(png|jpe?g|webp|avif|gif|bmp)$/i.test(f.name));
@@ -82,8 +91,15 @@ async function run() {
       const enc = await encodeImage(img, opts.format, { quality: opts.quality, lossless: opts.lossless });
       it.out = {
         blob: enc.blob, url: URL.createObjectURL(enc.blob), bytes: enc.blob.size, ext: enc.ext, mime: enc.mime,
-        codec: enc.codec, w: img.width, h: img.height, ms: Math.round(performance.now() - t0),
+        codec: enc.codec, w: img.width, h: img.height, ms: Math.round(performance.now() - t0), saved: "",
       };
+      // The converted file lands on the desktop straight away (IndexedDB, this browser only).
+      if (window.GMFS) {
+        try {
+          const rec = await GMFS.save(`${it.name.replace(/\.[^.]+$/, "")}.gm.${enc.ext}`, enc.blob);
+          it.out.saved = rec.name;
+        } catch (e) { /* keep the download button working even if storage is unavailable */ }
+      }
     } catch (e) {
       it.err = String(e && e.message ? e.message : e);
     }
@@ -147,7 +163,7 @@ function renderItemState(row, it) {
   const pct = it.size ? Math.round((saved / it.size) * 100) : 0;
   meta.innerHTML = `${fmtBytes(it.size)} → <b>${fmtBytes(o.bytes)}</b> · ${o.w}×${o.h} · ${o.ext.toUpperCase()} ·
     <span class="st-saved">${pct >= 0 ? "−" : "+"}${Math.abs(pct)}%</span>
-    <br>${o.codec} WASM · ${o.ms} ms`;
+    <br>${o.codec} WASM · ${o.ms} ms${o.saved ? ` · <span class="st-onsaved">✓ saved to Desktop</span>` : ""}`;
   const a = document.createElement("button");
   a.type = "button";
   a.className = "st-btn is-primary is-sm";

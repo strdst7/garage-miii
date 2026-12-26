@@ -35,25 +35,25 @@
 
   /* ---------------- app registry ---------------- */
   const APPS = [
-    { id: "wasm-image-studio", name: "Image Studio", tag: "WASM", icon: "image", tint: "#4D6FFF", route: "/tools/wasm-image-studio/", dock: true },
-    { id: "wasm-pdf-studio", name: "PDF Studio", tag: "WASM", icon: "pdf", tint: "#FF6B5E", route: "/tools/wasm-pdf-studio/", dock: true },
-    { id: "media", name: "Media", icon: "media", tint: "#E35BFF", route: "/media/", dock: true },
-    { id: "text", name: "Text", icon: "text", tint: "#D9A400", route: "/text/", dock: true },
-    { id: "images", name: "Images", icon: "images", tint: "#4D6FFF", route: "/images/" },
-    { id: "pdf", name: "PDF", icon: "pdf", tint: "#FF6B5E", route: "/pdf/" },
-    { id: "data", name: "Data", icon: "data", tint: "#5E8A1E", route: "/data/" },
-    { id: "developer", name: "Developer", icon: "developer", tint: "#6D5BD0", route: "/developer/" },
-    { id: "design", name: "Design", icon: "design", tint: "#D6538F", route: "/design/" },
-    { id: "files", name: "Files", icon: "files", tint: "#1E9E6A", route: "/files/" },
-    { id: "utilities", name: "Utilities", icon: "utilities", tint: "#D97A16", route: "/utilities/" },
-    { id: "business", name: "Business", icon: "business", tint: "#A97742", route: "/business/" },
-    { id: "social", name: "Social", icon: "social", tint: "#D6337F", route: "/social/" },
-    { id: "security", name: "Security", icon: "security", tint: "#128A9C", route: "/security/" },
-    { id: "all-tools", name: "All Tools", icon: "grid", tint: "#111318", route: "/all-tools/", dock: true },
-    { id: "favorites", name: "Favorites", icon: "star", tint: "#B45309", route: "/favorites/", minor: true },
-    { id: "recent", name: "Recent", icon: "clock", tint: "#475569", route: "/recent/", minor: true },
-    { id: "settings", name: "Settings", icon: "gear", tint: "#64748B", route: "/settings/", minor: true },
-    { id: "home", name: "Classic Home", icon: "home", tint: "#111318", route: "/home/", minor: true },
+    { id: "wasm-image-studio", name: "Image Studio", tag: "WASM", icon: "image", tint: "#4D6FFF", anim: "convert", route: "/tools/wasm-image-studio/", dock: true },
+    { id: "wasm-pdf-studio", name: "PDF Studio", tag: "WASM", icon: "pdf", tint: "#FF6B5E", anim: "scan", route: "/tools/wasm-pdf-studio/", dock: true },
+    { id: "my-files", name: "My Files", tag: "", icon: "files", tint: "#1E9E6A", anim: "pulse", custom: "files" },
+    { id: "media", name: "Media", tag: "", icon: "media", tint: "#E35BFF", anim: "wave", route: "/media/", dock: true },
+    { id: "text", name: "Text", tag: "", icon: "text", tint: "#D9A400", anim: "type", route: "/text/", dock: true },
+    { id: "images", name: "Images", tag: "", icon: "images", tint: "#4D6FFF", anim: "shuffle", route: "/images/" },
+    { id: "pdf", name: "PDF", tag: "", icon: "pdf", tint: "#FF6B5E", anim: "scan", route: "/pdf/" },
+    { id: "data", name: "Data", tag: "", icon: "data", tint: "#5E8A1E", anim: "pulse", route: "/data/" },
+    { id: "developer", name: "Developer", tag: "", icon: "developer", tint: "#6D5BD0", anim: "pulse", route: "/developer/" },
+    { id: "design", name: "Design", tag: "", icon: "design", tint: "#D6538F", anim: "shuffle", route: "/design/" },
+    { id: "utilities", name: "Utilities", tag: "", icon: "utilities", tint: "#D97A16", anim: "pulse", route: "/utilities/" },
+    { id: "business", name: "Business", tag: "", icon: "business", tint: "#A97742", anim: "pulse", route: "/business/" },
+    { id: "social", name: "Social", tag: "", icon: "social", tint: "#D6337F", anim: "pulse", route: "/social/" },
+    { id: "security", name: "Security", tag: "", icon: "security", tint: "#128A9C", anim: "pulse", route: "/security/" },
+    { id: "all-tools", name: "All Tools", tag: "565", icon: "grid", tint: "#111318", anim: "pulse", route: "/all-tools/", dock: true },
+    { id: "favorites", name: "Favorites", tag: "", icon: "star", tint: "#B45309", anim: "pulse", route: "/favorites/", minor: true },
+    { id: "recent", name: "Recent", tag: "", icon: "clock", tint: "#475569", anim: "pulse", route: "/recent/", minor: true },
+    { id: "settings", name: "Settings", tag: "", icon: "gear", tint: "#64748B", anim: "pulse", route: "/settings/", minor: true },
+    { id: "home", name: "Classic Home", tag: "", icon: "home", tint: "#111318", anim: "pulse", route: "/home/", minor: true },
   ];
   const appById = Object.fromEntries(APPS.map((a) => [a.id, a]));
   const TINTS = { images: "#4D6FFF", pdf: "#FF6B5E", data: "#5E8A1E", developer: "#6D5BD0", text: "#D9A400", design: "#D6538F", files: "#1E9E6A", utilities: "#D97A16", business: "#A97742", social: "#D6337F", security: "#128A9C", media: "#E35BFF", wasm: "#0EA5E9" };
@@ -63,13 +63,15 @@
   const iconHost = $("#gm-icons");
   function renderIcons() {
     const frag = document.createDocumentFragment();
-    APPS.forEach((a) => {
+    APPS.forEach((a, i) => {
       const b = document.createElement("button");
       b.className = "gm-icon";
       b.type = "button";
       b.dataset.app = a.id;
+      b.dataset.anim = a.anim || "pulse";
       b.title = a.tag ? `${a.name} · ${a.tag}` : a.name;
-      b.innerHTML = `<span class="gm-icon-glyph" style="--tint:${a.tint}">${svg(a.icon)}</span><span class="gm-icon-name">${esc(a.name)}</span>${a.tag ? `<small>${esc(a.tag)}</small>` : ""}`;
+      b.style.setProperty("--d", (i * 0.19).toFixed(2) + "s");
+      b.innerHTML = `<span class="gm-icon-glyph" data-anim="${a.anim || "pulse"}" style="--tint:${a.tint};--d:${(i * 0.19).toFixed(2)}s">${svg(a.icon)}<i class="gm-fx" aria-hidden="true"></i></span><span class="gm-icon-name">${esc(a.name)}</span>${a.tag ? `<small>${esc(a.tag)}</small>` : ""}`;
       frag.appendChild(b);
     });
     iconHost.appendChild(frag);
@@ -129,6 +131,57 @@
     if (h) h.classList.remove("is-on");
   }
 
+
+  /* window chrome: focus, minimise / maximise / close, drag the title bar, resize the corner */
+  function bindWindowChrome(el, entry, narrow) {
+    el.addEventListener("pointerdown", () => focusWin(entry), true);
+    el.querySelector(".gm-win-btns").addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-act]");
+      if (!btn) return;
+      const act = btn.dataset.act;
+      if (act === "close") closeWin(entry);
+      else if (act === "min") { entry.min = true; el.classList.add("is-min"); refreshDock(); }
+      else if (act === "max") { entry.max = !entry.max; el.classList.toggle("is-max", entry.max); }
+    });
+    el.querySelector(".gm-win-bar").addEventListener("dblclick", (e) => {
+      if (e.target.closest("button")) return;
+      entry.max = !entry.max;
+      el.classList.toggle("is-max", entry.max);
+    });
+    const bar = el.querySelector(".gm-win-bar");
+    bar.addEventListener("pointerdown", (e) => {
+      if (e.target.closest("button") || entry.max || narrow) return;
+      const r = el.getBoundingClientRect();
+      const sx = e.clientX, sy = e.clientY;
+      el.style.animation = "none";
+      bar.setPointerCapture(e.pointerId);
+      const move = (ev) => {
+        const nx = Math.min(window.innerWidth - 120, Math.max(-r.width + 120, r.left + ev.clientX - sx));
+        const ny = Math.min(window.innerHeight - 80, Math.max(44, r.top + ev.clientY - sy));
+        el.style.left = nx + "px";
+        el.style.top = ny + "px";
+      };
+      const up = () => { bar.removeEventListener("pointermove", move); bar.removeEventListener("pointerup", up); };
+      bar.addEventListener("pointermove", move);
+      bar.addEventListener("pointerup", up);
+    });
+    const grip = el.querySelector(".gm-win-grip");
+    grip.addEventListener("pointerdown", (e) => {
+      if (entry.max) return;
+      e.preventDefault();
+      const r = el.getBoundingClientRect();
+      const sx = e.clientX, sy = e.clientY;
+      grip.setPointerCapture(e.pointerId);
+      const move = (ev) => {
+        el.style.width = Math.max(320, r.width + ev.clientX - sx) + "px";
+        el.style.height = Math.max(240, r.height + ev.clientY - sy) + "px";
+      };
+      const up = () => { grip.removeEventListener("pointermove", move); grip.removeEventListener("pointerup", up); };
+      grip.addEventListener("pointermove", move);
+      grip.addEventListener("pointerup", up);
+    });
+  }
+
   function openApp(appId) {
     const app = typeof appId === "string" ? appById[appId] : appId;
     if (!app) return;
@@ -144,6 +197,7 @@
     const el = document.createElement("section");
     el.className = "gm-win";
     el.dataset.app = app.id;
+    el.dataset.custom = app.custom || "";
     el.setAttribute("role", "dialog");
     el.setAttribute("aria-label", app.name);
     const narrow = window.matchMedia("(max-width: 820px)").matches;
@@ -174,6 +228,18 @@
 
     const frame = el.querySelector("iframe");
     const load = el.querySelector(".gm-win-load");
+    if (app.custom === "files") {
+      // Native window: the GMFS file manager (no iframe).
+      frame.remove();
+      openWins.set(app.id, { app, el, frame: null, min: false, max: false });
+      mountFilesWindow(el);
+      dockButton(app).classList.add("is-open");
+      focusWin(openWins.get(app.id));
+      closeStart();
+      bindWindowChrome(el, openWins.get(app.id), narrow);
+      refreshDock();
+      return openWins.get(app.id);
+    }
     const src = url(app.route) + (app.route.includes("?") ? "&" : "?") + "embed=1";
     frame.addEventListener("load", () => {
       el.classList.add("is-ready");
@@ -197,57 +263,7 @@
     focusWin(entry);
     closeStart();
 
-    /* controls */
-    el.addEventListener("pointerdown", () => focusWin(entry), true);
-    el.querySelector(".gm-win-btns").addEventListener("click", (e) => {
-      const btn = e.target.closest("button[data-act]");
-      if (!btn) return;
-      const act = btn.dataset.act;
-      if (act === "close") closeWin(entry);
-      else if (act === "min") { entry.min = true; el.classList.add("is-min"); refreshDock(); }
-      else if (act === "max") { entry.max = !entry.max; el.classList.toggle("is-max", entry.max); }
-    });
-    el.querySelector(".gm-win-bar").addEventListener("dblclick", (e) => {
-      if (e.target.closest("button")) return;
-      entry.max = !entry.max;
-      el.classList.toggle("is-max", entry.max);
-    });
-
-    /* drag */
-    const bar = el.querySelector(".gm-win-bar");
-    bar.addEventListener("pointerdown", (e) => {
-      if (e.target.closest("button") || entry.max || narrow) return;
-      const r = el.getBoundingClientRect();
-      const sx = e.clientX, sy = e.clientY;
-      el.style.animation = "none";
-      bar.setPointerCapture(e.pointerId);
-      const move = (ev) => {
-        const nx = Math.min(window.innerWidth - 120, Math.max(-r.width + 120, r.left + ev.clientX - sx));
-        const ny = Math.min(window.innerHeight - 80, Math.max(44, r.top + ev.clientY - sy));
-        el.style.left = nx + "px";
-        el.style.top = ny + "px";
-      };
-      const up = () => { bar.removeEventListener("pointermove", move); bar.removeEventListener("pointerup", up); };
-      bar.addEventListener("pointermove", move);
-      bar.addEventListener("pointerup", up);
-    });
-
-    /* resize */
-    const grip = el.querySelector(".gm-win-grip");
-    grip.addEventListener("pointerdown", (e) => {
-      if (entry.max) return;
-      e.preventDefault();
-      const r = el.getBoundingClientRect();
-      const sx = e.clientX, sy = e.clientY;
-      grip.setPointerCapture(e.pointerId);
-      const move = (ev) => {
-        el.style.width = Math.max(320, r.width + ev.clientX - sx) + "px";
-        el.style.height = Math.max(240, r.height + ev.clientY - sy) + "px";
-      };
-      const up = () => { grip.removeEventListener("pointermove", move); grip.removeEventListener("pointerup", up); };
-      grip.addEventListener("pointermove", move);
-      grip.addEventListener("pointerup", up);
-    });
+    bindWindowChrome(el, entry, narrow);
 
     refreshDock();
     return entry;
@@ -280,6 +296,221 @@
       b.classList.toggle("is-focussed", !entry.min && entry.el.classList.contains("is-focussed"));
     });
   }
+
+  /* ---------------- toasts ---------------- */
+  const toastHost = document.createElement("div");
+  toastHost.className = "gm-toasts";
+  document.body.appendChild(toastHost);
+  function toast(html, ms = 4600) {
+    const el = document.createElement("div");
+    el.className = "gm-toast";
+    el.innerHTML = html;
+    toastHost.appendChild(el);
+    requestAnimationFrame(() => el.classList.add("is-on"));
+    setTimeout(() => { el.classList.remove("is-on"); setTimeout(() => el.remove(), 320); }, ms);
+    return el;
+  }
+
+  /* ---------------- GMFS: files produced by the studios appear on the desktop ---------------- */
+  const FS = window.GMFS || null;
+  const DROP_APPS = new Set(["wasm-image-studio", "wasm-pdf-studio"]);
+  const fileMap = new Map();
+  const filesPanels = new Set();
+  const KIND_ICON = { image: "image", pdf: "pdf", text: "text", other: "files" };
+  const EXT_TYPE = {
+    png: "image/png", jpg: "image/jpeg", jpeg: "image/jpeg", webp: "image/webp", avif: "image/avif",
+    pdf: "application/pdf", txt: "text/plain", md: "text/markdown", csv: "text/csv", json: "application/json",
+  };
+  const typeLabel = (rec) => EXT_TYPE[(rec.name.split(".").pop() || "").toLowerCase()] || rec.type || "file";
+
+  function fileKind(rec) {
+    const t = (rec.type || "").toLowerCase(), n = rec.name.toLowerCase();
+    if (t.startsWith("image/") || /\.(png|jpe?g|webp|avif|gif|bmp)$/.test(n)) return "image";
+    if (t === "application/pdf" || n.endsWith(".pdf")) return "pdf";
+    if (t.startsWith("text/") || /\.(txt|md|csv|json|xml)$/.test(n)) return "text";
+    return "other";
+  }
+  function fileDownload(rec) {
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(rec.blob);
+    a.download = rec.name;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 6000);
+  }
+  function markDragging(on) {
+    document.body.classList.toggle("gm-dragging-file", on);
+    document.querySelectorAll(".gm-win").forEach((w) => {
+      w.classList.toggle("is-droppable", on && DROP_APPS.has(w.dataset.app));
+    });
+  }
+  function wireFileDrag(el, getRec, extraClass) {
+    el.addEventListener("dragstart", (e) => {
+      const rec = getRec();
+      if (!rec) return;
+      markDragging(true);
+      e.dataTransfer.effectAllowed = "copy";
+      e.dataTransfer.setData("text/plain", rec.name);
+      try { e.dataTransfer.items.add(FS.toFile(rec)); } catch (err) { /* older browsers */ }
+      if (extraClass) el.classList.add(extraClass);
+    });
+    el.addEventListener("dragend", () => {
+      markDragging(false);
+      if (extraClass) el.classList.remove(extraClass);
+    });
+  }
+
+  function fileTile(rec) {
+    const kind = fileKind(rec);
+    const el = document.createElement("div");
+    el.className = "gm-file";
+    el.tabIndex = 0;
+    el.setAttribute("role", "button");
+    el.draggable = true;
+    el.dataset.id = rec.id;
+    el.dataset.kind = kind;
+    el.title = `${rec.name} · ${FS.fmtBytes(rec.size)} — drag onto Image Studio or PDF Studio · double-click to download`;
+    el.innerHTML = `<span class="gm-file-glyph" data-kind="${kind}">${svg(KIND_ICON[kind])}</span>
+      <span class="gm-file-name"></span>
+      <small>${FS.fmtBytes(rec.size)}</small>
+      <button class="gm-file-del" type="button" aria-label="Delete file" title="Delete">&#10005;</button>`;
+    el.querySelector(".gm-file-name").textContent = rec.name;
+    el.addEventListener("click", (e) => {
+      if (e.target.closest(".gm-file-del")) return;
+      iconHost.querySelectorAll(".is-sel").forEach((n) => n.classList.remove("is-sel"));
+      el.classList.add("is-sel");
+    });
+    el.addEventListener("dblclick", (e) => { if (!e.target.closest(".gm-file-del")) fileDownload(rec); });
+    el.addEventListener("keydown", (e) => {
+      if (e.key === "Enter") { e.preventDefault(); fileDownload(rec); }
+      else if (e.key === "Delete" || e.key === "Backspace") { e.preventDefault(); FS.remove(rec.id); }
+    });
+    el.querySelector(".gm-file-del").addEventListener("click", (e) => {
+      e.stopPropagation();
+      FS.remove(rec.id);
+      toast(`Deleted <b>${esc(rec.name)}</b> from the desktop`);
+    });
+    wireFileDrag(el, () => fileMap.get(el.dataset.id), "is-dragging");
+    return el;
+  }
+
+  function renderFilesPanel(host, rows) {
+    host.innerHTML = "";
+    if (!rows.length) {
+      host.innerHTML = `<div class="gm-files-empty"><span class="gm-icon-glyph" data-anim="convert" style="--tint:#4D6FFF">${svg("image")}<i class="gm-fx" aria-hidden="true"></i></span>
+        <strong>Nothing saved yet</strong>
+        <p>Convert an image in <b>Image Studio</b> or render a PDF in <b>PDF Studio</b> — the result lands here and on the desktop, ready to drag into the next app.</p></div>`;
+      return;
+    }
+    rows.forEach((rec) => {
+      const kind = fileKind(rec);
+      const row = document.createElement("div");
+      row.className = "gm-files-row";
+      row.draggable = true;
+      row.dataset.id = rec.id;
+      row.innerHTML = `<span class="gm-file-glyph is-sm" data-kind="${kind}">${svg(KIND_ICON[kind])}</span>
+        <span class="gm-files-meta"><b></b><small>${esc(typeLabel(rec))} · ${FS.fmtBytes(rec.size)} · ${new Date(rec.created).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })}</small></span>
+        <button type="button" class="gm-files-btn" data-row-act="download">Download</button>
+        <button type="button" class="gm-files-btn is-danger" data-row-act="delete" aria-label="Delete">&#10005;</button>`;
+      row.querySelector("b").textContent = rec.name;
+      row.querySelector('[data-row-act="download"]').addEventListener("click", () => fileDownload(rec));
+      row.querySelector('[data-row-act="delete"]').addEventListener("click", () => FS.remove(rec.id));
+      wireFileDrag(row, () => fileMap.get(rec.id));
+      host.appendChild(row);
+    });
+  }
+
+  function mountFilesWindow(el) {
+    const body = el.querySelector(".gm-win-body");
+    body.innerHTML = `<div class="gm-files">
+      <header class="gm-files-head">
+        <div><strong id="gm-files-count">—</strong><small>Saved in this browser (IndexedDB) · survives a reload · drag a file onto a studio window</small></div>
+        <div class="gm-files-actions">
+          <button type="button" class="gm-files-btn" data-act="download-all">Download all</button>
+          <button type="button" class="gm-files-btn is-danger" data-act="clear">Clear all</button>
+        </div>
+      </header>
+      <div class="gm-files-list" data-files-list></div>
+    </div>`;
+    const panel = { root: el, list: body.querySelector("[data-files-list]"), count: body.querySelector("#gm-files-count") };
+    filesPanels.add(panel);
+    body.querySelector('[data-act="download-all"]').addEventListener("click", async () => {
+      for (const rec of await FS.list(FS.FOLDER)) { fileDownload(rec); await new Promise((r) => setTimeout(r, 260)); }
+    });
+    body.querySelector('[data-act="clear"]').addEventListener("click", async () => {
+      await FS.clear(FS.FOLDER);
+      toast("Cleared every file from the desktop");
+    });
+    refreshFiles();
+  }
+  function refreshFilesWindows(rows) {
+    filesPanels.forEach((panel) => {
+      if (!panel.root.isConnected) { filesPanels.delete(panel); return; }
+      panel.count.textContent = `${rows.length} file${rows.length === 1 ? "" : "s"} · ${FS.fmtBytes(rows.reduce((s, r) => s + r.size, 0))}`;
+      renderFilesPanel(panel.list, rows);
+    });
+  }
+
+  async function refreshFiles() {
+    if (!FS) return;
+    const rows = await FS.list(FS.FOLDER);
+    fileMap.clear();
+    rows.forEach((r) => fileMap.set(r.id, r));
+    iconHost.querySelectorAll(".gm-file, .gm-file-sep").forEach((n) => n.remove());
+    const tile = iconHost.querySelector('.gm-icon[data-app="my-files"]');
+    if (tile) {
+      tile.dataset.count = String(rows.length);
+      tile.querySelector(".gm-icon-glyph")?.setAttribute("data-count", String(rows.length));
+    }
+    if (rows.length) {
+      // the newest files sit at the very top of the desktop so they are always in view
+      const frag = document.createDocumentFragment();
+      const sep = document.createElement("div");
+      sep.className = "gm-file-sep";
+      sep.innerHTML = `<span>Desktop files</span><small>${rows.length} file${rows.length === 1 ? "" : "s"} · drag one onto a window · double-click to download</small>`;
+      frag.appendChild(sep);
+      const shown = rows.slice(0, 16);
+      shown.forEach((r) => frag.appendChild(fileTile(r)));
+      if (rows.length > shown.length) {
+        const more = document.createElement("div");
+        more.className = "gm-file-more";
+        more.textContent = `+${rows.length - shown.length} more in My Files`;
+        frag.appendChild(more);
+      }
+      iconHost.prepend(frag);
+    }
+    refreshFilesWindows(rows);
+  }
+
+  if (FS) {
+    FS.subscribe(async (ev) => {
+      await refreshFiles();
+      if (ev.action === "add") {
+        const rec = fileMap.get(ev.id);
+        if (rec) toast(`<b>${esc(rec.name)}</b> saved to the desktop · ${FS.fmtBytes(rec.size)}<small>Drag it into Image Studio or PDF Studio</small>`);
+      }
+    });
+  }
+
+  /* drop files straight from the computer onto the desktop → they become desktop files */
+  const desk = $("#gm-desk");
+  desk.addEventListener("dragover", (e) => {
+    if (document.body.classList.contains("gm-dragging-file")) return;
+    if (e.dataTransfer && [...e.dataTransfer.types].includes("Files")) { e.preventDefault(); desk.classList.add("is-drop"); }
+  });
+  desk.addEventListener("dragleave", (e) => { if (e.target === desk) desk.classList.remove("is-drop"); });
+  desk.addEventListener("drop", async (e) => {
+    if (document.body.classList.contains("gm-dragging-file")) return;
+    const files = [...((e.dataTransfer && e.dataTransfer.files) || [])];
+    if (!files.length) return;
+    e.preventDefault();
+    desk.classList.remove("is-drop");
+    for (const f of files) {
+      const name = await FS.uniqueName(f.name, FS.FOLDER);
+      await FS.save(name, f, FS.FOLDER);
+    }
+  });
 
   /* ---------------- start menu ---------------- */
   const startMenu = $("#gm-startmenu");
@@ -437,6 +668,7 @@
 
   /* ---------------- boot ---------------- */
   renderIcons();
+  refreshFiles();
   // pinned dock apps
   APPS.filter((a) => a.dock).forEach((a) => dockButton(a));
   buildStart();

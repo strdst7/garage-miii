@@ -65,7 +65,8 @@ This repository is a **rebranded remake** of an existing tool site, produced wit
 .
 ├── site/                   # The website — this folder is what gets served (static, no build)
 │   ├── index.html          # Desktop workspace (the new homepage)
-│   ├── desktop.css         # Desktop shell: window chrome, icons, dock, start menu, spotlight
+│   ├── desktop.css         # Desktop shell: window chrome, big animated icons, dock, files, toasts
+│   ├── gmfs.js             # IndexedDB file system behind the desktop files (GMFS)
 │   ├── desktop.js          # Window manager, app registry, dock, start menu, ⌘K search
 │   ├── styles.css          # Site styles (palette variables, layout, components)
 │   ├── pages.css           # Styles for generated sub-pages
@@ -153,19 +154,36 @@ The workflow `.github/workflows/pages.yml` runs on every push to `main`: `node r
 `site/index.html` is an OS-style shell, not a scrolling page:
 
 - **Top bar** — Start button, Apps / Switch window / Classic site, a Search button, a "WASM · 100% local" chip and the clock.
-- **Icon grid** — 19 apps: the two WASM studios, 13 category hubs, All Tools, Favorites, Recent, Settings and the classic home.
+- **Icon grid** — 19 apps: the two WASM studios, 13 category hubs, My Files, All Tools, Favorites, Recent, Settings and the classic home. Tiles are 140px with a per-app animation (Image Studio cycles white → black → yellow → green like a conversion, PDF Studio scans, Media pulses, Text types) so the desktop never looks static.
+- **Desktop files** — anything a studio produces lands on the desktop (and in **My Files**) straight away, the way a real OS does it. Drag a tile onto another window to hand the file over, double-click to download, `Delete` to remove, or drop files from your computer onto the desktop to import them.
 - **Windows** — every app is a real page loaded in an `<iframe>` (`…?embed=1` hides the sidebar/topbar/footer). Drag the title bar, resize from the corner, minimise / maximise / close, double-click the title bar to maximise, `⌘W`/`Ctrl+W` closes the top window.
 - **Dock** — pinned apps get a running dot; clicking the focused app minimises it.
 - **Start menu** — every app plus the light/dark toggle.
 - **Spotlight** — `⌘K` / `Ctrl+K` searches all 565 tools by name, keyword and description and opens the result in a window.
 - **Mobile** — below 820px the icons open with a single tap and windows go full-screen between the top bar and dock.
 
+## Files on the desktop (multi-tasking)
+
+`site/gmfs.js` is a tiny browser file system (`window.GMFS`) backed by IndexedDB (database `garage-miii-fs`), so files survive a reload and never leave the device:
+
+```js
+await GMFS.save("holiday.gm.webp", blob);   // → appears on the desktop + in My Files
+await GMFS.list();                          // newest first
+await GMFS.toFile(record);                  // File object, ready for a drop target
+await GMFS.remove(id); await GMFS.clear();
+```
+
+- **Image Studio** saves every converted image to the desktop as `<name>.gm.<ext>` and marks the row "✓ saved to Desktop".
+- **PDF Studio** has an **Images → PDF** panel: drop images on the window (or pick them), reorder, choose *Fit to image* / *A4* / *Letter* and a margin, then **Build PDF**. Each image is re-encoded with MozJPEG WASM and embedded with pdf-lib; the finished PDF is saved to the desktop and immediately opened in the PDFium viewer. Rendered page images and extracted text are saved there too.
+- **Drag & drop** works in both directions: a desktop file tile is draggable (`dataTransfer.items.add(File)`), any open studio window highlights as a drop target, and the studio's `window` drop handler accepts the file. Dropping files from your computer onto the desktop imports them into GMFS.
+- **Cross-frame sync** — the desktop and the studio iframes share IndexedDB and a `BroadcastChannel`, so a file created inside a window shows up on the desktop behind it at once.
+
 ## WASM studios
 
 | Studio | Engine | What it does |
 | --- | --- | --- |
 | **Image Studio** `/tools/wasm-image-studio/` | MozJPEG, libwebp, libavif, squoosh-png (jSquash) | Batch convert to WebP / AVIF / JPEG / PNG, quality slider, lossless WebP, resize the longest side, before/after size per file, download one or all |
-| **PDF Studio** `/tools/wasm-pdf-studio/` | PDFium (`@hyzyla/pdfium`) | Metadata and page sizes, page thumbnails, render pages to PNG / WebP / JPEG at 1×–3×, extract text to a `.txt` |
+| **PDF Studio** `/tools/wasm-pdf-studio/` | PDFium (`@hyzyla/pdfium`) + pdf-lib | Metadata and page sizes, page thumbnails, render pages to PNG / WebP / JPEG at 1×–3×, extract text to a `.txt`, and pack images into a new PDF (Fit / A4 / Letter, margins) |
 
 Both load their `.wasm` binaries from `site/wasm/` (≈ 11 MB total, cached by the browser), run entirely on the visitor's CPU, and never upload a byte. `site/wasm/gm-wasm.js` is the shared wrapper: `decodeImage`, `resizeImageData`, `encodeImage`, `pdfInfo`, `pdfText`, `pdfRender`.
 
