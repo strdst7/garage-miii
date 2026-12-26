@@ -34,19 +34,19 @@ SITE_DESC = ("563 free local browser tools for PDFs, images, video, audio, desig
 
 CATS = [
     # slug, hub name, short noun, colour, blurb, cta
-    ("images", "Image tools", "image", "#4D6FFF", "Edit, convert, optimize and transform images locally.", "Open Images hub"),
-    ("pdf", "PDF tools", "PDF", "#FF6B5E", "Work with PDFs privately. Merge, split, organize, sign and convert.", "Open PDF hub"),
-    ("data", "Data tools", "data", "#B8F34A", "Explore, clean, chart and convert CSV and JSON.", "Open Data hub"),
-    ("developer", "Developer tools", "developer", "#B8A7FF", "Formatters, encoders, decoders, generators and references.", "Open Developer hub"),
-    ("text", "Text tools", "text", "#FFD84D", "Write, count, clean, format and convert text and Markdown.", "Open Text hub"),
-    ("design", "Design tools", "design", "#FF8FC7", "Colour, typography, CSS and layout helpers.", "Open Design hub"),
-    ("files", "File tools", "file", "#5CE1A3", "Inspect, detect, batch-rename and zip files locally.", "Open File tools hub"),
-    ("utilities", "Utilities", "utility", "#FF9F43", "Converters and everyday calculators and generators.", "Open Utilities hub"),
-    ("business", "Business tools", "business", "#D4A373", "Invoices, receipts, quotes, slips and margin calculators.", "Open Business hub"),
-    ("social", "Social media tools", "social media", "#FF5CA8", "Social images, resizes, headers and post formats.", "Open Social hub"),
-    ("security", "Privacy & security", "security", "#46D4E6", "Password, hashing, JWT and encryption tools that stay on-device.", "Open Security hub"),
-    ("media", "Media tools", "media", "#E35BFF", "Video, audio and GIF trimming, inspection and conversion.", "Open Media hub"),
-    ("wasm", "WASM Converters", "WASM", "#0EA5E9", "WebAssembly-powered image and PDF conversion with native-speed codecs inside your browser.", "Open WASM Converters"),
+    ("images", "Image tools", "image", "#2563EB", "Edit, convert, optimize and transform images locally.", "Open Images hub"),
+    ("pdf", "PDF tools", "PDF", "#E11D48", "Work with PDFs privately. Merge, split, organize, sign and convert.", "Open PDF hub"),
+    ("data", "Data tools", "data", "#84CC16", "Explore, clean, chart and convert CSV and JSON.", "Open Data hub"),
+    ("developer", "Developer tools", "developer", "#6D28D9", "Formatters, encoders, decoders, generators and references.", "Open Developer hub"),
+    ("text", "Text tools", "text", "#EAB308", "Write, count, clean, format and convert text and Markdown.", "Open Text hub"),
+    ("design", "Design tools", "design", "#F472B6", "Colour, typography, CSS and layout helpers.", "Open Design hub"),
+    ("files", "File tools", "file", "#16A34A", "Inspect, detect, batch-rename and zip files locally.", "Open File tools hub"),
+    ("utilities", "Utilities", "utility", "#F97316", "Converters and everyday calculators and generators.", "Open Utilities hub"),
+    ("business", "Business tools", "business", "#8B5A2B", "Invoices, receipts, quotes, slips and margin calculators.", "Open Business hub"),
+    ("social", "Social media tools", "social media", "#0EA5E9", "Social images, resizes, headers and post formats.", "Open Social hub"),
+    ("security", "Privacy & security", "security", "#64748B", "Password, hashing, JWT and encryption tools that stay on-device.", "Open Security hub"),
+    ("media", "Media tools", "media", "#D946EF", "Video, audio and GIF trimming, inspection and conversion.", "Open Media hub"),
+    ("wasm", "WASM Converters", "WASM", "#0D9488", "WebAssembly-powered image and PDF conversion with native-speed codecs inside your browser.", "Open WASM Converters"),
 ]
 CAT_BY_SLUG = {c[0]: c for c in CATS}
 N_TOTAL = len(TOOLS)
@@ -128,7 +128,8 @@ def page(route, title, desc, body, extra_js=None, ld=None):
     assert "".join(["jel", "ly"]) not in out.lower(), route
     path = SITE / route.strip("/") / "index.html" if route != "/" else SITE / "index.html"
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(out, encoding="utf8")
+    if not route.startswith("/tools/"):  # site/tools/ is in the gitignored 2 MB push path
+        path.write_text(out, encoding="utf8")
     return out
 
 # ---------- helpers for main blocks ----------

@@ -9,19 +9,19 @@
 .gm-ti--lg{width:54px;height:54px}
 .gm-ti-head{display:flex;align-items:center;gap:12px;margin-bottom:8px}
 .gm-ti-head h1{margin:0}
-.gm-ti[data-c="images"]{--gm-ti:#4D6FFF}
-.gm-ti[data-c="pdf"]{--gm-ti:#FF6B5E}
-.gm-ti[data-c="data"]{--gm-ti:#8FB82A}
-.gm-ti[data-c="developer"]{--gm-ti:#8B72FF}
-.gm-ti[data-c="text"]{--gm-ti:#D9A400}
-.gm-ti[data-c="design"]{--gm-ti:#FF6FB5}
-.gm-ti[data-c="files"]{--gm-ti:#22B27A}
-.gm-ti[data-c="utilities"]{--gm-ti:#F0871F}
-.gm-ti[data-c="business"]{--gm-ti:#B5844E}
-.gm-ti[data-c="social"]{--gm-ti:#FF4D9D}
-.gm-ti[data-c="security"]{--gm-ti:#1FB6CE}
-.gm-ti[data-c="media"]{--gm-ti:#D143F5}
-.gm-ti[data-c="wasm"]{--gm-ti:#0EA5E9}
+.gm-ti[data-c="images"]{--gm-ti:#2563EB}
+.gm-ti[data-c="pdf"]{--gm-ti:#E11D48}
+.gm-ti[data-c="data"]{--gm-ti:#84CC16}
+.gm-ti[data-c="developer"]{--gm-ti:#6D28D9}
+.gm-ti[data-c="text"]{--gm-ti:#EAB308}
+.gm-ti[data-c="design"]{--gm-ti:#F472B6}
+.gm-ti[data-c="files"]{--gm-ti:#16A34A}
+.gm-ti[data-c="utilities"]{--gm-ti:#F97316}
+.gm-ti[data-c="business"]{--gm-ti:#8B5A2B}
+.gm-ti[data-c="social"]{--gm-ti:#0EA5E9}
+.gm-ti[data-c="security"]{--gm-ti:#64748B}
+.gm-ti[data-c="media"]{--gm-ti:#D946EF}
+.gm-ti[data-c="wasm"]{--gm-ti:#0D9488}
 .gm-mot{transform-box:view-box;transform-origin:24px 24.5px;animation-duration:2.4s;animation-timing-function:ease-in-out;animation-iteration-count:infinite;animation-delay:var(--d,0s)}
 .gm-mot[data-a="bob"]{animation-name:gm-a-bob}
 .gm-mot[data-a="drop"]{animation-name:gm-a-drop}
