@@ -1,0 +1,12 @@
+{
+  "id": "remove-background",
+  "name": "Remove Solid Background",
+  "desc": "Make plain or white backgrounds transparent, logos, products, signatures",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "sparkle",
+    "anim": "twinkle"
+  },
+  "keywords": "remove background transparent background background remover cut out make transparent png transparent"
+}

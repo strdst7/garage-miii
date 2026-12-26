@@ -1,0 +1,12 @@
+{
+  "id": "pdf-delete-pages",
+  "name": "Delete Pages",
+  "desc": "Remove unwanted pages",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "cross",
+    "anim": "shake"
+  },
+  "keywords": "delete pages remove pages drop pages"
+}

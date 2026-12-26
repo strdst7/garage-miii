@@ -1,0 +1,12 @@
+{
+  "id": "video-rotate",
+  "name": "Rotate / Flip Video",
+  "desc": "Turn a sideways video upright or mirror it",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "rotate",
+    "anim": "spin"
+  },
+  "keywords": "rotate video flip video mirror video sideways video upside down video portrait video"
+}

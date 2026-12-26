@@ -1,0 +1,12 @@
+{
+  "id": "pdf-delete-blank",
+  "name": "Remove Pages by Range",
+  "desc": "Drop page ranges like 2-4, 9",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "cross",
+    "anim": "shake"
+  },
+  "keywords": "remove range delete range cut pages"
+}

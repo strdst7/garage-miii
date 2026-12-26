@@ -1,0 +1,12 @@
+{
+  "id": "screenshot-stitch-vertical",
+  "name": "Stitch Screenshots (Vertical)",
+  "desc": "Combine screenshots into one long image",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "merge",
+    "anim": "in"
+  },
+  "keywords": "stitch long screenshot combine screenshots scrolling screenshot vertical merge"
+}

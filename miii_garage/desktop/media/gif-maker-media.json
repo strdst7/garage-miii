@@ -1,0 +1,12 @@
+{
+  "id": "gif-maker-media",
+  "name": "Images to GIF",
+  "desc": "Turn a set of images into an animated GIF",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "play",
+    "anim": "pulse"
+  },
+  "keywords": "images to gif gif animation"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "frequency-sweep",
+  "name": "Frequency Sweep",
+  "desc": "A tone gliding from low to high, test speakers and hearing",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "wave",
+    "anim": "eq"
+  },
+  "keywords": "sweep chirp frequency sweep speaker test 20hz 20khz"
+}

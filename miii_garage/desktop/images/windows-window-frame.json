@@ -1,0 +1,12 @@
+{
+  "id": "windows-window-frame",
+  "name": "Windows Window Frame",
+  "desc": "Screenshot in a Windows-style title bar",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "crop",
+    "anim": "crop"
+  },
+  "keywords": "windows window frame mockup device frame screenshot frame"
+}

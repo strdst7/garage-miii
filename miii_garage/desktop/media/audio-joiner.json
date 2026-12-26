@@ -1,0 +1,12 @@
+{
+  "id": "audio-joiner",
+  "name": "Audio Joiner",
+  "desc": "Merge several audio files into one, with gaps or crossfades",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "join audio merge audio combine mp3 audio merger concatenate crossfade"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "macos-window-frame",
+  "name": "macOS Window Frame",
+  "desc": "Screenshot in a macOS window with traffic lights",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "crop",
+    "anim": "crop"
+  },
+  "keywords": "macos window frame mockup device frame screenshot frame"
+}

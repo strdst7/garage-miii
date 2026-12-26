@@ -1,0 +1,12 @@
+{
+  "id": "audio-volume",
+  "name": "Change Audio Volume",
+  "desc": "Make audio louder or quieter, with fades",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "wave",
+    "anim": "eq"
+  },
+  "keywords": "volume louder quieter gain normalize amplify"
+}

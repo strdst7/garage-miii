@@ -1,0 +1,12 @@
+{
+  "id": "pdf-booklet",
+  "name": "PDF Booklet Maker",
+  "desc": "Impose pages for printing and folding into a booklet",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "book",
+    "anim": "open"
+  },
+  "keywords": "booklet saddle stitch zine imposition fold brochure"
+}

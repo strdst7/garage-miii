@@ -1,0 +1,12 @@
+{
+  "id": "signature-extractor",
+  "name": "Signature Extractor",
+  "desc": "Lift a handwritten signature off paper as a transparent PNG",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "sparkle",
+    "anim": "twinkle"
+  },
+  "keywords": "signature transparent signature scan signature signature png e-signature"
+}

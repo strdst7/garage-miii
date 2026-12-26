@@ -1,0 +1,13 @@
+{
+  "id": "pdf-compress",
+  "name": "Compress PDF",
+  "desc": "Reduce PDF file size locally",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "compress",
+    "anim": "squeeze"
+  },
+  "keywords": "compress reduce optimize smaller pdf size shrink",
+  "rank": 1
+}

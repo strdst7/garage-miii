@@ -1,0 +1,12 @@
+{
+  "id": "pdf-bates",
+  "name": "Bates Numbering",
+  "desc": "Sequential legal numbering like ACME-000001",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "hash",
+    "anim": "pulse"
+  },
+  "keywords": "bates bates numbering legal numbering discovery exhibit"
+}

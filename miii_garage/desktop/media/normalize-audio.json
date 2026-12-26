@@ -1,0 +1,12 @@
+{
+  "id": "normalize-audio",
+  "name": "Normalize Audio",
+  "desc": "Raise the level so the loudest peak hits a target",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "wave",
+    "anim": "eq"
+  },
+  "keywords": "normalize peak normalize louder level gain"
+}

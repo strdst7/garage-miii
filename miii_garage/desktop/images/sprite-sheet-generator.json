@@ -1,0 +1,12 @@
+{
+  "id": "sprite-sheet-generator",
+  "name": "Sprite Sheet Generator",
+  "desc": "Pack icons or frames into one PNG with CSS and JSON",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "device",
+    "anim": "bob"
+  },
+  "keywords": "sprite sheet css sprites texture atlas spritesheet game sprites icon sprite"
+}

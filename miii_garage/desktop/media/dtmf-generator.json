@@ -1,0 +1,12 @@
+{
+  "id": "dtmf-generator",
+  "name": "DTMF Tone Generator",
+  "desc": "Telephone keypad tones for any number",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "wave",
+    "anim": "eq"
+  },
+  "keywords": "dtmf touch tone phone tones dial tone keypad"
+}

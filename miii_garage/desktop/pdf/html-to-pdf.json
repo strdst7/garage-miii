@@ -1,0 +1,12 @@
+{
+  "id": "html-to-pdf",
+  "name": "HTML to PDF",
+  "desc": "Print sanitized HTML as a PDF via your browser",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "html to pdf webpage to pdf print html"
+}

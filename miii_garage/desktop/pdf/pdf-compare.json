@@ -1,0 +1,12 @@
+{
+  "id": "pdf-compare",
+  "name": "Compare PDFs",
+  "desc": "Side-by-side, overlay, blink and difference views with per-page change scores",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "diff",
+    "anim": "swap"
+  },
+  "keywords": "compare pdf pdf diff difference changes redline versions"
+}

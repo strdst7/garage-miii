@@ -1,0 +1,12 @@
+{
+  "id": "reverse-audio",
+  "name": "Reverse Audio",
+  "desc": "Play a recording backwards",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "wave",
+    "anim": "eq"
+  },
+  "keywords": "reverse audio backwards reverse sound backmasking"
+}

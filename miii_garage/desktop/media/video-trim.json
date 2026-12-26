@@ -1,0 +1,12 @@
+{
+  "id": "video-trim",
+  "name": "Trim Video",
+  "desc": "Cut a clip out of a video and save it (re-encoded in real time)",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "scissors",
+    "anim": "snip"
+  },
+  "keywords": "trim video cut video clip video shorten video"
+}

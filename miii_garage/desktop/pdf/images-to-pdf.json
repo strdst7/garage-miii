@@ -1,0 +1,12 @@
+{
+  "id": "images-to-pdf",
+  "name": "Images to PDF",
+  "desc": "Combine images into a single PDF",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "jpg to pdf png to pdf images convert scan photos to pdf"
+}

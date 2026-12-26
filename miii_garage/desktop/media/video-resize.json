@@ -1,0 +1,12 @@
+{
+  "id": "video-resize",
+  "name": "Resize Video",
+  "desc": "Scale a video down to any size",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "resize",
+    "anim": "out"
+  },
+  "keywords": "resize video scale video 720p downscale"
+}

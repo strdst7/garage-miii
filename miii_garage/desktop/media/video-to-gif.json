@@ -1,0 +1,12 @@
+{
+  "id": "video-to-gif",
+  "name": "Video to GIF",
+  "desc": "Turn a short clip into an animated GIF",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "play",
+    "anim": "pulse"
+  },
+  "keywords": "gif video to gif animated meme clip mp4 to gif"
+}

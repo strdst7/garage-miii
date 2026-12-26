@@ -1,0 +1,12 @@
+{
+  "id": "threshold-image",
+  "name": "Black & White Threshold",
+  "desc": "Pure black and white, adjustable cutoff",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "threshold binarize 1-bit stencil black white"
+}

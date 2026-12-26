@@ -1,0 +1,12 @@
+{
+  "id": "pdf-add-date",
+  "name": "Add Date to PDF",
+  "desc": "Stamp today’s (or any) date on every page",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "calendar",
+    "anim": "drop"
+  },
+  "keywords": "date stamp add date dated pdf"
+}

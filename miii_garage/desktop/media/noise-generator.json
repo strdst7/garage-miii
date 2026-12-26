@@ -1,0 +1,12 @@
+{
+  "id": "noise-generator",
+  "name": "White / Pink / Brown Noise",
+  "desc": "Noise for focus, sleep or acoustic testing",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "wave",
+    "anim": "eq"
+  },
+  "keywords": "white noise pink noise brown noise noise generator focus sound sleep sound"
+}

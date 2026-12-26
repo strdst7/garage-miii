@@ -1,0 +1,12 @@
+{
+  "id": "remove-silence",
+  "name": "Remove Silence",
+  "desc": "Cut long pauses and trim silent starts and ends",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "wave",
+    "anim": "eq"
+  },
+  "keywords": "remove silence trim silence cut pauses podcast dead air silence remover"
+}

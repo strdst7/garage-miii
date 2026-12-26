@@ -1,0 +1,12 @@
+{
+  "id": "pdf-annotate",
+  "name": "PDF Annotator",
+  "desc": "Highlight, underline, draw and comment",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "pen",
+    "anim": "wiggle"
+  },
+  "keywords": "annotate highlight underline strikethrough draw comment"
+}

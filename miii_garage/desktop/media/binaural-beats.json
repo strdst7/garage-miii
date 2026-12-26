@@ -1,0 +1,12 @@
+{
+  "id": "binaural-beats",
+  "name": "Binaural Beats",
+  "desc": "Slightly different tones in each ear (headphones)",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "wave",
+    "anim": "eq"
+  },
+  "keywords": "binaural beats binaural focus meditation"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "remove-white-background",
+  "name": "Remove White Background",
+  "desc": "Turn white pixels transparent, including inside letters",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "sparkle",
+    "anim": "twinkle"
+  },
+  "keywords": "remove white background white to transparent logo transparent make white transparent"
+}

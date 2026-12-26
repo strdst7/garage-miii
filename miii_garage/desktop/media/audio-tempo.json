@@ -1,0 +1,12 @@
+{
+  "id": "audio-tempo",
+  "name": "Change Tempo (Keep Pitch)",
+  "desc": "Faster or slower audio without the chipmunk effect",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "wave",
+    "anim": "eq"
+  },
+  "keywords": "tempo time stretch slow down without pitch speed up podcast practice speed bpm change"
+}

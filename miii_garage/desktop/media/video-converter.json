@@ -1,0 +1,12 @@
+{
+  "id": "video-converter",
+  "name": "Video Converter (WebM / MP4)",
+  "desc": "Re-encode a video to WebM or MP4, whatever this browser can encode",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "video converter mov to mp4 mp4 to webm webm to mp4 convert video mkv to mp4"
+}

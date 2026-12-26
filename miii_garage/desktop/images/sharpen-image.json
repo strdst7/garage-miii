@@ -1,0 +1,12 @@
+{
+  "id": "sharpen-image",
+  "name": "Sharpen Image",
+  "desc": "Crisper detail",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "sharpen crisp detail unsharp"
+}

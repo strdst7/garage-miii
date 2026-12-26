@@ -1,0 +1,12 @@
+{
+  "id": "pdf-color-space",
+  "name": "PDF Color Space Inspector",
+  "desc": "Image color spaces (RGB, CMYK, gray) and annotation types",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "color space cmyk rgb print ready"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "phone-mockup",
+  "name": "Phone Mockup",
+  "desc": "Screenshot inside a modern phone frame",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "device",
+    "anim": "bob"
+  },
+  "keywords": "phone mockup mockup device frame screenshot frame"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "solarize-image",
+  "name": "Solarize",
+  "desc": "Partially inverted, surreal tones",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "solarize sabattier psychedelic"
+}

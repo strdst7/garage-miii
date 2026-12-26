@@ -1,0 +1,12 @@
+{
+  "id": "metronome",
+  "name": "Metronome",
+  "desc": "Accurate clicks with accents, 30–260 BPM",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "wave",
+    "anim": "eq"
+  },
+  "keywords": "metronome bpm tempo click track beat music practice"
+}

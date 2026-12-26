@@ -1,0 +1,12 @@
+{
+  "id": "audio-converter",
+  "name": "Audio to WAV Converter",
+  "desc": "Convert MP3, M4A, Ogg, FLAC or video audio to WAV (16/24/32-bit, any sample rate)",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "mp3 to wav m4a to wav audio converter flac to wav ogg to wav sample rate"
+}

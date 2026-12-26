@@ -1,0 +1,12 @@
+{
+  "id": "sepia-filter",
+  "name": "Sepia Filter",
+  "desc": "Warm vintage brown tones",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "sepia vintage old photo"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "text-favicon",
+  "name": "Letter / Emoji Favicon",
+  "desc": "A favicon from a letter, initials or an emoji",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "star",
+    "anim": "twinkle"
+  },
+  "keywords": "emoji favicon letter favicon initials icon text favicon monogram"
+}

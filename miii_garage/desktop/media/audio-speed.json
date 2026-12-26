@@ -1,0 +1,12 @@
+{
+  "id": "audio-speed",
+  "name": "Change Audio Speed",
+  "desc": "Speed up or slow down audio (pitch follows, like a tape)",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "wave",
+    "anim": "eq"
+  },
+  "keywords": "audio speed speed up audio slow down audio playback speed nightcore slowed"
+}

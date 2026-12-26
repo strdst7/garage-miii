@@ -1,0 +1,12 @@
+{
+  "id": "stereo-to-mono",
+  "name": "Stereo ↔ Mono",
+  "desc": "Mix to mono, duplicate to stereo, swap or extract channels",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "wave",
+    "anim": "eq"
+  },
+  "keywords": "stereo to mono mono to stereo swap channels left channel right channel split stereo"
+}

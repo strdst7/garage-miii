@@ -1,0 +1,12 @@
+{
+  "id": "mute-video",
+  "name": "Remove Audio from Video",
+  "desc": "A silent copy of your video",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "mute video remove audio silent video"
+}

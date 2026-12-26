@@ -1,0 +1,12 @@
+{
+  "id": "screenshot-stitch-horizontal",
+  "name": "Stitch Images (Side by Side)",
+  "desc": "Join images left to right",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "merge",
+    "anim": "in"
+  },
+  "keywords": "side by side horizontal merge before after join images"
+}

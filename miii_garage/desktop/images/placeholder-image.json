@@ -1,0 +1,12 @@
+{
+  "id": "placeholder-image",
+  "name": "Placeholder Image Generator",
+  "desc": "Dummy images of any size as PNG, JPG, WebP or SVG",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "image",
+    "anim": "pulse"
+  },
+  "keywords": "placeholder dummy image placeholder image mockup image image size fake image"
+}

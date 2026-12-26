@@ -1,0 +1,12 @@
+{
+  "id": "text-to-speech-local",
+  "name": "Browser Text to Speech Reader",
+  "desc": "Read text aloud with adjustable speed, pitch and installed system voices using Web Speech API",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "play",
+    "anim": "pulse"
+  },
+  "keywords": "text to speech browser offline tts reader read text aloud web speech api reader"
+}

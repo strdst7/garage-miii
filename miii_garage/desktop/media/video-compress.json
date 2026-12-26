@@ -1,0 +1,12 @@
+{
+  "id": "video-compress",
+  "name": "Compress Video",
+  "desc": "Smaller video by lowering resolution and bitrate",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "compress",
+    "anim": "squeeze"
+  },
+  "keywords": "compress video reduce video size smaller video video compressor"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "audio-inspector",
+  "name": "Audio Inspector",
+  "desc": "Format, duration, sample rate, tags and waveform",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "info",
+    "anim": "pulse"
+  },
+  "keywords": "audio metadata mp3 wav duration sample rate",
+  "rank": 1
+}

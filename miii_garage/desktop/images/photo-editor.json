@@ -1,0 +1,13 @@
+{
+  "id": "photo-editor",
+  "name": "Photo Editor",
+  "desc": "Crop, adjust, filter, annotate and layer photos",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "crop",
+    "anim": "crop"
+  },
+  "keywords": "image edit crop rotate filter adjust",
+  "rank": 1
+}

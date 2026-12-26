@@ -1,0 +1,12 @@
+{
+  "id": "pdf-attachments",
+  "name": "PDF Attachment Extractor",
+  "desc": "List and save files embedded inside a PDF",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "out",
+    "anim": "out"
+  },
+  "keywords": "pdf attachments embedded files extract attachment portfolio"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "voice-recorder",
+  "name": "Voice Recorder",
+  "desc": "Record audio from your microphone, save as WebM/M4A or WAV",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "mic",
+    "anim": "pulse"
+  },
+  "keywords": "voice recorder audio recorder record audio microphone dictaphone voice memo"
+}

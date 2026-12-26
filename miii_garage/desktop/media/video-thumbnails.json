@@ -1,0 +1,12 @@
+{
+  "id": "video-thumbnails",
+  "name": "Video Thumbnails",
+  "desc": "A grid of evenly spaced thumbnails from a video",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "camera",
+    "anim": "pulse"
+  },
+  "keywords": "thumbnails thumbnail generator storyboard preview grid contact sheet video"
+}

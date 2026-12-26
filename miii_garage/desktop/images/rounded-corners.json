@@ -1,0 +1,12 @@
+{
+  "id": "rounded-corners",
+  "name": "Rounded Corners",
+  "desc": "Round the corners of any image (transparent PNG)",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "crop",
+    "anim": "crop"
+  },
+  "keywords": "rounded corners round image corner radius app icon"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "audio-fade",
+  "name": "Audio Fade In / Out",
+  "desc": "Add smooth fades to a clip",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "wave",
+    "anim": "eq"
+  },
+  "keywords": "fade in fade out audio fade"
+}

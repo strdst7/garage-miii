@@ -1,0 +1,13 @@
+{
+  "id": "video-frames",
+  "name": "Video Frame Extractor",
+  "desc": "Save frames at any time or interval as images",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "camera",
+    "anim": "pulse"
+  },
+  "keywords": "frames extract frames still screenshot video png from video frame grabber",
+  "rank": 1
+}

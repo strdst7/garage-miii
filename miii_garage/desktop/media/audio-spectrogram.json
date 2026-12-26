@@ -1,0 +1,12 @@
+{
+  "id": "audio-spectrogram",
+  "name": "Audio Spectrogram",
+  "desc": "See frequencies over time; find the dominant pitch",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "wave",
+    "anim": "eq"
+  },
+  "keywords": "spectrogram frequency spectrum fft audio visualization pitch"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "remove-metadata",
+  "name": "Remove Metadata",
+  "desc": "Strip EXIF and GPS data without re-encoding",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "info",
+    "anim": "pulse"
+  },
+  "keywords": "remove exif strip metadata gps privacy location clean"
+}

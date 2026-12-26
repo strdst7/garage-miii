@@ -1,0 +1,12 @@
+{
+  "id": "markdown-to-pdf",
+  "name": "Markdown to PDF",
+  "desc": "Print Markdown as a styled PDF (any language)",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "markdown to pdf md to pdf readme to pdf"
+}

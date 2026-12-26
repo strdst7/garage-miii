@@ -1,0 +1,12 @@
+{
+  "id": "meme-generator",
+  "name": "Meme Generator",
+  "desc": "Classic top and bottom text on any image",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "text",
+    "anim": "pulse"
+  },
+  "keywords": "meme meme maker meme generator impact font top text bottom text funny"
+}

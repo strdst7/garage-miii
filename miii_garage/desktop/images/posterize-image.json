@@ -1,0 +1,12 @@
+{
+  "id": "posterize-image",
+  "name": "Posterize Image",
+  "desc": "Reduce to a few color levels",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "posterize poster levels flat colors"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "screen-recorder",
+  "name": "Screen Recorder",
+  "desc": "Record your screen, a window or a tab, with mic and system audio",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "mic",
+    "anim": "pulse"
+  },
+  "keywords": "screen recorder record screen screen capture screencast record tab loom"
+}

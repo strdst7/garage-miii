@@ -1,0 +1,12 @@
+{
+  "id": "tone-generator",
+  "name": "Tone Generator",
+  "desc": "Sine, square, saw and triangle tones at any frequency",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "wave",
+    "anim": "eq"
+  },
+  "keywords": "tone generator frequency generator sine wave test tone 440 hz hearing test"
+}

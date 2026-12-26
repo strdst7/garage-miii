@@ -1,0 +1,13 @@
+{
+  "id": "audio-trimmer",
+  "name": "Audio Trimmer",
+  "desc": "Cut a section of audio and save it as WAV",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "scissors",
+    "anim": "snip"
+  },
+  "keywords": "trim audio cut clip ringtone wav fade",
+  "rank": 1
+}

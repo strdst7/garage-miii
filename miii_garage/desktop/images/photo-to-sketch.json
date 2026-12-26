@@ -1,0 +1,12 @@
+{
+  "id": "photo-to-sketch",
+  "name": "Photo to Pencil Sketch",
+  "desc": "Turn a photo into a pencil drawing",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "sketch pencil drawing photo to sketch line drawing"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "extract-audio",
+  "name": "Extract Audio from Video",
+  "desc": "Save a video’s soundtrack as WAV (trim and fade optional)",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "extract audio video to audio mp4 to wav rip audio soundtrack"
+}

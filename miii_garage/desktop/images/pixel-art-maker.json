@@ -1,0 +1,12 @@
+{
+  "id": "pixel-art-maker",
+  "name": "Pixelate Image",
+  "desc": "Blocky pixel-art look for the whole image",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "pixelate pixel art 8-bit mosaic blocks"
+}

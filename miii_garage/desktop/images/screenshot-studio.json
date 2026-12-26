@@ -1,0 +1,13 @@
+{
+  "id": "screenshot-studio",
+  "name": "Screenshot Studio",
+  "desc": "Frame screenshots with backgrounds, shadows and annotations",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "device",
+    "anim": "bob"
+  },
+  "keywords": "screenshot mockup browser frame background shadow annotate",
+  "rank": 1
+}

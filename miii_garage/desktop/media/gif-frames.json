@@ -1,0 +1,12 @@
+{
+  "id": "gif-frames",
+  "name": "GIF Frame Extractor",
+  "desc": "Split an animated GIF into individual frames",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "camera",
+    "anim": "pulse"
+  },
+  "keywords": "gif frames split gif extract frames animated gif sprite"
+}

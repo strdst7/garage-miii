@@ -1,0 +1,12 @@
+{
+  "id": "video-crop",
+  "name": "Crop Video",
+  "desc": "Crop to 1:1, 9:16, 4:5 or 16:9",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "crop",
+    "anim": "crop"
+  },
+  "keywords": "crop video vertical video square video reels tiktok"
+}

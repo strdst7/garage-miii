@@ -1,0 +1,12 @@
+{
+  "id": "docx-to-pdf",
+  "name": "Word to PDF",
+  "desc": "Convert Word documents (DOCX) to PDF with selectable text",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "word to pdf docx to pdf doc to pdf convert word to pdf word document to pdf microsoft word to pdf"
+}

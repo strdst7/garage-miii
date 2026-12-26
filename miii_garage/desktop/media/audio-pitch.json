@@ -1,0 +1,12 @@
+{
+  "id": "audio-pitch",
+  "name": "Pitch Shifter",
+  "desc": "Shift pitch up or down in semitones, keeping the length",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "wave",
+    "anim": "eq"
+  },
+  "keywords": "pitch shift change key transpose pitch changer semitones voice changer"
+}

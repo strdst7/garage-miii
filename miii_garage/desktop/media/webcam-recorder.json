@@ -1,0 +1,12 @@
+{
+  "id": "webcam-recorder",
+  "name": "Webcam Recorder",
+  "desc": "Record video from your camera and microphone",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "mic",
+    "anim": "pulse"
+  },
+  "keywords": "webcam recorder record webcam camera recorder video message record video"
+}

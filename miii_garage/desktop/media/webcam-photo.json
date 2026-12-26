@@ -1,0 +1,12 @@
+{
+  "id": "webcam-photo",
+  "name": "Webcam Photo",
+  "desc": "Take photos with your camera, with a countdown",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "camera",
+    "anim": "pulse"
+  },
+  "keywords": "webcam photo take photo camera selfie photo booth webcam test"
+}

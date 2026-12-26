@@ -1,0 +1,12 @@
+{
+  "id": "vignette-effect",
+  "name": "Vignette",
+  "desc": "Darken the edges to focus attention",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "vignette dark corners focus"
+}

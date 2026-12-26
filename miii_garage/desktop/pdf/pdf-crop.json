@@ -1,0 +1,12 @@
+{
+  "id": "pdf-crop",
+  "name": "Crop PDF",
+  "desc": "Trim page margins, with automatic white-space detection",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "crop",
+    "anim": "crop"
+  },
+  "keywords": "crop pdf trim pdf remove margins cut pdf margins crop box white space"
+}

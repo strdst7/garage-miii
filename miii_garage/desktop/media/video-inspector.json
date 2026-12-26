@@ -1,0 +1,12 @@
+{
+  "id": "video-inspector",
+  "name": "Video Metadata",
+  "desc": "Duration, resolution and frame preview",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "info",
+    "anim": "pulse"
+  },
+  "keywords": "video metadata duration resolution mp4 webm info"
+}

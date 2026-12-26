@@ -1,0 +1,12 @@
+{
+  "id": "audio-waveform",
+  "name": "Waveform Viewer",
+  "desc": "Render a waveform image for any audio file",
+  "cat": "media",
+  "icon": {
+    "base": "media",
+    "motif": "wave",
+    "anim": "eq"
+  },
+  "keywords": "waveform audio visualization peaks png waveform"
+}
