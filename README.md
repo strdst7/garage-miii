@@ -173,8 +173,8 @@ await GMFS.toFile(record);                  // File object, ready for a drop tar
 await GMFS.remove(id); await GMFS.clear();
 ```
 
-- **Image Studio** saves every converted image to the desktop as `<name>.gm.<ext>` and marks the row "✓ saved to Desktop".
-- **PDF Studio** has an **Images → PDF** panel: drop images on the window (or pick them), reorder, choose *Fit to image* / *A4* / *Letter* and a margin, then **Build PDF**. Each image is re-encoded with MozJPEG WASM and embedded with pdf-lib; the finished PDF is saved to the desktop and immediately opened in the PDFium viewer. Rendered page images and extracted text are saved there too.
+- **Image Converter** saves every converted image to the desktop as `<name>.gm.<ext>` and marks the row "✓ saved to Desktop".
+- **PDF Converter** has an **Images → PDF** panel: drop images on the window (or pick them), reorder, choose *Fit to image* / *A4* / *Letter* and a margin, then **Build PDF**. Each image is re-encoded with MozJPEG WASM and embedded with pdf-lib; the finished PDF is saved to the desktop and immediately opened in the PDFium viewer. Rendered page images and extracted text are saved there too.
 - **Drag & drop** works in both directions: a desktop file tile is draggable (`dataTransfer.items.add(File)`), any open studio window highlights as a drop target, and the studio's `window` drop handler accepts the file. Dropping files from your computer onto the desktop imports them into GMFS.
 - **Cross-frame sync** — the desktop and the studio iframes share IndexedDB and a `BroadcastChannel`, so a file created inside a window shows up on the desktop behind it at once.
 
@@ -182,8 +182,8 @@ await GMFS.remove(id); await GMFS.clear();
 
 | Studio | Engine | What it does |
 | --- | --- | --- |
-| **Image Studio** `/tools/wasm-image-studio/` | MozJPEG, libwebp, libavif, squoosh-png (jSquash) | Batch convert to WebP / AVIF / JPEG / PNG, quality slider, lossless WebP, resize the longest side, before/after size per file, download one or all |
-| **PDF Studio** `/tools/wasm-pdf-studio/` | PDFium (`@hyzyla/pdfium`) + pdf-lib | Metadata and page sizes, page thumbnails, render pages to PNG / WebP / JPEG at 1×–3×, extract text to a `.txt`, and pack images into a new PDF (Fit / A4 / Letter, margins) |
+| **Image Converter** `/tools/wasm-image-studio/` | MozJPEG, libwebp, libavif, squoosh-png (jSquash) | Batch convert to WebP / AVIF / JPEG / PNG, quality slider, lossless WebP, resize the longest side, before/after size per file, download one or all |
+| **PDF Converter** `/tools/wasm-pdf-studio/` | PDFium (`@hyzyla/pdfium`) + pdf-lib | Metadata and page sizes, page thumbnails, render pages to PNG / WebP / JPEG at 1×–3×, extract text to a `.txt`, and pack images into a new PDF (Fit / A4 / Letter, margins) |
 
 Both load their `.wasm` binaries from `site/wasm/` (≈ 11 MB total, cached by the browser), run entirely on the visitor's CPU, and never upload a byte. `site/wasm/gm-wasm.js` is the shared wrapper: `decodeImage`, `resizeImageData`, `encodeImage`, `pdfInfo`, `pdfText`, `pdfRender`.
 

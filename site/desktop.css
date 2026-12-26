@@ -159,7 +159,7 @@ html[data-theme="dark"] .gm-chip { color: #6ee7a8; }
 }
 @keyframes gm-sweep { 0%, 30% { transform: translateX(-130%); } 70%, 100% { transform: translateX(130%); } }
 
-/* PDF Studio + PDF — one page is cut in two, the halves slide apart, then merge back into one */
+/* PDF Converter — one page is cut in two, the halves slide apart, then merge back into one */
 @keyframes gm-cut-h1 { 0%, 16% { transform: translateX(0) scaleX(0.5); } 34%, 60% { transform: translateX(-3.4px) scaleX(1); } 84%, 100% { transform: translateX(0) scaleX(0.5); } }
 @keyframes gm-cut-h2 { 0%, 16% { transform: translateX(0) scaleX(0.5); } 34%, 60% { transform: translateX(3.4px) scaleX(1); } 84%, 100% { transform: translateX(0) scaleX(0.5); } }
 @keyframes gm-cut-line { 0%, 16% { opacity: 0; } 30%, 64% { opacity: 0.8; } 82%, 100% { opacity: 0; } }

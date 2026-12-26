@@ -1,4 +1,4 @@
-/* Garage Miii — Image Studio: WebAssembly image compression & conversion.
+/* Garage Miii — Image Converter: WebAssembly image compression & conversion.
    Codecs: mozjpeg (JPEG), libwebp (WebP), squoosh-png (PNG), libavif (AVIF). All local. */
 import { decodeImage, resizeImageData, encodeImage } from "../wasm/gm-wasm.js";
 

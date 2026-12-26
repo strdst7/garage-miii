@@ -111,8 +111,8 @@ for path in sorted(OUT.rglob("*")):
                 ic["src"] = PREFIX + ic["src"].lstrip("/")
         m["shortcuts"] = [
             {"name": "Desktop", "url": PREFIX},
-            {"name": "WASM Image Studio", "url": PREFIX + "tools/wasm-image-studio/"},
-            {"name": "WASM PDF Studio", "url": PREFIX + "tools/wasm-pdf-studio/"},
+            {"name": "Image Converter", "url": PREFIX + "tools/wasm-image-studio/"},
+            {"name": "PDF Converter", "url": PREFIX + "tools/wasm-pdf-studio/"},
             {"name": "All Tools", "url": PREFIX + "all-tools/"},
         ]
         path.write_text(json.dumps(m, ensure_ascii=False, indent=2), encoding="utf8")

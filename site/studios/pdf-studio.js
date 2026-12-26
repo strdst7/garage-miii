@@ -1,4 +1,4 @@
-/* Garage Miii — PDF Studio: PDFium (Chrome's PDF engine) compiled to WebAssembly.
+/* Garage Miii — PDF Converter: PDFium (Chrome's PDF engine) compiled to WebAssembly.
    Inspect documents, render pages to images, extract text — and pack images into a new PDF.
    Everything runs in this tab, and what it produces lands on the desktop (GMFS). */
 import { pdfInfo, pdfText, pdfRender, decodeImage, encodeImage } from "../wasm/gm-wasm.js";
@@ -134,7 +134,7 @@ buildBtn.addEventListener("click", async () => {
     const doc = await PDFDocument.create();
     doc.setTitle(`${base} (Garage Miii)`);
     doc.setAuthor("Garage Miii");
-    doc.setCreator("Garage Miii PDF Studio — WASM");
+    doc.setCreator("Garage Miii PDF Converter — WASM");
     doc.setProducer("Garage Miii · MozJPEG WASM + pdf-lib");
     for (let i = 0; i < images.length; i++) {
       buildStatus.textContent = `Encoding image ${i + 1} of ${images.length} with MozJPEG WASM…`;

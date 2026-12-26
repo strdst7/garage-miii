@@ -54,25 +54,23 @@
 
   /* ---------------- app registry ---------------- */
   const APPS = [
-    { id: "wasm-image-studio", name: "Image Studio", tag: "WASM", icon: "image", tint: "#4D6FFF", anim: "ink", route: "/tools/wasm-image-studio/", dock: true },
-    { id: "wasm-pdf-studio", name: "PDF Studio", tag: "WASM", icon: "pdf", tint: "#FF6B5E", anim: "split", art: "split", route: "/tools/wasm-pdf-studio/", dock: true },
+    { id: "wasm-image-studio", name: "Image Converter", tag: "WASM", icon: "image", tint: "#4D6FFF", anim: "ink", route: "/tools/wasm-image-studio/", dock: true },
+    { id: "wasm-pdf-studio", name: "PDF Converter", tag: "WASM", icon: "pdf", tint: "#FF6B5E", anim: "split", art: "split", route: "/tools/wasm-pdf-studio/", dock: true },
     { id: "my-files", name: "My Files", tag: "", icon: "files", tint: "#1E9E6A", anim: "folder", art: "folder", custom: "files" },
-    { id: "media", name: "Media", tag: "", icon: "media", tint: "#E35BFF", anim: "wave", art: "wave", route: "/media/", dock: true },
-    { id: "text", name: "Text", tag: "", icon: "text", tint: "#D9A400", anim: "type", art: "type", route: "/text/", dock: true },
-    { id: "images", name: "Images", tag: "", icon: "images", tint: "#4D6FFF", anim: "ink", route: "/images/" },
-    { id: "pdf", name: "PDF", tag: "", icon: "pdf", tint: "#FF6B5E", anim: "split", art: "split", route: "/pdf/" },
-    { id: "data", name: "Data", tag: "", icon: "data", tint: "#5E8A1E", anim: "grow", route: "/data/" },
-    { id: "developer", name: "Developer", tag: "", icon: "developer", tint: "#6D5BD0", anim: "code", route: "/developer/" },
-    { id: "design", name: "Design", tag: "", icon: "design", tint: "#D6538F", anim: "shape", route: "/design/" },
-    { id: "utilities", name: "Utilities", tag: "", icon: "utilities", tint: "#D97A16", anim: "twist", route: "/utilities/" },
-    { id: "business", name: "Business", tag: "", icon: "business", tint: "#A97742", anim: "lift", route: "/business/" },
-    { id: "social", name: "Social", tag: "", icon: "social", tint: "#D6337F", anim: "net", route: "/social/" },
-    { id: "security", name: "Security", tag: "", icon: "security", tint: "#128A9C", anim: "shield", route: "/security/" },
+    { id: "media", name: "Video & Audio", tag: "", icon: "media", tint: "#E35BFF", anim: "wave", art: "wave", route: "/media/", dock: true },
+    { id: "text", name: "Text Tools", tag: "", icon: "text", tint: "#D9A400", anim: "type", art: "type", route: "/text/", dock: true },
+    { id: "data", name: "CSV & JSON", tag: "", icon: "data", tint: "#5E8A1E", anim: "grow", route: "/data/" },
+    { id: "developer", name: "Dev Tools", tag: "", icon: "developer", tint: "#6D5BD0", anim: "code", route: "/developer/" },
+    { id: "design", name: "Design Tools", tag: "", icon: "design", tint: "#D6538F", anim: "shape", route: "/design/" },
+    { id: "utilities", name: "Everyday Tools", tag: "", icon: "utilities", tint: "#D97A16", anim: "twist", route: "/utilities/" },
+    { id: "business", name: "Business Docs", tag: "", icon: "business", tint: "#A97742", anim: "lift", route: "/business/" },
+    { id: "social", name: "Social Images", tag: "", icon: "social", tint: "#D6337F", anim: "net", route: "/social/" },
+    { id: "security", name: "Security Tools", tag: "", icon: "security", tint: "#128A9C", anim: "shield", route: "/security/" },
     { id: "all-tools", name: "All Tools", tag: "565", icon: "grid", tint: "#111318", anim: "cells", route: "/all-tools/", dock: true, dark: true },
     { id: "favorites", name: "Favorites", tag: "", icon: "star", tint: "#B45309", anim: "twinkle", route: "/favorites/", minor: true },
     { id: "recent", name: "Recent", tag: "", icon: "clock", tint: "#475569", anim: "tick", route: "/recent/", minor: true, dark: true },
     { id: "settings", name: "Settings", tag: "", icon: "gear", tint: "#64748B", anim: "spin", route: "/settings/", minor: true },
-    { id: "home", name: "Classic Home", tag: "", icon: "home", tint: "#111318", anim: "lift", route: "/home/", minor: true, dark: true },
+    { id: "home", name: "Classic Site", tag: "", icon: "home", tint: "#111318", anim: "lift", route: "/home/", minor: true, dark: true },
   ];
   const appById = Object.fromEntries(APPS.map((a) => [a.id, a]));
   const TINTS = { images: "#4D6FFF", pdf: "#FF6B5E", data: "#5E8A1E", developer: "#6D5BD0", text: "#D9A400", design: "#D6538F", files: "#1E9E6A", utilities: "#D97A16", business: "#A97742", social: "#D6337F", security: "#128A9C", media: "#E35BFF", wasm: "#0EA5E9" };
@@ -395,7 +393,7 @@
     el.draggable = true;
     el.dataset.id = rec.id;
     el.dataset.kind = kind;
-    el.title = `${rec.name} · ${FS.fmtBytes(rec.size)} — drag onto Image Studio or PDF Studio · double-click to download`;
+    el.title = `${rec.name} · ${FS.fmtBytes(rec.size)} — drag onto Image Converter or PDF Converter · double-click to download`;
     el.innerHTML = `<span class="gm-file-glyph" data-kind="${kind}">${svg(KIND_ICON[kind])}</span>
       <span class="gm-file-name"></span>
       <small>${FS.fmtBytes(rec.size)}</small>
@@ -425,7 +423,7 @@
     if (!rows.length) {
       host.innerHTML = `<div class="gm-files-empty"><span class="gm-icon-glyph" data-anim="ink" style="--tint:#4D6FFF">${svg("image")}<i class="gm-fx" aria-hidden="true"></i></span>
         <strong>Nothing saved yet</strong>
-        <p>Convert an image in <b>Image Studio</b> or render a PDF in <b>PDF Studio</b> — the result lands here and on the desktop, ready to drag into the next app.</p></div>`;
+        <p>Convert an image in <b>Image Converter</b> or render a PDF in <b>PDF Converter</b> — the result lands here and on the desktop, ready to drag into the next app.</p></div>`;
       return;
     }
     rows.forEach((rec) => {
@@ -513,7 +511,7 @@
       await refreshFiles();
       if (ev.action === "add") {
         const rec = fileMap.get(ev.id);
-        if (rec) toast(`<b>${esc(rec.name)}</b> saved to the desktop · ${FS.fmtBytes(rec.size)}<small>Drag it into Image Studio or PDF Studio</small>`);
+        if (rec) toast(`<b>${esc(rec.name)}</b> saved to the desktop · ${FS.fmtBytes(rec.size)}<small>Drag it into Image Converter or PDF Converter</small>`);
       }
     });
   }

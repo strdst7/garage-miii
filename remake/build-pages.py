@@ -29,7 +29,7 @@ CATS = [
     ("social", "Social media tools", "social media", "#FF5CA8", "Social images, resizes, headers and post formats.", "Open Social hub"),
     ("security", "Privacy & security", "security", "#46D4E6", "Password, hashing, JWT and encryption tools that stay on-device.", "Open Security hub"),
     ("media", "Media tools", "media", "#E35BFF", "Video, audio and GIF trimming, inspection and conversion.", "Open Media hub"),
-    ("wasm", "WASM Studios", "WASM", "#0EA5E9", "WebAssembly-powered image and PDF studios with native-speed codecs inside your browser.", "Open WASM Studios"),
+    ("wasm", "WASM Converters", "WASM", "#0EA5E9", "WebAssembly-powered image and PDF conversion with native-speed codecs inside your browser.", "Open WASM Converters"),
 ]
 CAT_BY_SLUG = {c[0]: c for c in CATS}
 N_TOTAL = len(TOOLS)
