@@ -35,6 +35,8 @@ mirror();
 
 /* ---------- file input ---------- */
 input.addEventListener("change", () => { handleFiles(input.files); input.value = ""; });
+/* a file picked or dropped before this module finished loading is still picked up */
+if (input.files && input.files.length) handleFiles(input.files);
 drop.addEventListener("click", () => input.click());
 drop.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); input.click(); } });
 ["dragenter", "dragover"].forEach((ev) => drop.addEventListener(ev, (e) => { e.preventDefault(); drop.classList.add("is-over"); }));

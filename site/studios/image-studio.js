@@ -41,6 +41,8 @@ function markDirty() {
 
 /* ---------- adding files ---------- */
 input.addEventListener("change", () => addFiles(input.files));
+/* a file picked or dropped before this module finished loading is still picked up */
+if (input.files && input.files.length) addFiles(input.files);
 drop.addEventListener("click", () => input.click());
 drop.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); input.click(); } });
 ["dragenter", "dragover"].forEach((ev) => drop.addEventListener(ev, (e) => { e.preventDefault(); drop.classList.add("is-over"); }));
