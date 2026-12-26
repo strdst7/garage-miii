@@ -1,0 +1,7825 @@
+{
+"photo-editor": {
+"toolId": "photo-editor",
+"toolName": "Photo Editor",
+"impl": "photo-editor",
+"bundle": "image",
+"category": "images",
+"preset": {},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"screenshot-studio": {
+"toolId": "screenshot-studio",
+"toolName": "Screenshot Studio",
+"impl": "screenshot-studio",
+"bundle": "image",
+"category": "images",
+"preset": {},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"image-compress": {
+"toolId": "image-compress",
+"toolName": "Image Compressor",
+"impl": "image-compress",
+"bundle": "image",
+"category": "images",
+"preset": {},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"image-convert": {
+"toolId": "image-convert",
+"toolName": "Image Converter",
+"impl": "image-convert",
+"bundle": "image",
+"category": "images",
+"preset": {},
+"hint": null,
+"accepts": [
+"image",
+"svg"
+],
+"multiple": true
+},
+"image-resize": {
+"toolId": "image-resize",
+"toolName": "Image Resizer",
+"impl": "image-resize",
+"bundle": "image",
+"category": "images",
+"preset": {},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"image-crop": {
+"toolId": "image-crop",
+"toolName": "Image Cropper",
+"impl": "photo-editor",
+"bundle": "image",
+"category": "images",
+"preset": {
+"mode": "crop"
+},
+"hint": "Drag the handles to crop, or choose an aspect ratio. Export when done.",
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"image-rotate": {
+"toolId": "image-rotate",
+"toolName": "Image Rotator",
+"impl": "photo-editor",
+"bundle": "image",
+"category": "images",
+"preset": {
+"mode": "crop"
+},
+"hint": "Use Rotate, Flip and Straighten in the panel, then export.",
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"image-metadata": {
+"toolId": "image-metadata",
+"toolName": "Image Metadata",
+"impl": "image-metadata",
+"bundle": "image",
+"category": "images",
+"preset": {},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"remove-metadata": {
+"toolId": "remove-metadata",
+"toolName": "Remove Metadata",
+"impl": "image-metadata",
+"bundle": "image",
+"category": "images",
+"preset": {
+"strip": true
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"image-optimizer": {
+"toolId": "image-optimizer",
+"toolName": "Image Optimizer",
+"impl": "image-compress",
+"bundle": "image",
+"category": "images",
+"preset": {
+"format": "image/webp",
+"quality": 80,
+"maxSide": 2560
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"batch-images": {
+"toolId": "batch-images",
+"toolName": "Batch Image Processor",
+"impl": "batch-images",
+"bundle": "image",
+"category": "files",
+"preset": {},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"batch-resize": {
+"toolId": "batch-resize",
+"toolName": "Batch Resize",
+"impl": "batch-images",
+"bundle": "image",
+"category": "images",
+"preset": {
+"op": "resize"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"batch-convert": {
+"toolId": "batch-convert",
+"toolName": "Batch Converter",
+"impl": "batch-images",
+"bundle": "image",
+"category": "images",
+"preset": {
+"op": "convert"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"batch-compress": {
+"toolId": "batch-compress",
+"toolName": "Batch Compressor",
+"impl": "batch-images",
+"bundle": "image",
+"category": "images",
+"preset": {
+"op": "compress"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"image-redact": {
+"toolId": "image-redact",
+"toolName": "Blur & Redact",
+"impl": "image-redact",
+"bundle": "image",
+"category": "images",
+"preset": {},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"image-pixelate": {
+"toolId": "image-pixelate",
+"toolName": "Pixelate",
+"impl": "image-redact",
+"bundle": "image",
+"category": "images",
+"preset": {
+"tool": "pixelate"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"image-split": {
+"toolId": "image-split",
+"toolName": "Image Splitter",
+"impl": "image-split",
+"bundle": "image",
+"category": "images",
+"preset": {},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"image-combine": {
+"toolId": "image-combine",
+"toolName": "Image Combiner",
+"impl": "image-combine",
+"bundle": "image",
+"category": "images",
+"preset": {},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"contact-sheet": {
+"toolId": "contact-sheet",
+"toolName": "Contact Sheet",
+"impl": "contact-sheet",
+"bundle": "image",
+"category": "images",
+"preset": {},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"color-extractor": {
+"toolId": "color-extractor",
+"toolName": "Color Extractor",
+"impl": "color-extractor",
+"bundle": "image",
+"category": "images",
+"preset": {},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"image-palette": {
+"toolId": "image-palette",
+"toolName": "Palette from Image",
+"impl": "color-extractor",
+"bundle": "image",
+"category": "images",
+"preset": {
+"count": 6
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"image-dimensions": {
+"toolId": "image-dimensions",
+"toolName": "Image Dimensions",
+"impl": "image-metadata",
+"bundle": "image",
+"category": "images",
+"preset": {
+"focus": "dimensions"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"image-compare": {
+"toolId": "image-compare",
+"toolName": "Image Compare",
+"impl": "image-compare",
+"bundle": "image",
+"category": "images",
+"preset": {},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"image-watermark": {
+"toolId": "image-watermark",
+"toolName": "Image Watermark",
+"impl": "image-watermark",
+"bundle": "image",
+"category": "images",
+"preset": {},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"images-to-pdf": {
+"toolId": "images-to-pdf",
+"toolName": "Images to PDF",
+"impl": "images-to-pdf",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"image-filters": {
+"toolId": "image-filters",
+"toolName": "Image Filters",
+"impl": "photo-editor",
+"bundle": "image",
+"category": "images",
+"preset": {
+"mode": "filters"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"image-effects": {
+"toolId": "image-effects",
+"toolName": "Image Effects",
+"impl": "image-effects",
+"bundle": "image",
+"category": "images",
+"preset": {},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"grayscale-image": {
+"toolId": "grayscale-image",
+"toolName": "Grayscale Image",
+"impl": "image-effects",
+"bundle": "image",
+"category": "images",
+"preset": {
+"effect": "grayscale"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"sepia-filter": {
+"toolId": "sepia-filter",
+"toolName": "Sepia Filter",
+"impl": "image-effects",
+"bundle": "image",
+"category": "images",
+"preset": {
+"effect": "sepia"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"invert-image": {
+"toolId": "invert-image",
+"toolName": "Invert Colors",
+"impl": "image-effects",
+"bundle": "image",
+"category": "images",
+"preset": {
+"effect": "invert"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"duotone-generator": {
+"toolId": "duotone-generator",
+"toolName": "Duotone Effect",
+"impl": "image-effects",
+"bundle": "image",
+"category": "images",
+"preset": {
+"effect": "duotone"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"posterize-image": {
+"toolId": "posterize-image",
+"toolName": "Posterize Image",
+"impl": "image-effects",
+"bundle": "image",
+"category": "images",
+"preset": {
+"effect": "posterize"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"threshold-image": {
+"toolId": "threshold-image",
+"toolName": "Black & White Threshold",
+"impl": "image-effects",
+"bundle": "image",
+"category": "images",
+"preset": {
+"effect": "threshold"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"emboss-image": {
+"toolId": "emboss-image",
+"toolName": "Emboss Effect",
+"impl": "image-effects",
+"bundle": "image",
+"category": "images",
+"preset": {
+"effect": "emboss"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"edge-detection": {
+"toolId": "edge-detection",
+"toolName": "Edge Detection",
+"impl": "image-effects",
+"bundle": "image",
+"category": "images",
+"preset": {
+"effect": "edges"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"photo-to-sketch": {
+"toolId": "photo-to-sketch",
+"toolName": "Photo to Pencil Sketch",
+"impl": "image-effects",
+"bundle": "image",
+"category": "images",
+"preset": {
+"effect": "sketch"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"halftone-generator": {
+"toolId": "halftone-generator",
+"toolName": "Halftone Generator",
+"impl": "image-effects",
+"bundle": "image",
+"category": "images",
+"preset": {
+"effect": "halftone"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"pixel-art-maker": {
+"toolId": "pixel-art-maker",
+"toolName": "Pixelate Image",
+"impl": "image-effects",
+"bundle": "image",
+"category": "images",
+"preset": {
+"effect": "pixelate"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"colorize-image": {
+"toolId": "colorize-image",
+"toolName": "Colorize Image",
+"impl": "image-effects",
+"bundle": "image",
+"category": "images",
+"preset": {
+"effect": "colorize"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"vignette-effect": {
+"toolId": "vignette-effect",
+"toolName": "Vignette",
+"impl": "image-effects",
+"bundle": "image",
+"category": "images",
+"preset": {
+"effect": "vignette"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"film-grain": {
+"toolId": "film-grain",
+"toolName": "Film Grain",
+"impl": "image-effects",
+"bundle": "image",
+"category": "images",
+"preset": {
+"effect": "grain"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"blur-image": {
+"toolId": "blur-image",
+"toolName": "Blur Image",
+"impl": "image-effects",
+"bundle": "image",
+"category": "images",
+"preset": {
+"effect": "blur"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"sharpen-image": {
+"toolId": "sharpen-image",
+"toolName": "Sharpen Image",
+"impl": "image-effects",
+"bundle": "image",
+"category": "images",
+"preset": {
+"effect": "sharpen"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"gamma-correction": {
+"toolId": "gamma-correction",
+"toolName": "Gamma Correction",
+"impl": "image-effects",
+"bundle": "image",
+"category": "images",
+"preset": {
+"effect": "gamma"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"hue-shift": {
+"toolId": "hue-shift",
+"toolName": "Hue Shift",
+"impl": "image-effects",
+"bundle": "image",
+"category": "images",
+"preset": {
+"effect": "hue-saturation"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"solarize-image": {
+"toolId": "solarize-image",
+"toolName": "Solarize",
+"impl": "image-effects",
+"bundle": "image",
+"category": "images",
+"preset": {
+"effect": "solarize"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"image-color-blindness": {
+"toolId": "image-color-blindness",
+"toolName": "Color Blindness Check (Image)",
+"impl": "color-blindness-simulator",
+"bundle": "image",
+"category": "images",
+"preset": {},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"image-viewer": {
+"toolId": "image-viewer",
+"toolName": "Image Viewer",
+"impl": "image-viewer",
+"bundle": "image",
+"category": "images",
+"preset": {},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"image-transform": {
+"toolId": "image-transform",
+"toolName": "Rotate, Flip & Crop (Batch)",
+"impl": "image-transform",
+"bundle": "image",
+"category": "images",
+"preset": {
+"focus": "rotate"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"image-flip": {
+"toolId": "image-flip",
+"toolName": "Image Flipper",
+"impl": "image-transform",
+"bundle": "image",
+"category": "images",
+"preset": {
+"focus": "rotate",
+"flip": "h"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"batch-rotate": {
+"toolId": "batch-rotate",
+"toolName": "Batch Rotate",
+"impl": "image-transform",
+"bundle": "image",
+"category": "images",
+"preset": {
+"focus": "rotate"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"batch-crop": {
+"toolId": "batch-crop",
+"toolName": "Batch Crop to Ratio",
+"impl": "image-transform",
+"bundle": "image",
+"category": "images",
+"preset": {
+"focus": "crop"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"image-border": {
+"toolId": "image-border",
+"toolName": "Add Border & Frame",
+"impl": "image-transform",
+"bundle": "image",
+"category": "images",
+"preset": {
+"focus": "frame"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"rounded-corners": {
+"toolId": "rounded-corners",
+"toolName": "Rounded Corners",
+"impl": "image-transform",
+"bundle": "image",
+"category": "images",
+"preset": {
+"focus": "round"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"circle-crop": {
+"toolId": "circle-crop",
+"toolName": "Circle Crop",
+"impl": "image-transform",
+"bundle": "image",
+"category": "images",
+"preset": {
+"focus": "crop",
+"shape": "circle"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"screenshot-stitch-vertical": {
+"toolId": "screenshot-stitch-vertical",
+"toolName": "Stitch Screenshots (Vertical)",
+"impl": "image-combine",
+"bundle": "image",
+"category": "images",
+"preset": {
+"direction": "vertical"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"screenshot-stitch-horizontal": {
+"toolId": "screenshot-stitch-horizontal",
+"toolName": "Stitch Images (Side by Side)",
+"impl": "image-combine",
+"bundle": "image",
+"category": "images",
+"preset": {
+"direction": "horizontal"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"browser-mockup": {
+"toolId": "browser-mockup",
+"toolName": "Browser Mockup",
+"impl": "screenshot-studio",
+"bundle": "image",
+"category": "images",
+"preset": {
+"frame": "browser"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"macos-window-frame": {
+"toolId": "macos-window-frame",
+"toolName": "macOS Window Frame",
+"impl": "screenshot-studio",
+"bundle": "image",
+"category": "images",
+"preset": {
+"frame": "macos"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"windows-window-frame": {
+"toolId": "windows-window-frame",
+"toolName": "Windows Window Frame",
+"impl": "screenshot-studio",
+"bundle": "image",
+"category": "images",
+"preset": {
+"frame": "windows"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"phone-mockup": {
+"toolId": "phone-mockup",
+"toolName": "Phone Mockup",
+"impl": "screenshot-studio",
+"bundle": "image",
+"category": "images",
+"preset": {
+"frame": "phone"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"laptop-mockup": {
+"toolId": "laptop-mockup",
+"toolName": "Laptop Mockup",
+"impl": "screenshot-studio",
+"bundle": "image",
+"category": "images",
+"preset": {
+"frame": "laptop"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"jpg-to-png": {
+"toolId": "jpg-to-png",
+"toolName": "JPG to PNG",
+"impl": "image-convert",
+"bundle": "image",
+"category": "images",
+"preset": {
+"format": "image/png"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"png-to-jpg": {
+"toolId": "png-to-jpg",
+"toolName": "PNG to JPG",
+"impl": "image-convert",
+"bundle": "image",
+"category": "images",
+"preset": {
+"format": "image/jpeg"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"jpg-to-webp": {
+"toolId": "jpg-to-webp",
+"toolName": "JPG to WebP",
+"impl": "image-convert",
+"bundle": "image",
+"category": "images",
+"preset": {
+"format": "image/webp"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"png-to-webp": {
+"toolId": "png-to-webp",
+"toolName": "PNG to WebP",
+"impl": "image-convert",
+"bundle": "image",
+"category": "images",
+"preset": {
+"format": "image/webp"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"webp-to-jpg": {
+"toolId": "webp-to-jpg",
+"toolName": "WebP to JPG",
+"impl": "image-convert",
+"bundle": "image",
+"category": "images",
+"preset": {
+"format": "image/jpeg"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"webp-to-png": {
+"toolId": "webp-to-png",
+"toolName": "WebP to PNG",
+"impl": "image-convert",
+"bundle": "image",
+"category": "images",
+"preset": {
+"format": "image/png"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"avif-to-jpg": {
+"toolId": "avif-to-jpg",
+"toolName": "AVIF to JPG",
+"impl": "image-convert",
+"bundle": "image",
+"category": "images",
+"preset": {
+"format": "image/jpeg"
+},
+"hint": "AVIF decoding needs Chrome, Edge, Firefox or Safari 16+.",
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"avif-to-png": {
+"toolId": "avif-to-png",
+"toolName": "AVIF to PNG",
+"impl": "image-convert",
+"bundle": "image",
+"category": "images",
+"preset": {
+"format": "image/png"
+},
+"hint": "AVIF decoding needs Chrome, Edge, Firefox or Safari 16+.",
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"bmp-to-png": {
+"toolId": "bmp-to-png",
+"toolName": "BMP to PNG",
+"impl": "image-convert",
+"bundle": "image",
+"category": "images",
+"preset": {
+"format": "image/png"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"gif-to-png": {
+"toolId": "gif-to-png",
+"toolName": "GIF to PNG",
+"impl": "image-convert",
+"bundle": "image",
+"category": "images",
+"preset": {
+"format": "image/png"
+},
+"hint": "Converts the first frame of animated GIFs.",
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"gif-maker": {
+"toolId": "gif-maker",
+"toolName": "GIF Maker",
+"impl": "gif-maker",
+"bundle": "image",
+"category": "images",
+"preset": {},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"favicon-generator": {
+"toolId": "favicon-generator",
+"toolName": "Favicon Generator",
+"impl": "favicon-generator",
+"bundle": "image",
+"category": "images",
+"preset": {},
+"hint": null,
+"accepts": [
+"image",
+"svg"
+],
+"multiple": false
+},
+"text-favicon": {
+"toolId": "text-favicon",
+"toolName": "Letter / Emoji Favicon",
+"impl": "favicon-generator",
+"bundle": "image",
+"category": "images",
+"preset": {
+"source": "text"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"image-to-ico": {
+"toolId": "image-to-ico",
+"toolName": "Image to ICO",
+"impl": "favicon-generator",
+"bundle": "image",
+"category": "images",
+"preset": {
+"mode": "ico"
+},
+"hint": null,
+"accepts": [
+"image",
+"svg"
+],
+"multiple": false
+},
+"app-icon-generator": {
+"toolId": "app-icon-generator",
+"toolName": "App Icon Generator",
+"impl": "favicon-generator",
+"bundle": "image",
+"category": "images",
+"preset": {
+"mode": "app"
+},
+"hint": null,
+"accepts": [
+"image",
+"svg"
+],
+"multiple": false
+},
+"remove-background": {
+"toolId": "remove-background",
+"toolName": "Remove Solid Background",
+"impl": "background-remover",
+"bundle": "image",
+"category": "images",
+"preset": {
+"mode": "flood"
+},
+"hint": "Works for plain or near-solid backgrounds. Busy photo backgrounds need an AI model, which isn\u2019t used here.",
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"remove-white-background": {
+"toolId": "remove-white-background",
+"toolName": "Remove White Background",
+"impl": "background-remover",
+"bundle": "image",
+"category": "images",
+"preset": {
+"mode": "global",
+"color": "#ffffff"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"signature-extractor": {
+"toolId": "signature-extractor",
+"toolName": "Signature Extractor",
+"impl": "background-remover",
+"bundle": "image",
+"category": "images",
+"preset": {
+"mode": "global"
+},
+"hint": "Photograph the signature on plain paper in even light, then raise the tolerance until the paper disappears.",
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"green-screen-remover": {
+"toolId": "green-screen-remover",
+"toolName": "Green Screen Remover",
+"impl": "background-remover",
+"bundle": "image",
+"category": "images",
+"preset": {
+"mode": "chroma"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"meme-generator": {
+"toolId": "meme-generator",
+"toolName": "Meme Generator",
+"impl": "image-caption",
+"bundle": "image",
+"category": "images",
+"preset": {
+"mode": "meme"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"add-caption": {
+"toolId": "add-caption",
+"toolName": "Add Caption to Image",
+"impl": "image-caption",
+"bundle": "image",
+"category": "images",
+"preset": {
+"mode": "caption"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"add-text-to-image": {
+"toolId": "add-text-to-image",
+"toolName": "Add Text to Image",
+"impl": "image-caption",
+"bundle": "image",
+"category": "images",
+"preset": {
+"mode": "text"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"image-to-ascii": {
+"toolId": "image-to-ascii",
+"toolName": "Image to ASCII Art",
+"impl": "image-ascii",
+"bundle": "image",
+"category": "images",
+"preset": {},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"sprite-sheet-generator": {
+"toolId": "sprite-sheet-generator",
+"toolName": "Sprite Sheet Generator",
+"impl": "sprite-sheet",
+"bundle": "image",
+"category": "images",
+"preset": {},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"placeholder-image": {
+"toolId": "placeholder-image",
+"toolName": "Placeholder Image Generator",
+"impl": "placeholder-image",
+"bundle": "image",
+"category": "images",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"image-to-base64": {
+"toolId": "image-to-base64",
+"toolName": "Image to Base64",
+"impl": "base64",
+"bundle": "dev",
+"category": "images",
+"preset": {
+"tab": "file"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"pdf-studio": {
+"toolId": "pdf-studio",
+"toolName": "PDF Studio",
+"impl": "pdf-studio",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": true
+},
+"pdf-editor": {
+"toolId": "pdf-editor",
+"toolName": "PDF Editor",
+"impl": "pdf-editor",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {},
+"hint": "Editing existing text is a visual replacement: the old words are covered and your new text is drawn on top. Pages with redactions are flattened into images, so the hidden content is really gone.",
+"accepts": [
+"pdf"
+],
+"multiple": true
+},
+"pdf-viewer": {
+"toolId": "pdf-viewer",
+"toolName": "PDF Viewer",
+"impl": "pdf-viewer",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-compress": {
+"toolId": "pdf-compress",
+"toolName": "Compress PDF",
+"impl": "pdf-compress",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-merge": {
+"toolId": "pdf-merge",
+"toolName": "Merge PDF",
+"impl": "pdf-merge",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": true
+},
+"pdf-split": {
+"toolId": "pdf-split",
+"toolName": "Split PDF",
+"impl": "pdf-split",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-extract": {
+"toolId": "pdf-extract",
+"toolName": "Extract Pages",
+"impl": "pdf-split",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"mode": "extract"
+},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-delete-pages": {
+"toolId": "pdf-delete-pages",
+"toolName": "Delete Pages",
+"impl": "pdf-studio",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"focus": "delete"
+},
+"hint": "Select pages (Shift-click for a range), press Delete, then Export PDF.",
+"accepts": [
+"pdf"
+],
+"multiple": true
+},
+"pdf-reorder": {
+"toolId": "pdf-reorder",
+"toolName": "Reorder Pages",
+"impl": "pdf-studio",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"focus": "reorder"
+},
+"hint": "Drag pages to reorder them, or select pages and press Alt+\u2190 / Alt+\u2192.",
+"accepts": [
+"pdf"
+],
+"multiple": true
+},
+"pdf-rotate": {
+"toolId": "pdf-rotate",
+"toolName": "Rotate Pages",
+"impl": "pdf-studio",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"focus": "rotate"
+},
+"hint": "Select pages and press R to rotate right or Shift+R to rotate left.",
+"accepts": [
+"pdf"
+],
+"multiple": true
+},
+"pdf-duplicate": {
+"toolId": "pdf-duplicate",
+"toolName": "Duplicate Pages",
+"impl": "pdf-studio",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"focus": "duplicate"
+},
+"hint": "Select pages and press \u2318D / Ctrl+D to duplicate them.",
+"accepts": [
+"pdf"
+],
+"multiple": true
+},
+"pdf-reverse": {
+"toolId": "pdf-reverse",
+"toolName": "Reverse Pages",
+"impl": "pdf-studio",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"focus": "reverse"
+},
+"hint": "Choose Reverse in the panel, it reverses all pages, or only the selected ones.",
+"accepts": [
+"pdf"
+],
+"multiple": true
+},
+"pdf-organizer": {
+"toolId": "pdf-organizer",
+"toolName": "Page Organizer",
+"impl": "pdf-studio",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"focus": "organize"
+},
+"hint": "Drag to reorder. Select pages to rotate, duplicate, delete or extract them.",
+"accepts": [
+"pdf"
+],
+"multiple": true
+},
+"pdf-annotate": {
+"toolId": "pdf-annotate",
+"toolName": "PDF Annotator",
+"impl": "pdf-studio",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"focus": "annotate"
+},
+"hint": "Double-click a page to open it. Use the tool rail to highlight, draw or add text.",
+"accepts": [
+"pdf"
+],
+"multiple": true
+},
+"pdf-sign": {
+"toolId": "pdf-sign",
+"toolName": "Sign PDF",
+"impl": "pdf-studio",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"focus": "sign"
+},
+"hint": "Open a page, choose Signature in the tool rail, then drag it into place.",
+"accepts": [
+"pdf"
+],
+"multiple": true
+},
+"pdf-to-images": {
+"toolId": "pdf-to-images",
+"toolName": "PDF to Images",
+"impl": "pdf-to-images",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-to-text": {
+"toolId": "pdf-to-text",
+"toolName": "PDF to Text",
+"impl": "pdf-to-text",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-inspector": {
+"toolId": "pdf-inspector",
+"toolName": "PDF Metadata",
+"impl": "pdf-inspector",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-remove-metadata": {
+"toolId": "pdf-remove-metadata",
+"toolName": "Remove PDF Metadata",
+"impl": "pdf-inspector",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"view": "strip"
+},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-size-analyzer": {
+"toolId": "pdf-size-analyzer",
+"toolName": "PDF Size Analyzer",
+"impl": "pdf-inspector",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"view": "size"
+},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-watermark": {
+"toolId": "pdf-watermark",
+"toolName": "Add Watermark",
+"impl": "pdf-watermark",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-page-numbers": {
+"toolId": "pdf-page-numbers",
+"toolName": "Add Page Numbers",
+"impl": "pdf-page-numbers",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-images": {
+"toolId": "pdf-images",
+"toolName": "Extract PDF Images",
+"impl": "pdf-images",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-screenshot": {
+"toolId": "pdf-screenshot",
+"toolName": "PDF Screenshot",
+"impl": "pdf-viewer",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"capture": true
+},
+"hint": "Drag a rectangle on any page to capture it.",
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-delete-blank": {
+"toolId": "pdf-delete-blank",
+"toolName": "Remove Pages by Range",
+"impl": "pdf-split",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"mode": "remove"
+},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-compare": {
+"toolId": "pdf-compare",
+"toolName": "Compare PDFs",
+"impl": "pdf-compare",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": true
+},
+"pdf-redact": {
+"toolId": "pdf-redact",
+"toolName": "Redact PDF (secure)",
+"impl": "pdf-redact",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-header-footer": {
+"toolId": "pdf-header-footer",
+"toolName": "PDF Header & Footer",
+"impl": "pdf-stamp",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"mode": "header-footer"
+},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-add-date": {
+"toolId": "pdf-add-date",
+"toolName": "Add Date to PDF",
+"impl": "pdf-stamp",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"mode": "date"
+},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-bates": {
+"toolId": "pdf-bates",
+"toolName": "Bates Numbering",
+"impl": "pdf-stamp",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"mode": "bates"
+},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-flatten": {
+"toolId": "pdf-flatten",
+"toolName": "Flatten PDF Form",
+"impl": "pdf-flatten",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-structure": {
+"toolId": "pdf-structure",
+"toolName": "PDF Structure Inspector",
+"impl": "pdf-structure",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-page-counter": {
+"toolId": "pdf-page-counter",
+"toolName": "PDF Page Counter",
+"impl": "pdf-structure",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"tab": "overview"
+},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-page-dimensions": {
+"toolId": "pdf-page-dimensions",
+"toolName": "PDF Page Size & Orientation",
+"impl": "pdf-structure",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"tab": "pages"
+},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-version": {
+"toolId": "pdf-version",
+"toolName": "PDF Version Checker",
+"impl": "pdf-structure",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"tab": "overview"
+},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-fonts": {
+"toolId": "pdf-fonts",
+"toolName": "PDF Font Inspector",
+"impl": "pdf-structure",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"tab": "fonts"
+},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-attachments": {
+"toolId": "pdf-attachments",
+"toolName": "PDF Attachment Extractor",
+"impl": "pdf-structure",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"tab": "attachments"
+},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-color-space": {
+"toolId": "pdf-color-space",
+"toolName": "PDF Color Space Inspector",
+"impl": "pdf-structure",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"tab": "images"
+},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"text-to-pdf": {
+"toolId": "text-to-pdf",
+"toolName": "Text to PDF",
+"impl": "text-to-pdf",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"source": "text"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"markdown-to-pdf": {
+"toolId": "markdown-to-pdf",
+"toolName": "Markdown to PDF",
+"impl": "text-to-pdf",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"source": "markdown"
+},
+"hint": null,
+"accepts": [
+"markdown"
+],
+"multiple": false
+},
+"docx-to-pdf": {
+"toolId": "docx-to-pdf",
+"toolName": "Word to PDF",
+"impl": "office-to-pdf",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"kind": "docx"
+},
+"hint": "Layout follows the document closely (text, tables, images, headers). Old .doc files need to be saved as .docx first.",
+"accepts": [],
+"multiple": false
+},
+"pptx-to-pdf": {
+"toolId": "pptx-to-pdf",
+"toolName": "PowerPoint to PDF",
+"impl": "office-to-pdf",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"kind": "pptx"
+},
+"hint": "Slides keep their text, shapes, images and charts; animations become still slides. Old .ppt files need to be saved as .pptx first.",
+"accepts": [],
+"multiple": false
+},
+"html-to-pdf": {
+"toolId": "html-to-pdf",
+"toolName": "HTML to PDF",
+"impl": "text-to-pdf",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"source": "html"
+},
+"hint": null,
+"accepts": [
+"html"
+],
+"multiple": false
+},
+"pdf-word-counter": {
+"toolId": "pdf-word-counter",
+"toolName": "PDF Word Counter",
+"impl": "pdf-text-stats",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"mode": "stats"
+},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-to-html": {
+"toolId": "pdf-to-html",
+"toolName": "PDF to HTML",
+"impl": "pdf-text-stats",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"mode": "html"
+},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-presentation": {
+"toolId": "pdf-presentation",
+"toolName": "PDF Presentation Mode",
+"impl": "pdf-present",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-to-webp": {
+"toolId": "pdf-to-webp",
+"toolName": "PDF to WebP",
+"impl": "pdf-to-images",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"format": "image/webp"
+},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-to-jpg": {
+"toolId": "pdf-to-jpg",
+"toolName": "PDF to JPG",
+"impl": "pdf-to-images",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"format": "image/jpeg"
+},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-to-png": {
+"toolId": "pdf-to-png",
+"toolName": "PDF to PNG",
+"impl": "pdf-to-images",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"format": "image/png"
+},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-extract-odd-even": {
+"toolId": "pdf-extract-odd-even",
+"toolName": "Extract Odd or Even Pages",
+"impl": "pdf-split",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"mode": "extract"
+},
+"hint": "Type \u201codd\u201d or \u201ceven\u201d as the page range.",
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-unlock": {
+"toolId": "pdf-unlock",
+"toolName": "Unlock PDF",
+"impl": "pdf-password",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"mode": "unlock"
+},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-protect": {
+"toolId": "pdf-protect",
+"toolName": "Protect PDF",
+"impl": "pdf-password",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"mode": "protect"
+},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-change-password": {
+"toolId": "pdf-change-password",
+"toolName": "Change PDF Password",
+"impl": "pdf-password",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"mode": "change"
+},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-restrict": {
+"toolId": "pdf-restrict",
+"toolName": "Restrict PDF Permissions",
+"impl": "pdf-password",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"mode": "restrict"
+},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-n-up": {
+"toolId": "pdf-n-up",
+"toolName": "N-up PDF (Pages per Sheet)",
+"impl": "pdf-layout",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"mode": "nup"
+},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-booklet": {
+"toolId": "pdf-booklet",
+"toolName": "PDF Booklet Maker",
+"impl": "pdf-layout",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"mode": "booklet"
+},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-crop": {
+"toolId": "pdf-crop",
+"toolName": "Crop PDF",
+"impl": "pdf-layout",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"mode": "crop"
+},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-resize": {
+"toolId": "pdf-resize",
+"toolName": "Resize PDF Pages",
+"impl": "pdf-layout",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"mode": "resize"
+},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-margins": {
+"toolId": "pdf-margins",
+"toolName": "Add Margins to PDF",
+"impl": "pdf-layout",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"mode": "margins"
+},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": false
+},
+"pdf-interleave": {
+"toolId": "pdf-interleave",
+"toolName": "Merge Front & Back Scans",
+"impl": "pdf-layout",
+"bundle": "pdf",
+"category": "pdf",
+"preset": {
+"mode": "alternate"
+},
+"hint": null,
+"accepts": [
+"pdf"
+],
+"multiple": true
+},
+"csv-studio": {
+"toolId": "csv-studio",
+"toolName": "CSV Studio",
+"impl": "csv-studio",
+"bundle": "data",
+"category": "data",
+"preset": {},
+"hint": null,
+"accepts": [
+"csv"
+],
+"multiple": false
+},
+"json-studio": {
+"toolId": "json-studio",
+"toolName": "JSON Studio",
+"impl": "json-studio",
+"bundle": "data",
+"category": "data",
+"preset": {},
+"hint": null,
+"accepts": [
+"json"
+],
+"multiple": false
+},
+"csv-analyzer": {
+"toolId": "csv-analyzer",
+"toolName": "CSV Analyzer",
+"impl": "csv-studio",
+"bundle": "data",
+"category": "data",
+"preset": {
+"tab": "columns"
+},
+"hint": null,
+"accepts": [
+"csv"
+],
+"multiple": false
+},
+"csv-cleaner": {
+"toolId": "csv-cleaner",
+"toolName": "CSV Cleaner",
+"impl": "csv-studio",
+"bundle": "data",
+"category": "data",
+"preset": {
+"tab": "table",
+"focus": "clean"
+},
+"hint": "Cleaning operations are in the panel on the right. Every change can be undone.",
+"accepts": [
+"csv"
+],
+"multiple": false
+},
+"csv-chart": {
+"toolId": "csv-chart",
+"toolName": "CSV Charts",
+"impl": "csv-studio",
+"bundle": "data",
+"category": "data",
+"preset": {
+"tab": "chart"
+},
+"hint": null,
+"accepts": [
+"csv"
+],
+"multiple": false
+},
+"csv-duplicates": {
+"toolId": "csv-duplicates",
+"toolName": "Duplicate Row Finder",
+"impl": "csv-studio",
+"bundle": "data",
+"category": "data",
+"preset": {
+"tab": "table",
+"focus": "clean"
+},
+"hint": "The duplicate count is shown above the table. Use \u201cDedupe\u201d in Clean dataset to remove them.",
+"accepts": [
+"csv"
+],
+"multiple": false
+},
+"csv-missing": {
+"toolId": "csv-missing",
+"toolName": "Missing Value Analyzer",
+"impl": "csv-studio",
+"bundle": "data",
+"category": "data",
+"preset": {
+"tab": "columns"
+},
+"hint": null,
+"accepts": [
+"csv"
+],
+"multiple": false
+},
+"csv-split-column": {
+"toolId": "csv-split-column",
+"toolName": "Column Splitter",
+"impl": "csv-studio",
+"bundle": "data",
+"category": "data",
+"preset": {
+"tab": "table",
+"focus": "clean"
+},
+"hint": "Select a column header, then use \u201cSplit column\u201d in the panel.",
+"accepts": [
+"csv"
+],
+"multiple": false
+},
+"csv-merge-columns": {
+"toolId": "csv-merge-columns",
+"toolName": "Column Merger",
+"impl": "csv-studio",
+"bundle": "data",
+"category": "data",
+"preset": {
+"tab": "table",
+"focus": "clean"
+},
+"hint": "Select a column header, then use \u201cMerge columns\u201d in the panel.",
+"accepts": [
+"csv"
+],
+"multiple": false
+},
+"csv-sort-filter": {
+"toolId": "csv-sort-filter",
+"toolName": "Sort & Filter Data",
+"impl": "csv-studio",
+"bundle": "data",
+"category": "data",
+"preset": {
+"tab": "table"
+},
+"hint": "Click a column header to sort. Add filters above the table.",
+"accepts": [
+"csv"
+],
+"multiple": false
+},
+"csv-to-json": {
+"toolId": "csv-to-json",
+"toolName": "CSV to JSON",
+"impl": "json-csv",
+"bundle": "data",
+"category": "data",
+"preset": {
+"direction": "csv-to-json"
+},
+"hint": null,
+"accepts": [
+"csv"
+],
+"multiple": false
+},
+"json-to-csv": {
+"toolId": "json-to-csv",
+"toolName": "JSON to CSV",
+"impl": "json-csv",
+"bundle": "data",
+"category": "data",
+"preset": {
+"direction": "json-to-csv"
+},
+"hint": null,
+"accepts": [
+"json"
+],
+"multiple": false
+},
+"json-formatter": {
+"toolId": "json-formatter",
+"toolName": "JSON Formatter",
+"impl": "json-studio",
+"bundle": "data",
+"category": "data",
+"preset": {
+"view": "raw"
+},
+"hint": null,
+"accepts": [
+"json"
+],
+"multiple": false
+},
+"json-validator": {
+"toolId": "json-validator",
+"toolName": "JSON Validator",
+"impl": "json-studio",
+"bundle": "data",
+"category": "data",
+"preset": {
+"view": "raw"
+},
+"hint": null,
+"accepts": [
+"json"
+],
+"multiple": false
+},
+"json-viewer": {
+"toolId": "json-viewer",
+"toolName": "JSON Viewer",
+"impl": "json-studio",
+"bundle": "data",
+"category": "data",
+"preset": {
+"view": "tree"
+},
+"hint": null,
+"accepts": [
+"json"
+],
+"multiple": false
+},
+"json-schema": {
+"toolId": "json-schema",
+"toolName": "JSON Schema Generator",
+"impl": "json-studio",
+"bundle": "data",
+"category": "data",
+"preset": {
+"view": "schema"
+},
+"hint": null,
+"accepts": [
+"json"
+],
+"multiple": false
+},
+"json-diff": {
+"toolId": "json-diff",
+"toolName": "JSON Diff",
+"impl": "diff-checker",
+"bundle": "data",
+"category": "data",
+"preset": {
+"mode": "json"
+},
+"hint": null,
+"accepts": [
+"json"
+],
+"multiple": true
+},
+"tsv-to-csv": {
+"toolId": "tsv-to-csv",
+"toolName": "TSV to CSV",
+"impl": "csv-convert",
+"bundle": "data",
+"category": "data",
+"preset": {
+"mode": "convert",
+"from": "tsv",
+"to": "csv"
+},
+"hint": null,
+"accepts": [
+"csv",
+"text"
+],
+"multiple": false
+},
+"csv-to-tsv": {
+"toolId": "csv-to-tsv",
+"toolName": "CSV to TSV",
+"impl": "csv-convert",
+"bundle": "data",
+"category": "data",
+"preset": {
+"mode": "convert",
+"to": "tsv"
+},
+"hint": null,
+"accepts": [
+"csv"
+],
+"multiple": false
+},
+"csv-delimiter-converter": {
+"toolId": "csv-delimiter-converter",
+"toolName": "CSV Delimiter Converter",
+"impl": "csv-convert",
+"bundle": "data",
+"category": "data",
+"preset": {
+"mode": "convert"
+},
+"hint": null,
+"accepts": [
+"csv"
+],
+"multiple": false
+},
+"csv-validator": {
+"toolId": "csv-validator",
+"toolName": "CSV Validator",
+"impl": "csv-convert",
+"bundle": "data",
+"category": "data",
+"preset": {
+"mode": "validate"
+},
+"hint": null,
+"accepts": [
+"csv"
+],
+"multiple": false
+},
+"csv-formatter": {
+"toolId": "csv-formatter",
+"toolName": "CSV Formatter",
+"impl": "csv-convert",
+"bundle": "data",
+"category": "data",
+"preset": {
+"mode": "convert"
+},
+"hint": null,
+"accepts": [
+"csv"
+],
+"multiple": false
+},
+"statistics-calculator": {
+"toolId": "statistics-calculator",
+"toolName": "Statistics Calculator",
+"impl": "statistics-calculator",
+"bundle": "data",
+"category": "data",
+"preset": {},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"standard-deviation": {
+"toolId": "standard-deviation",
+"toolName": "Standard Deviation Calculator",
+"impl": "statistics-calculator",
+"bundle": "data",
+"category": "data",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"percentile-calculator": {
+"toolId": "percentile-calculator",
+"toolName": "Percentile Calculator",
+"impl": "statistics-calculator",
+"bundle": "data",
+"category": "data",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"regex-tester": {
+"toolId": "regex-tester",
+"toolName": "Regex Tester",
+"impl": "regex-tester",
+"bundle": "dev",
+"category": "developer",
+"preset": {},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"regex-library": {
+"toolId": "regex-library",
+"toolName": "Regex Patterns",
+"impl": "regex-tester",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"library": true
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"diff-checker": {
+"toolId": "diff-checker",
+"toolName": "Diff Checker",
+"impl": "diff-checker",
+"bundle": "data",
+"category": "developer",
+"preset": {},
+"hint": null,
+"accepts": [
+"text",
+"json",
+"markdown",
+"sql",
+"csv"
+],
+"multiple": true
+},
+"jwt-decoder": {
+"toolId": "jwt-decoder",
+"toolName": "JWT Decoder",
+"impl": "jwt-decoder",
+"bundle": "dev",
+"category": "developer",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"base64": {
+"toolId": "base64",
+"toolName": "Base64 Encoder",
+"impl": "base64",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"dir": "encode"
+},
+"hint": null,
+"accepts": [
+"any"
+],
+"multiple": false
+},
+"base64-decode": {
+"toolId": "base64-decode",
+"toolName": "Base64 Decoder",
+"impl": "base64",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"dir": "decode"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"url-encoder": {
+"toolId": "url-encoder",
+"toolName": "URL Encoder",
+"impl": "url-encoder",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"dir": "encode"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"url-decoder": {
+"toolId": "url-decoder",
+"toolName": "URL Decoder",
+"impl": "url-encoder",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"dir": "decode"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"html-entities": {
+"toolId": "html-entities",
+"toolName": "HTML Encoder",
+"impl": "html-entities",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"dir": "encode"
+},
+"hint": null,
+"accepts": [
+"text",
+"html"
+],
+"multiple": false
+},
+"html-decode": {
+"toolId": "html-decode",
+"toolName": "HTML Decoder",
+"impl": "html-entities",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"dir": "decode"
+},
+"hint": null,
+"accepts": [
+"text",
+"html"
+],
+"multiple": false
+},
+"hash-generator": {
+"toolId": "hash-generator",
+"toolName": "Hash Generator",
+"impl": "hash-generator",
+"bundle": "dev",
+"category": "developer",
+"preset": {},
+"hint": null,
+"accepts": [
+"any"
+],
+"multiple": false
+},
+"uuid-generator": {
+"toolId": "uuid-generator",
+"toolName": "UUID Generator",
+"impl": "uuid-generator",
+"bundle": "dev",
+"category": "developer",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"nanoid-generator": {
+"toolId": "nanoid-generator",
+"toolName": "Nano ID Generator",
+"impl": "uuid-generator",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"kind": "nanoid"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"timestamp-converter": {
+"toolId": "timestamp-converter",
+"toolName": "Timestamp Converter",
+"impl": "timestamp-converter",
+"bundle": "dev",
+"category": "developer",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"unix-timestamp": {
+"toolId": "unix-timestamp",
+"toolName": "Unix Timestamp",
+"impl": "timestamp-converter",
+"bundle": "dev",
+"category": "utilities",
+"preset": {
+"now": true
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"sql-formatter": {
+"toolId": "sql-formatter",
+"toolName": "SQL Formatter",
+"impl": "sql-formatter",
+"bundle": "dev",
+"category": "developer",
+"preset": {},
+"hint": null,
+"accepts": [
+"sql"
+],
+"multiple": false
+},
+"sql-minifier": {
+"toolId": "sql-minifier",
+"toolName": "SQL Minifier",
+"impl": "sql-formatter",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"mode": "minify"
+},
+"hint": null,
+"accepts": [
+"sql"
+],
+"multiple": false
+},
+"yaml-formatter": {
+"toolId": "yaml-formatter",
+"toolName": "YAML Formatter",
+"impl": "yaml-formatter",
+"bundle": "dev",
+"category": "developer",
+"preset": {},
+"hint": null,
+"accepts": [
+"yaml"
+],
+"multiple": false
+},
+"yaml-json": {
+"toolId": "yaml-json",
+"toolName": "YAML \u21c4 JSON",
+"impl": "yaml-formatter",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"mode": "to-json"
+},
+"hint": null,
+"accepts": [
+"yaml",
+"json"
+],
+"multiple": false
+},
+"xml-formatter": {
+"toolId": "xml-formatter",
+"toolName": "XML Formatter",
+"impl": "xml-formatter",
+"bundle": "dev",
+"category": "developer",
+"preset": {},
+"hint": null,
+"accepts": [
+"xml"
+],
+"multiple": false
+},
+"xml-validator": {
+"toolId": "xml-validator",
+"toolName": "XML Validator",
+"impl": "xml-formatter",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"mode": "validate"
+},
+"hint": null,
+"accepts": [
+"xml"
+],
+"multiple": false
+},
+"cron-helper": {
+"toolId": "cron-helper",
+"toolName": "Cron Expression Helper",
+"impl": "cron-helper",
+"bundle": "dev",
+"category": "developer",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"http-status": {
+"toolId": "http-status",
+"toolName": "HTTP Status Codes",
+"impl": "http-status",
+"bundle": "dev",
+"category": "developer",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"mime-lookup": {
+"toolId": "mime-lookup",
+"toolName": "MIME Type Lookup",
+"impl": "mime-lookup",
+"bundle": "dev",
+"category": "developer",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"user-agent": {
+"toolId": "user-agent",
+"toolName": "User-Agent Inspector",
+"impl": "user-agent",
+"bundle": "dev",
+"category": "developer",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"browser-info": {
+"toolId": "browser-info",
+"toolName": "Browser Info",
+"impl": "browser-info",
+"bundle": "dev",
+"category": "developer",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"keyboard-tester": {
+"toolId": "keyboard-tester",
+"toolName": "Keyboard Inspector",
+"impl": "keyboard-tester",
+"bundle": "dev",
+"category": "developer",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"hex-encoder": {
+"toolId": "hex-encoder",
+"toolName": "Hex Encoder",
+"impl": "encoding-converter",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"codec": "hex",
+"dir": "encode"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"hex-decoder": {
+"toolId": "hex-decoder",
+"toolName": "Hex Decoder",
+"impl": "encoding-converter",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"codec": "hex",
+"dir": "decode"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"binary-converter": {
+"toolId": "binary-converter",
+"toolName": "Text \u21c4 Binary",
+"impl": "encoding-converter",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"codec": "binary",
+"dir": "encode"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"ascii-converter": {
+"toolId": "ascii-converter",
+"toolName": "Text \u21c4 ASCII Codes",
+"impl": "encoding-converter",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"codec": "decimal",
+"dir": "encode"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"octal-converter": {
+"toolId": "octal-converter",
+"toolName": "Text \u21c4 Octal",
+"impl": "encoding-converter",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"codec": "octal",
+"dir": "encode"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"unicode-converter": {
+"toolId": "unicode-converter",
+"toolName": "Unicode Escape Converter",
+"impl": "encoding-converter",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"codec": "unicode-escape",
+"dir": "encode"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"code-point-converter": {
+"toolId": "code-point-converter",
+"toolName": "Text \u21c4 Unicode Code Points",
+"impl": "encoding-converter",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"codec": "codepoints",
+"dir": "encode"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"base32-encoder": {
+"toolId": "base32-encoder",
+"toolName": "Base32 Encode / Decode",
+"impl": "encoding-converter",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"codec": "base32",
+"dir": "encode"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"rot13": {
+"toolId": "rot13",
+"toolName": "ROT13",
+"impl": "encoding-converter",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"codec": "rot13",
+"dir": "encode"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"morse-code": {
+"toolId": "morse-code",
+"toolName": "Morse Code Translator",
+"impl": "encoding-converter",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"codec": "morse",
+"dir": "encode"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"unicode-inspector": {
+"toolId": "unicode-inspector",
+"toolName": "Unicode Character Inspector",
+"impl": "encoding-converter",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"mode": "inspect"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"json-minifier": {
+"toolId": "json-minifier",
+"toolName": "JSON Minifier",
+"impl": "json-transform",
+"bundle": "data",
+"category": "developer",
+"preset": {
+"op": "minify"
+},
+"hint": null,
+"accepts": [
+"json"
+],
+"multiple": false
+},
+"json-sort-keys": {
+"toolId": "json-sort-keys",
+"toolName": "JSON Sort Keys",
+"impl": "json-transform",
+"bundle": "data",
+"category": "developer",
+"preset": {
+"op": "sort"
+},
+"hint": null,
+"accepts": [
+"json"
+],
+"multiple": false
+},
+"json-flatten": {
+"toolId": "json-flatten",
+"toolName": "JSON Flatten",
+"impl": "json-transform",
+"bundle": "data",
+"category": "developer",
+"preset": {
+"op": "flatten"
+},
+"hint": null,
+"accepts": [
+"json"
+],
+"multiple": false
+},
+"json-unflatten": {
+"toolId": "json-unflatten",
+"toolName": "JSON Unflatten",
+"impl": "json-transform",
+"bundle": "data",
+"category": "developer",
+"preset": {
+"op": "unflatten"
+},
+"hint": null,
+"accepts": [
+"json"
+],
+"multiple": false
+},
+"json-escape": {
+"toolId": "json-escape",
+"toolName": "JSON Escape",
+"impl": "json-transform",
+"bundle": "data",
+"category": "developer",
+"preset": {
+"op": "escape"
+},
+"hint": null,
+"accepts": [
+"json"
+],
+"multiple": false
+},
+"json-unescape": {
+"toolId": "json-unescape",
+"toolName": "JSON Unescape",
+"impl": "json-transform",
+"bundle": "data",
+"category": "developer",
+"preset": {
+"op": "unescape"
+},
+"hint": null,
+"accepts": [
+"json"
+],
+"multiple": false
+},
+"json-path": {
+"toolId": "json-path",
+"toolName": "JSONPath Tester",
+"impl": "json-transform",
+"bundle": "data",
+"category": "developer",
+"preset": {
+"op": "path"
+},
+"hint": null,
+"accepts": [
+"json"
+],
+"multiple": false
+},
+"json-to-typescript": {
+"toolId": "json-to-typescript",
+"toolName": "JSON to TypeScript Interface",
+"impl": "json-transform",
+"bundle": "data",
+"category": "developer",
+"preset": {
+"op": "typescript"
+},
+"hint": "Paste sample API JSON to generate clean nested TypeScript interfaces instantly.",
+"accepts": [
+"json",
+"text"
+],
+"multiple": false
+},
+"url-parser": {
+"toolId": "url-parser",
+"toolName": "URL Parser",
+"impl": "url-tools",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"mode": "parse"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"url-cleaner": {
+"toolId": "url-cleaner",
+"toolName": "URL Cleaner",
+"impl": "url-tools",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"mode": "clean"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"utm-cleaner": {
+"toolId": "utm-cleaner",
+"toolName": "UTM Cleaner",
+"impl": "url-tools",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"mode": "clean"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"query-string-builder": {
+"toolId": "query-string-builder",
+"toolName": "Query String Builder",
+"impl": "url-tools",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"mode": "query"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"query-string-parser": {
+"toolId": "query-string-parser",
+"toolName": "Query String Parser",
+"impl": "url-tools",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"mode": "parse"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"utm-builder": {
+"toolId": "utm-builder",
+"toolName": "UTM Link Builder",
+"impl": "url-tools",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"mode": "utm"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"http-client": {
+"toolId": "http-client",
+"toolName": "HTTP Client",
+"impl": "http-client",
+"bundle": "dev",
+"category": "developer",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"curl-converter": {
+"toolId": "curl-converter",
+"toolName": "cURL Converter",
+"impl": "http-client",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"tab": "code",
+"mode": "import"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"curl-generator": {
+"toolId": "curl-generator",
+"toolName": "cURL Generator",
+"impl": "http-client",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"tab": "code",
+"target": "curl"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"fetch-generator": {
+"toolId": "fetch-generator",
+"toolName": "fetch() Code Generator",
+"impl": "http-client",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"tab": "code",
+"target": "fetch"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"axios-generator": {
+"toolId": "axios-generator",
+"toolName": "Axios Code Generator",
+"impl": "http-client",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"tab": "code",
+"target": "axios"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"httpie-generator": {
+"toolId": "httpie-generator",
+"toolName": "HTTPie Command Generator",
+"impl": "http-client",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"tab": "code",
+"target": "httpie"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"http-headers-reference": {
+"toolId": "http-headers-reference",
+"toolName": "HTTP Headers Reference",
+"impl": "reference",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"set": "http-headers"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"git-commands": {
+"toolId": "git-commands",
+"toolName": "Git Command Reference",
+"impl": "reference",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"set": "git"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"ascii-table": {
+"toolId": "ascii-table",
+"toolName": "ASCII Table",
+"impl": "reference",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"set": "ascii"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"gitignore-generator": {
+"toolId": "gitignore-generator",
+"toolName": "Gitignore Generator",
+"impl": "git-tools",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"mode": "gitignore"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"conventional-commit": {
+"toolId": "conventional-commit",
+"toolName": "Conventional Commit Builder",
+"impl": "git-tools",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"mode": "commit"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"git-branch-name": {
+"toolId": "git-branch-name",
+"toolName": "Git Branch Name Generator",
+"impl": "git-tools",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"mode": "branch"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"semver-calculator": {
+"toolId": "semver-calculator",
+"toolName": "SemVer Calculator",
+"impl": "git-tools",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"mode": "semver"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"semver-parser": {
+"toolId": "semver-parser",
+"toolName": "SemVer Parser",
+"impl": "git-tools",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"mode": "semver"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"github-url-parser": {
+"toolId": "github-url-parser",
+"toolName": "GitHub URL Parser",
+"impl": "git-tools",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"mode": "github"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"csv-to-sql": {
+"toolId": "csv-to-sql",
+"toolName": "CSV to SQL INSERT",
+"impl": "sql-tools",
+"bundle": "data",
+"category": "developer",
+"preset": {
+"mode": "insert",
+"from": "csv"
+},
+"hint": null,
+"accepts": [
+"csv"
+],
+"multiple": false
+},
+"json-to-sql": {
+"toolId": "json-to-sql",
+"toolName": "JSON to SQL INSERT",
+"impl": "sql-tools",
+"bundle": "data",
+"category": "developer",
+"preset": {
+"mode": "insert",
+"from": "json"
+},
+"hint": null,
+"accepts": [
+"json"
+],
+"multiple": false
+},
+"sql-insert-generator": {
+"toolId": "sql-insert-generator",
+"toolName": "SQL INSERT Generator",
+"impl": "sql-tools",
+"bundle": "data",
+"category": "developer",
+"preset": {
+"mode": "insert"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"sql-in-clause": {
+"toolId": "sql-in-clause",
+"toolName": "SQL IN Clause Generator",
+"impl": "sql-tools",
+"bundle": "data",
+"category": "developer",
+"preset": {
+"mode": "in"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"mock-data-generator": {
+"toolId": "mock-data-generator",
+"toolName": "Mock Data Generator",
+"impl": "mock-data",
+"bundle": "data",
+"category": "developer",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"mock-json": {
+"toolId": "mock-json",
+"toolName": "Mock JSON Generator",
+"impl": "mock-data",
+"bundle": "data",
+"category": "developer",
+"preset": {
+"format": "json"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"mock-csv": {
+"toolId": "mock-csv",
+"toolName": "Mock CSV Generator",
+"impl": "mock-data",
+"bundle": "data",
+"category": "developer",
+"preset": {
+"format": "csv"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"html-formatter": {
+"toolId": "html-formatter",
+"toolName": "HTML Formatter",
+"impl": "code-format",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"lang": "html",
+"op": "format"
+},
+"hint": null,
+"accepts": [
+"html"
+],
+"multiple": false
+},
+"html-minifier": {
+"toolId": "html-minifier",
+"toolName": "HTML Minifier",
+"impl": "code-format",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"lang": "html",
+"op": "minify"
+},
+"hint": null,
+"accepts": [
+"html"
+],
+"multiple": false
+},
+"css-formatter": {
+"toolId": "css-formatter",
+"toolName": "CSS Formatter",
+"impl": "code-format",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"lang": "css",
+"op": "format"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"css-minifier": {
+"toolId": "css-minifier",
+"toolName": "CSS Minifier",
+"impl": "code-format",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"lang": "css",
+"op": "minify"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"html-playground": {
+"toolId": "html-playground",
+"toolName": "HTML / CSS / JS Playground",
+"impl": "code-playground",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"focus": "html"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"css-playground": {
+"toolId": "css-playground",
+"toolName": "CSS Playground",
+"impl": "code-playground",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"focus": "css"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"javascript-playground": {
+"toolId": "javascript-playground",
+"toolName": "JavaScript Playground",
+"impl": "code-playground",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"focus": "js"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"regex-escape": {
+"toolId": "regex-escape",
+"toolName": "Regex Escape",
+"impl": "regex-tools",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"mode": "escape"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"regex-splitter": {
+"toolId": "regex-splitter",
+"toolName": "Regex Splitter",
+"impl": "regex-tools",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"mode": "split"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"regex-match-extractor": {
+"toolId": "regex-match-extractor",
+"toolName": "Regex Match Extractor",
+"impl": "regex-tools",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"mode": "extract"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"jwt-generator": {
+"toolId": "jwt-generator",
+"toolName": "JWT Generator / Signer",
+"impl": "jwt-generator",
+"bundle": "dev",
+"category": "developer",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"subnet-calculator": {
+"toolId": "subnet-calculator",
+"toolName": "Subnet / CIDR Calculator",
+"impl": "network-tools",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"mode": "subnet"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"cidr-splitter": {
+"toolId": "cidr-splitter",
+"toolName": "Subnet Splitter",
+"impl": "network-tools",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"mode": "split"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"ip-range-to-cidr": {
+"toolId": "ip-range-to-cidr",
+"toolName": "IP Range to CIDR",
+"impl": "network-tools",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"mode": "range"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"ipv6-calculator": {
+"toolId": "ipv6-calculator",
+"toolName": "IPv6 Calculator",
+"impl": "network-tools",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"mode": "ipv6"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"ip-converter": {
+"toolId": "ip-converter",
+"toolName": "IP Address Converter",
+"impl": "network-tools",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"mode": "convert"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"chmod-calculator": {
+"toolId": "chmod-calculator",
+"toolName": "chmod Calculator",
+"impl": "chmod-calculator",
+"bundle": "dev",
+"category": "developer",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"code-to-image": {
+"toolId": "code-to-image",
+"toolName": "Code to Image",
+"impl": "code-to-image",
+"bundle": "dev",
+"category": "developer",
+"preset": {},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"markdown-editor": {
+"toolId": "markdown-editor",
+"toolName": "Markdown Editor",
+"impl": "markdown-editor",
+"bundle": "text",
+"category": "text",
+"preset": {},
+"hint": null,
+"accepts": [
+"markdown",
+"text"
+],
+"multiple": false
+},
+"markdown-preview": {
+"toolId": "markdown-preview",
+"toolName": "Markdown Preview",
+"impl": "markdown-editor",
+"bundle": "text",
+"category": "text",
+"preset": {
+"layout": "preview"
+},
+"hint": null,
+"accepts": [
+"markdown"
+],
+"multiple": false
+},
+"text-cleaner": {
+"toolId": "text-cleaner",
+"toolName": "Text Cleaner",
+"impl": "text-cleaner",
+"bundle": "text",
+"category": "text",
+"preset": {},
+"hint": null,
+"accepts": [
+"text",
+"csv",
+"markdown"
+],
+"multiple": false
+},
+"text-analyzer": {
+"toolId": "text-analyzer",
+"toolName": "Text Analyzer",
+"impl": "text-analyzer",
+"bundle": "text",
+"category": "text",
+"preset": {},
+"hint": null,
+"accepts": [
+"text",
+"markdown"
+],
+"multiple": false
+},
+"word-counter": {
+"toolId": "word-counter",
+"toolName": "Word Counter",
+"impl": "text-analyzer",
+"bundle": "text",
+"category": "text",
+"preset": {
+"focus": "words"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"character-counter": {
+"toolId": "character-counter",
+"toolName": "Character Counter",
+"impl": "text-analyzer",
+"bundle": "text",
+"category": "text",
+"preset": {
+"focus": "characters"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"reading-time": {
+"toolId": "reading-time",
+"toolName": "Reading Time",
+"impl": "text-analyzer",
+"bundle": "text",
+"category": "text",
+"preset": {
+"focus": "time"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"remove-duplicate-lines": {
+"toolId": "remove-duplicate-lines",
+"toolName": "Remove Duplicate Lines",
+"impl": "text-cleaner",
+"bundle": "text",
+"category": "text",
+"preset": {
+"ops": "dedupeLines"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"sort-lines": {
+"toolId": "sort-lines",
+"toolName": "Sort Lines",
+"impl": "text-cleaner",
+"bundle": "text",
+"category": "text",
+"preset": {
+"ops": "sortNatural"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"reverse-lines": {
+"toolId": "reverse-lines",
+"toolName": "Reverse Lines",
+"impl": "text-cleaner",
+"bundle": "text",
+"category": "text",
+"preset": {
+"ops": "reverseLines"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"remove-empty-lines": {
+"toolId": "remove-empty-lines",
+"toolName": "Remove Empty Lines",
+"impl": "text-cleaner",
+"bundle": "text",
+"category": "text",
+"preset": {
+"ops": "removeEmptyLines"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"extract-urls": {
+"toolId": "extract-urls",
+"toolName": "Extract URLs",
+"impl": "text-cleaner",
+"bundle": "text",
+"category": "text",
+"preset": {
+"mode": "extract",
+"kind": "urls"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"extract-emails": {
+"toolId": "extract-emails",
+"toolName": "Extract Emails",
+"impl": "text-cleaner",
+"bundle": "text",
+"category": "text",
+"preset": {
+"mode": "extract",
+"kind": "emails"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"extract-hashtags": {
+"toolId": "extract-hashtags",
+"toolName": "Extract Hashtags",
+"impl": "text-cleaner",
+"bundle": "text",
+"category": "text",
+"preset": {
+"mode": "extract",
+"kind": "hashtags"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"extract-mentions": {
+"toolId": "extract-mentions",
+"toolName": "Extract Mentions",
+"impl": "text-cleaner",
+"bundle": "text",
+"category": "text",
+"preset": {
+"mode": "extract",
+"kind": "mentions"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"case-converter": {
+"toolId": "case-converter",
+"toolName": "Case Converter",
+"impl": "case-converter",
+"bundle": "text",
+"category": "text",
+"preset": {},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"camel-case": {
+"toolId": "camel-case",
+"toolName": "camelCase",
+"impl": "case-converter",
+"bundle": "text",
+"category": "text",
+"preset": {
+"case": "camel"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"pascal-case": {
+"toolId": "pascal-case",
+"toolName": "PascalCase",
+"impl": "case-converter",
+"bundle": "text",
+"category": "text",
+"preset": {
+"case": "pascal"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"snake-case": {
+"toolId": "snake-case",
+"toolName": "snake_case",
+"impl": "case-converter",
+"bundle": "text",
+"category": "text",
+"preset": {
+"case": "snake"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"kebab-case": {
+"toolId": "kebab-case",
+"toolName": "kebab-case",
+"impl": "case-converter",
+"bundle": "text",
+"category": "text",
+"preset": {
+"case": "kebab"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"slug-generator": {
+"toolId": "slug-generator",
+"toolName": "Slug Generator",
+"impl": "slug-generator",
+"bundle": "text",
+"category": "text",
+"preset": {},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"lorem-ipsum": {
+"toolId": "lorem-ipsum",
+"toolName": "Lorem Ipsum",
+"impl": "lorem-ipsum",
+"bundle": "text",
+"category": "text",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"text-diff": {
+"toolId": "text-diff",
+"toolName": "Text Diff",
+"impl": "diff-checker",
+"bundle": "data",
+"category": "text",
+"preset": {
+"mode": "text"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": true
+},
+"find-replace": {
+"toolId": "find-replace",
+"toolName": "Find & Replace",
+"impl": "find-replace",
+"bundle": "text",
+"category": "text",
+"preset": {},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"line-numbers": {
+"toolId": "line-numbers",
+"toolName": "Line Numbers",
+"impl": "line-numbers",
+"bundle": "text",
+"category": "text",
+"preset": {},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"whitespace-visualizer": {
+"toolId": "whitespace-visualizer",
+"toolName": "Whitespace Visualizer",
+"impl": "whitespace-visualizer",
+"bundle": "text",
+"category": "text",
+"preset": {},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"markdown-to-html": {
+"toolId": "markdown-to-html",
+"toolName": "Markdown to HTML",
+"impl": "markdown-tools",
+"bundle": "text",
+"category": "text",
+"preset": {
+"mode": "to-html"
+},
+"hint": null,
+"accepts": [
+"markdown"
+],
+"multiple": false
+},
+"html-to-markdown": {
+"toolId": "html-to-markdown",
+"toolName": "HTML to Markdown",
+"impl": "markdown-tools",
+"bundle": "text",
+"category": "text",
+"preset": {
+"mode": "from-html"
+},
+"hint": null,
+"accepts": [
+"html"
+],
+"multiple": false
+},
+"markdown-toc": {
+"toolId": "markdown-toc",
+"toolName": "Markdown TOC Generator",
+"impl": "markdown-tools",
+"bundle": "text",
+"category": "text",
+"preset": {
+"mode": "toc"
+},
+"hint": null,
+"accepts": [
+"markdown"
+],
+"multiple": false
+},
+"markdown-link-extractor": {
+"toolId": "markdown-link-extractor",
+"toolName": "Markdown Link Extractor",
+"impl": "markdown-tools",
+"bundle": "text",
+"category": "text",
+"preset": {
+"mode": "links"
+},
+"hint": null,
+"accepts": [
+"markdown"
+],
+"multiple": false
+},
+"markdown-formatter": {
+"toolId": "markdown-formatter",
+"toolName": "Markdown Formatter",
+"impl": "markdown-tools",
+"bundle": "text",
+"category": "text",
+"preset": {
+"mode": "format"
+},
+"hint": null,
+"accepts": [
+"markdown"
+],
+"multiple": false
+},
+"duplicate-word-finder": {
+"toolId": "duplicate-word-finder",
+"toolName": "Duplicate Word Finder",
+"impl": "text-repeats",
+"bundle": "text",
+"category": "text",
+"preset": {
+"mode": "words"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"repeated-phrase-finder": {
+"toolId": "repeated-phrase-finder",
+"toolName": "Repeated Phrase Finder",
+"impl": "text-repeats",
+"bundle": "text",
+"category": "text",
+"preset": {
+"mode": "phrases"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"shuffle-lines": {
+"toolId": "shuffle-lines",
+"toolName": "Shuffle Lines",
+"impl": "text-cleaner",
+"bundle": "text",
+"category": "text",
+"preset": {
+"ops": "shuffleLines"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"trim-whitespace": {
+"toolId": "trim-whitespace",
+"toolName": "Trim Whitespace",
+"impl": "text-cleaner",
+"bundle": "text",
+"category": "text",
+"preset": {
+"ops": "trimLines"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"remove-extra-spaces": {
+"toolId": "remove-extra-spaces",
+"toolName": "Remove Extra Spaces",
+"impl": "text-cleaner",
+"bundle": "text",
+"category": "text",
+"preset": {
+"ops": "collapseSpaces"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"strip-html-tags": {
+"toolId": "strip-html-tags",
+"toolName": "Strip HTML Tags",
+"impl": "text-cleaner",
+"bundle": "text",
+"category": "text",
+"preset": {
+"ops": "stripHtml"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"smart-quotes": {
+"toolId": "smart-quotes",
+"toolName": "Smart Quotes to Straight",
+"impl": "text-cleaner",
+"bundle": "text",
+"category": "text",
+"preset": {
+"ops": "smartQuotesToStraight"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"extract-numbers": {
+"toolId": "extract-numbers",
+"toolName": "Extract Numbers",
+"impl": "text-cleaner",
+"bundle": "text",
+"category": "text",
+"preset": {
+"mode": "extract",
+"kind": "numbers"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"extract-phone-numbers": {
+"toolId": "extract-phone-numbers",
+"toolName": "Extract Phone Numbers",
+"impl": "text-cleaner",
+"bundle": "text",
+"category": "text",
+"preset": {
+"mode": "extract",
+"kind": "phones"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"constant-case": {
+"toolId": "constant-case",
+"toolName": "CONSTANT_CASE",
+"impl": "case-converter",
+"bundle": "text",
+"category": "text",
+"preset": {
+"case": "screamingSnake"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"dot-case": {
+"toolId": "dot-case",
+"toolName": "dot.case",
+"impl": "case-converter",
+"bundle": "text",
+"category": "text",
+"preset": {
+"case": "dot"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"path-case": {
+"toolId": "path-case",
+"toolName": "path/case",
+"impl": "case-converter",
+"bundle": "text",
+"category": "text",
+"preset": {
+"case": "path"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"lowercase": {
+"toolId": "lowercase",
+"toolName": "lowercase",
+"impl": "case-converter",
+"bundle": "text",
+"category": "text",
+"preset": {
+"case": "lower"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"uppercase": {
+"toolId": "uppercase",
+"toolName": "UPPERCASE",
+"impl": "case-converter",
+"bundle": "text",
+"category": "text",
+"preset": {
+"case": "upper"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"title-case": {
+"toolId": "title-case",
+"toolName": "Title Case",
+"impl": "case-converter",
+"bundle": "text",
+"category": "text",
+"preset": {
+"case": "title"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"sentence-case": {
+"toolId": "sentence-case",
+"toolName": "Sentence case",
+"impl": "case-converter",
+"bundle": "text",
+"category": "text",
+"preset": {
+"case": "sentence"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"sentence-counter": {
+"toolId": "sentence-counter",
+"toolName": "Sentence Counter",
+"impl": "text-analyzer",
+"bundle": "text",
+"category": "text",
+"preset": {},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"paragraph-counter": {
+"toolId": "paragraph-counter",
+"toolName": "Paragraph Counter",
+"impl": "text-analyzer",
+"bundle": "text",
+"category": "text",
+"preset": {},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"line-counter": {
+"toolId": "line-counter",
+"toolName": "Line Counter",
+"impl": "text-analyzer",
+"bundle": "text",
+"category": "text",
+"preset": {},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"markdown-diff": {
+"toolId": "markdown-diff",
+"toolName": "Markdown Diff",
+"impl": "diff-checker",
+"bundle": "data",
+"category": "text",
+"preset": {},
+"hint": null,
+"accepts": [
+"markdown",
+"text"
+],
+"multiple": false
+},
+"fancy-text-generator": {
+"toolId": "fancy-text-generator",
+"toolName": "Fancy Text Generator",
+"impl": "fancy-text",
+"bundle": "text",
+"category": "text",
+"preset": {},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"bold-text-generator": {
+"toolId": "bold-text-generator",
+"toolName": "Bold Text Generator",
+"impl": "fancy-text",
+"bundle": "text",
+"category": "text",
+"preset": {
+"style": "bold"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"italic-text-generator": {
+"toolId": "italic-text-generator",
+"toolName": "Italic Text Generator",
+"impl": "fancy-text",
+"bundle": "text",
+"category": "text",
+"preset": {
+"style": "italic"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"cursive-text-generator": {
+"toolId": "cursive-text-generator",
+"toolName": "Cursive Text Generator",
+"impl": "fancy-text",
+"bundle": "text",
+"category": "text",
+"preset": {
+"style": "script"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"strikethrough-text": {
+"toolId": "strikethrough-text",
+"toolName": "Strikethrough Text",
+"impl": "fancy-text",
+"bundle": "text",
+"category": "text",
+"preset": {
+"style": "strikethrough"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"upside-down-text": {
+"toolId": "upside-down-text",
+"toolName": "Upside Down Text",
+"impl": "fancy-text",
+"bundle": "text",
+"category": "text",
+"preset": {
+"style": "upside-down"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"small-caps-text": {
+"toolId": "small-caps-text",
+"toolName": "Small Caps Text",
+"impl": "fancy-text",
+"bundle": "text",
+"category": "text",
+"preset": {
+"style": "small-caps"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"bubble-text": {
+"toolId": "bubble-text",
+"toolName": "Bubble Text",
+"impl": "fancy-text",
+"bundle": "text",
+"category": "text",
+"preset": {
+"style": "circled"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"fancy-to-plain-text": {
+"toolId": "fancy-to-plain-text",
+"toolName": "Fancy Text to Plain Text",
+"impl": "fancy-text",
+"bundle": "text",
+"category": "text",
+"preset": {
+"dir": "plain"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"color-tools": {
+"toolId": "color-tools",
+"toolName": "Color Picker",
+"impl": "color-tools",
+"bundle": "design",
+"category": "design",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"palette-generator": {
+"toolId": "palette-generator",
+"toolName": "Palette Generator",
+"impl": "color-tools",
+"bundle": "design",
+"category": "design",
+"preset": {
+"tab": "harmony"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"gradient-generator": {
+"toolId": "gradient-generator",
+"toolName": "Gradient Generator",
+"impl": "gradient-generator",
+"bundle": "design",
+"category": "design",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"css-shadow": {
+"toolId": "css-shadow",
+"toolName": "Shadow Generator",
+"impl": "css-shadow",
+"bundle": "design",
+"category": "design",
+"preset": {
+"tab": "shadow"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"border-radius": {
+"toolId": "border-radius",
+"toolName": "Border Radius",
+"impl": "css-shadow",
+"bundle": "design",
+"category": "design",
+"preset": {
+"tab": "radius"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"contrast-checker": {
+"toolId": "contrast-checker",
+"toolName": "Contrast Checker",
+"impl": "contrast-checker",
+"bundle": "design",
+"category": "design",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"type-scale": {
+"toolId": "type-scale",
+"toolName": "Type Scale",
+"impl": "type-scale",
+"bundle": "design",
+"category": "design",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"font-pairing": {
+"toolId": "font-pairing",
+"toolName": "Font Pairing",
+"impl": "font-pairing",
+"bundle": "design",
+"category": "design",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"font-inspector": {
+"toolId": "font-inspector",
+"toolName": "Font Preview",
+"impl": "font-inspector",
+"bundle": "design",
+"category": "design",
+"preset": {},
+"hint": null,
+"accepts": [
+"font"
+],
+"multiple": false
+},
+"svg-tools": {
+"toolId": "svg-tools",
+"toolName": "SVG Viewer",
+"impl": "svg-tools",
+"bundle": "design",
+"category": "design",
+"preset": {},
+"hint": null,
+"accepts": [
+"svg"
+],
+"multiple": false
+},
+"svg-optimizer": {
+"toolId": "svg-optimizer",
+"toolName": "SVG Optimizer",
+"impl": "svg-tools",
+"bundle": "design",
+"category": "design",
+"preset": {
+"view": "code"
+},
+"hint": null,
+"accepts": [
+"svg"
+],
+"multiple": false
+},
+"svg-to-png": {
+"toolId": "svg-to-png",
+"toolName": "SVG to PNG",
+"impl": "svg-tools",
+"bundle": "design",
+"category": "design",
+"preset": {
+"focus": "export"
+},
+"hint": null,
+"accepts": [
+"svg"
+],
+"multiple": false
+},
+"svg-inspector": {
+"toolId": "svg-inspector",
+"toolName": "SVG Inspector",
+"impl": "svg-tools",
+"bundle": "design",
+"category": "design",
+"preset": {
+"focus": "inspect"
+},
+"hint": null,
+"accepts": [
+"svg"
+],
+"multiple": false
+},
+"aspect-ratio": {
+"toolId": "aspect-ratio",
+"toolName": "Aspect Ratio Calculator",
+"impl": "aspect-ratio",
+"bundle": "calc",
+"category": "utilities",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"spacing-calculator": {
+"toolId": "spacing-calculator",
+"toolName": "Spacing Calculator",
+"impl": "spacing-calculator",
+"bundle": "design",
+"category": "design",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"text-shadow-generator": {
+"toolId": "text-shadow-generator",
+"toolName": "Text Shadow Generator",
+"impl": "css-generator",
+"bundle": "design",
+"category": "design",
+"preset": {
+"generator": "text-shadow"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"glassmorphism-generator": {
+"toolId": "glassmorphism-generator",
+"toolName": "Glassmorphism Generator",
+"impl": "css-generator",
+"bundle": "design",
+"category": "design",
+"preset": {
+"generator": "glassmorphism"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"neumorphism-generator": {
+"toolId": "neumorphism-generator",
+"toolName": "Neumorphism Generator",
+"impl": "css-generator",
+"bundle": "design",
+"category": "design",
+"preset": {
+"generator": "neumorphism"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"neo-brutalism-generator": {
+"toolId": "neo-brutalism-generator",
+"toolName": "Neo-Brutalism Generator",
+"impl": "css-generator",
+"bundle": "design",
+"category": "design",
+"preset": {
+"generator": "neo-brutalism"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"css-button-generator": {
+"toolId": "css-button-generator",
+"toolName": "CSS Button Generator",
+"impl": "css-generator",
+"bundle": "design",
+"category": "design",
+"preset": {
+"generator": "button"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"css-blob-generator": {
+"toolId": "css-blob-generator",
+"toolName": "CSS Blob Generator",
+"impl": "css-generator",
+"bundle": "design",
+"category": "design",
+"preset": {
+"generator": "blob"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"css-noise-generator": {
+"toolId": "css-noise-generator",
+"toolName": "CSS Noise Generator",
+"impl": "css-generator",
+"bundle": "design",
+"category": "design",
+"preset": {
+"generator": "noise"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"clamp-generator": {
+"toolId": "clamp-generator",
+"toolName": "CSS clamp() Generator",
+"impl": "clamp-generator",
+"bundle": "design",
+"category": "design",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"responsive-font-calculator": {
+"toolId": "responsive-font-calculator",
+"toolName": "Responsive Font Calculator",
+"impl": "clamp-generator",
+"bundle": "design",
+"category": "design",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"color-blindness-simulator": {
+"toolId": "color-blindness-simulator",
+"toolName": "Color Blindness Simulator",
+"impl": "color-blindness-simulator",
+"bundle": "image",
+"category": "design",
+"preset": {},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"background-generator": {
+"toolId": "background-generator",
+"toolName": "Background Generator",
+"impl": "pattern-generator",
+"bundle": "design",
+"category": "design",
+"preset": {
+"kind": "mesh"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"mesh-gradient-generator": {
+"toolId": "mesh-gradient-generator",
+"toolName": "Mesh Gradient Generator",
+"impl": "pattern-generator",
+"bundle": "design",
+"category": "design",
+"preset": {
+"kind": "mesh"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"pattern-generator": {
+"toolId": "pattern-generator",
+"toolName": "Pattern Generator",
+"impl": "pattern-generator",
+"bundle": "design",
+"category": "design",
+"preset": {
+"kind": "dots"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"noise-texture-generator": {
+"toolId": "noise-texture-generator",
+"toolName": "Noise Texture Generator",
+"impl": "pattern-generator",
+"bundle": "design",
+"category": "design",
+"preset": {
+"kind": "noise"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"css-pattern-generator": {
+"toolId": "css-pattern-generator",
+"toolName": "CSS Pattern Generator",
+"impl": "pattern-generator",
+"bundle": "design",
+"category": "design",
+"preset": {
+"kind": "stripes"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"file-inspector": {
+"toolId": "file-inspector",
+"toolName": "File Inspector",
+"impl": "file-inspector",
+"bundle": "files",
+"category": "files",
+"preset": {},
+"hint": null,
+"accepts": [
+"any"
+],
+"multiple": false
+},
+"zip-tool": {
+"toolId": "zip-tool",
+"toolName": "ZIP Extractor",
+"impl": "zip-tool",
+"bundle": "files",
+"category": "files",
+"preset": {
+"tab": "extract"
+},
+"hint": null,
+"accepts": [
+"zip"
+],
+"multiple": true
+},
+"zip-create": {
+"toolId": "zip-create",
+"toolName": "ZIP Creator",
+"impl": "zip-tool",
+"bundle": "files",
+"category": "files",
+"preset": {
+"tab": "create"
+},
+"hint": null,
+"accepts": [
+"any"
+],
+"multiple": true
+},
+"file-type-detector": {
+"toolId": "file-type-detector",
+"toolName": "File Type Detector",
+"impl": "file-inspector",
+"bundle": "files",
+"category": "files",
+"preset": {
+"focus": "type"
+},
+"hint": null,
+"accepts": [
+"any"
+],
+"multiple": false
+},
+"file-size-analyzer": {
+"toolId": "file-size-analyzer",
+"toolName": "File Size Analyzer",
+"impl": "file-size-analyzer",
+"bundle": "files",
+"category": "files",
+"preset": {},
+"hint": null,
+"accepts": [
+"any"
+],
+"multiple": true
+},
+"batch-rename": {
+"toolId": "batch-rename",
+"toolName": "Batch Rename",
+"impl": "batch-rename",
+"bundle": "files",
+"category": "files",
+"preset": {},
+"hint": null,
+"accepts": [
+"any"
+],
+"multiple": true
+},
+"duplicate-files": {
+"toolId": "duplicate-files",
+"toolName": "Duplicate File Finder",
+"impl": "duplicate-files",
+"bundle": "files",
+"category": "files",
+"preset": {},
+"hint": null,
+"accepts": [
+"any"
+],
+"multiple": true
+},
+"file-compare": {
+"toolId": "file-compare",
+"toolName": "File Compare",
+"impl": "file-compare",
+"bundle": "files",
+"category": "files",
+"preset": {},
+"hint": null,
+"accepts": [
+"any"
+],
+"multiple": true
+},
+"folder-inspector": {
+"toolId": "folder-inspector",
+"toolName": "Folder Overview",
+"impl": "file-size-analyzer",
+"bundle": "files",
+"category": "files",
+"preset": {
+"view": "types"
+},
+"hint": null,
+"accepts": [
+"any"
+],
+"multiple": true
+},
+"zip-browser": {
+"toolId": "zip-browser",
+"toolName": "Archive Browser",
+"impl": "zip-tool",
+"bundle": "files",
+"category": "files",
+"preset": {
+"tab": "extract"
+},
+"hint": null,
+"accepts": [
+"zip"
+],
+"multiple": false
+},
+"hex-viewer": {
+"toolId": "hex-viewer",
+"toolName": "Hex Viewer",
+"impl": "hex-viewer",
+"bundle": "files",
+"category": "files",
+"preset": {},
+"hint": null,
+"accepts": [
+"any"
+],
+"multiple": false
+},
+"unit-converter": {
+"toolId": "unit-converter",
+"toolName": "Unit Converter",
+"impl": "unit-converter",
+"bundle": "calc",
+"category": "utilities",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"length-converter": {
+"toolId": "length-converter",
+"toolName": "Length Converter",
+"impl": "unit-converter",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"category": "length"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"weight-converter": {
+"toolId": "weight-converter",
+"toolName": "Weight Converter",
+"impl": "unit-converter",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"category": "mass"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"temperature-converter": {
+"toolId": "temperature-converter",
+"toolName": "Temperature Converter",
+"impl": "unit-converter",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"category": "temperature"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"speed-converter": {
+"toolId": "speed-converter",
+"toolName": "Speed Converter",
+"impl": "unit-converter",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"category": "speed"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"area-converter": {
+"toolId": "area-converter",
+"toolName": "Area Converter",
+"impl": "unit-converter",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"category": "area"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"volume-converter": {
+"toolId": "volume-converter",
+"toolName": "Volume Converter",
+"impl": "unit-converter",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"category": "volume"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"bytes-converter": {
+"toolId": "bytes-converter",
+"toolName": "Bytes Converter",
+"impl": "unit-converter",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"category": "data"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"percentage-calculator": {
+"toolId": "percentage-calculator",
+"toolName": "Percentage Calculator",
+"impl": "percentage-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"percentage-change": {
+"toolId": "percentage-change",
+"toolName": "Percentage Change",
+"impl": "percentage-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"focus": "change"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"ratio-calculator": {
+"toolId": "ratio-calculator",
+"toolName": "Ratio Calculator",
+"impl": "ratio-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"compound-interest": {
+"toolId": "compound-interest",
+"toolName": "Compound Interest",
+"impl": "compound-interest",
+"bundle": "calc",
+"category": "utilities",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"cagr-calculator": {
+"toolId": "cagr-calculator",
+"toolName": "CAGR Calculator",
+"impl": "cagr-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"loan-calculator": {
+"toolId": "loan-calculator",
+"toolName": "Loan Calculator",
+"impl": "loan-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"emi-calculator": {
+"toolId": "emi-calculator",
+"toolName": "EMI Calculator",
+"impl": "loan-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"label": "EMI"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"discount-calculator": {
+"toolId": "discount-calculator",
+"toolName": "Discount Calculator",
+"impl": "discount-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"tip-calculator": {
+"toolId": "tip-calculator",
+"toolName": "Tip Calculator",
+"impl": "tip-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"time-calculator": {
+"toolId": "time-calculator",
+"toolName": "Time Calculator",
+"impl": "time-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"date-difference": {
+"toolId": "date-difference",
+"toolName": "Date Difference",
+"impl": "date-difference",
+"bundle": "calc",
+"category": "utilities",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"timezone-converter": {
+"toolId": "timezone-converter",
+"toolName": "Time Zone Converter",
+"impl": "timezone-converter",
+"bundle": "calc",
+"category": "utilities",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"dpi-calculator": {
+"toolId": "dpi-calculator",
+"toolName": "DPI & Print Size",
+"impl": "dpi-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"resolution-calculator": {
+"toolId": "resolution-calculator",
+"toolName": "Resolution Calculator",
+"impl": "dpi-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"mode": "resolution"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"scientific-calculator": {
+"toolId": "scientific-calculator",
+"toolName": "Scientific Calculator",
+"impl": "scientific-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"simple-interest": {
+"toolId": "simple-interest",
+"toolName": "Simple Interest",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"formula": "simple-interest"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"sip-calculator": {
+"toolId": "sip-calculator",
+"toolName": "SIP Calculator",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"formula": "sip"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"inflation-calculator": {
+"toolId": "inflation-calculator",
+"toolName": "Inflation Calculator",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"formula": "inflation"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"savings-goal": {
+"toolId": "savings-goal",
+"toolName": "Savings Goal Calculator",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"formula": "savings-goal"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"rule-of-72": {
+"toolId": "rule-of-72",
+"toolName": "Rule of 72",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"formula": "rule-of-72"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"unit-price": {
+"toolId": "unit-price",
+"toolName": "Unit Price Comparison",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"formula": "unit-price"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"vat-calculator": {
+"toolId": "vat-calculator",
+"toolName": "VAT / GST / Sales Tax",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"formula": "vat"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"average-calculator": {
+"toolId": "average-calculator",
+"toolName": "Average Calculator",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"formula": "average"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"weighted-average": {
+"toolId": "weighted-average",
+"toolName": "Weighted Average",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"formula": "weighted-average"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"prime-checker": {
+"toolId": "prime-checker",
+"toolName": "Prime Number Checker",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"formula": "prime"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"gcd-lcm": {
+"toolId": "gcd-lcm",
+"toolName": "GCD & LCM Calculator",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"formula": "gcd-lcm"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"factorial-calculator": {
+"toolId": "factorial-calculator",
+"toolName": "Factorial Calculator",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"formula": "factorial"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"exponent-calculator": {
+"toolId": "exponent-calculator",
+"toolName": "Exponent & Root Calculator",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"formula": "exponent"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"logarithm-calculator": {
+"toolId": "logarithm-calculator",
+"toolName": "Logarithm Calculator",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"formula": "logarithm"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"modulo-calculator": {
+"toolId": "modulo-calculator",
+"toolName": "Modulo Calculator",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"formula": "modulo"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"quadratic-solver": {
+"toolId": "quadratic-solver",
+"toolName": "Quadratic Equation Solver",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"formula": "quadratic"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"fraction-calculator": {
+"toolId": "fraction-calculator",
+"toolName": "Fraction Calculator",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"formula": "fraction"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"split-bill": {
+"toolId": "split-bill",
+"toolName": "Split Bill Calculator",
+"impl": "tip-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"proportion-calculator": {
+"toolId": "proportion-calculator",
+"toolName": "Proportion Calculator",
+"impl": "ratio-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"mortgage-calculator": {
+"toolId": "mortgage-calculator",
+"toolName": "Mortgage Calculator",
+"impl": "loan-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"world-clock": {
+"toolId": "world-clock",
+"toolName": "World Clock",
+"impl": "timezone-converter",
+"bundle": "calc",
+"category": "utilities",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"qr-generator": {
+"toolId": "qr-generator",
+"toolName": "QR Code Generator",
+"impl": "qr-generator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"wifi-qr": {
+"toolId": "wifi-qr",
+"toolName": "Wi-Fi QR Code",
+"impl": "qr-generator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"kind": "wifi"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"vcard-qr": {
+"toolId": "vcard-qr",
+"toolName": "Contact QR Code (vCard)",
+"impl": "qr-generator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"kind": "vcard"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"qr-scanner": {
+"toolId": "qr-scanner",
+"toolName": "QR Code Scanner",
+"impl": "qr-scanner",
+"bundle": "calc",
+"category": "utilities",
+"preset": {},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"barcode-generator": {
+"toolId": "barcode-generator",
+"toolName": "Barcode Generator",
+"impl": "barcode-generator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"ean-barcode": {
+"toolId": "ean-barcode",
+"toolName": "EAN-13 Barcode",
+"impl": "barcode-generator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"format": "ean13"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"upc-barcode": {
+"toolId": "upc-barcode",
+"toolName": "UPC-A Barcode",
+"impl": "barcode-generator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"format": "upca"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"week-number": {
+"toolId": "week-number",
+"toolName": "Week Number",
+"impl": "date-tools",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"mode": "week"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"iso-8601-formatter": {
+"toolId": "iso-8601-formatter",
+"toolName": "ISO 8601 Formatter",
+"impl": "date-tools",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"mode": "iso"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"relative-time": {
+"toolId": "relative-time",
+"toolName": "Relative Time",
+"impl": "date-tools",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"mode": "relative"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"countdown-timer": {
+"toolId": "countdown-timer",
+"toolName": "Countdown",
+"impl": "date-tools",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"mode": "countdown"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"duration-calculator": {
+"toolId": "duration-calculator",
+"toolName": "Duration Calculator",
+"impl": "date-tools",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"mode": "duration"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"working-days": {
+"toolId": "working-days",
+"toolName": "Working Days Calculator",
+"impl": "date-tools",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"mode": "workdays"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"add-days": {
+"toolId": "add-days",
+"toolName": "Add / Subtract Days",
+"impl": "date-difference",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"mode": "add"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"random-number": {
+"toolId": "random-number",
+"toolName": "Random Number Generator",
+"impl": "random-generator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"mode": "number"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"random-color": {
+"toolId": "random-color",
+"toolName": "Random Color Generator",
+"impl": "random-generator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"mode": "color"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"random-name": {
+"toolId": "random-name",
+"toolName": "Random Name Generator",
+"impl": "random-generator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"mode": "name"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"random-picker": {
+"toolId": "random-picker",
+"toolName": "Random Picker",
+"impl": "random-generator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"mode": "picker"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"dice-roller": {
+"toolId": "dice-roller",
+"toolName": "Dice Roller & Coin Flip",
+"impl": "random-generator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"mode": "dice"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"px-to-rem": {
+"toolId": "px-to-rem",
+"toolName": "px \u21c4 rem / em Converter",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "design",
+"preset": {
+"formula": "px-rem"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"viewport-calculator": {
+"toolId": "viewport-calculator",
+"toolName": "Viewport Unit Calculator",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "design",
+"preset": {
+"formula": "viewport"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"grid-calculator": {
+"toolId": "grid-calculator",
+"toolName": "8px Grid Calculator",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "design",
+"preset": {
+"formula": "grid-8"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"golden-ratio": {
+"toolId": "golden-ratio",
+"toolName": "Golden Ratio Calculator",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "design",
+"preset": {
+"formula": "golden-ratio"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"number-base-converter": {
+"toolId": "number-base-converter",
+"toolName": "Number Base Converter",
+"impl": "number-tools",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"mode": "base"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"roman-numerals": {
+"toolId": "roman-numerals",
+"toolName": "Roman Numeral Converter",
+"impl": "number-tools",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"mode": "roman"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"number-to-words": {
+"toolId": "number-to-words",
+"toolName": "Number to Words",
+"impl": "number-tools",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"mode": "words",
+"style": "standard"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"amount-in-words": {
+"toolId": "amount-in-words",
+"toolName": "Amount in Words (Cheque Writer)",
+"impl": "number-tools",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"mode": "words",
+"style": "cheque"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"stopwatch": {
+"toolId": "stopwatch",
+"toolName": "Stopwatch",
+"impl": "timer",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"mode": "stopwatch"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"timer": {
+"toolId": "timer",
+"toolName": "Countdown Timer",
+"impl": "timer",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"mode": "timer"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"pomodoro-timer": {
+"toolId": "pomodoro-timer",
+"toolName": "Pomodoro Timer",
+"impl": "timer",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"mode": "pomodoro"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"bmi-calculator": {
+"toolId": "bmi-calculator",
+"toolName": "BMI Calculator",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"formula": "bmi"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"calorie-calculator": {
+"toolId": "calorie-calculator",
+"toolName": "Calorie Calculator (TDEE)",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"formula": "calories"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"age-calculator": {
+"toolId": "age-calculator",
+"toolName": "Age Calculator",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"formula": "age"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"fuel-cost-calculator": {
+"toolId": "fuel-cost-calculator",
+"toolName": "Fuel Cost Calculator",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"formula": "fuel-cost"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"electricity-cost-calculator": {
+"toolId": "electricity-cost-calculator",
+"toolName": "Electricity Cost Calculator",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"formula": "electricity-cost"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"pace-calculator": {
+"toolId": "pace-calculator",
+"toolName": "Running Pace Calculator",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"formula": "running-pace"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"password-generator": {
+"toolId": "password-generator",
+"toolName": "Password Generator",
+"impl": "password-generator",
+"bundle": "security",
+"category": "security",
+"preset": {
+"mode": "password"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"passphrase-generator": {
+"toolId": "passphrase-generator",
+"toolName": "Passphrase Generator",
+"impl": "password-generator",
+"bundle": "security",
+"category": "security",
+"preset": {
+"mode": "passphrase"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"random-string": {
+"toolId": "random-string",
+"toolName": "Random String Generator",
+"impl": "password-generator",
+"bundle": "security",
+"category": "security",
+"preset": {
+"mode": "random"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"secret-generator": {
+"toolId": "secret-generator",
+"toolName": "Secret Key Generator",
+"impl": "password-generator",
+"bundle": "security",
+"category": "security",
+"preset": {
+"mode": "secret"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"exif-viewer": {
+"toolId": "exif-viewer",
+"toolName": "EXIF Viewer",
+"impl": "image-metadata",
+"bundle": "image",
+"category": "security",
+"preset": {},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"exif-remover": {
+"toolId": "exif-remover",
+"toolName": "EXIF Remover",
+"impl": "image-metadata",
+"bundle": "image",
+"category": "security",
+"preset": {
+"strip": true
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"text-redactor": {
+"toolId": "text-redactor",
+"toolName": "Text Redactor",
+"impl": "text-redactor",
+"bundle": "text",
+"category": "security",
+"preset": {},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"jwt-inspect": {
+"toolId": "jwt-inspect",
+"toolName": "Token Inspector",
+"impl": "jwt-decoder",
+"bundle": "dev",
+"category": "security",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"random-hex": {
+"toolId": "random-hex",
+"toolName": "Random Hex Generator",
+"impl": "password-generator",
+"bundle": "security",
+"category": "security",
+"preset": {
+"mode": "random",
+"alphabet": "hex"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"random-base64": {
+"toolId": "random-base64",
+"toolName": "Random Base64 / Key Generator",
+"impl": "password-generator",
+"bundle": "security",
+"category": "security",
+"preset": {
+"mode": "secret"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"pin-generator": {
+"toolId": "pin-generator",
+"toolName": "PIN Generator",
+"impl": "password-generator",
+"bundle": "security",
+"category": "security",
+"preset": {
+"mode": "random",
+"alphabet": "digits"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"file-hash": {
+"toolId": "file-hash",
+"toolName": "File Hash / Checksum",
+"impl": "hash-generator",
+"bundle": "dev",
+"category": "security",
+"preset": {
+"tab": "file"
+},
+"hint": null,
+"accepts": [
+"any"
+],
+"multiple": false
+},
+"encrypt-file": {
+"toolId": "encrypt-file",
+"toolName": "Encrypt File",
+"impl": "encryptor",
+"bundle": "security",
+"category": "security",
+"preset": {
+"tab": "file",
+"dir": "encrypt"
+},
+"hint": null,
+"accepts": [
+"any"
+],
+"multiple": false
+},
+"decrypt-file": {
+"toolId": "decrypt-file",
+"toolName": "Decrypt File",
+"impl": "encryptor",
+"bundle": "security",
+"category": "security",
+"preset": {
+"tab": "file",
+"dir": "decrypt"
+},
+"hint": null,
+"accepts": [
+"any"
+],
+"multiple": false
+},
+"encrypt-text": {
+"toolId": "encrypt-text",
+"toolName": "Encrypt Text",
+"impl": "encryptor",
+"bundle": "security",
+"category": "security",
+"preset": {
+"tab": "text",
+"dir": "encrypt"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"decrypt-text": {
+"toolId": "decrypt-text",
+"toolName": "Decrypt Text",
+"impl": "encryptor",
+"bundle": "security",
+"category": "security",
+"preset": {
+"tab": "text",
+"dir": "decrypt"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"totp-generator": {
+"toolId": "totp-generator",
+"toolName": "2FA Code Generator (TOTP)",
+"impl": "totp-generator",
+"bundle": "security",
+"category": "security",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"key-pair-generator": {
+"toolId": "key-pair-generator",
+"toolName": "Key Pair Generator",
+"impl": "key-generator",
+"bundle": "security",
+"category": "security",
+"preset": {},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"ssh-key-generator": {
+"toolId": "ssh-key-generator",
+"toolName": "SSH Key Generator",
+"impl": "key-generator",
+"bundle": "security",
+"category": "security",
+"preset": {
+"alg": "ed25519",
+"view": "ssh"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"rsa-key-generator": {
+"toolId": "rsa-key-generator",
+"toolName": "RSA Key Generator",
+"impl": "key-generator",
+"bundle": "security",
+"category": "security",
+"preset": {
+"alg": "rsa-3072",
+"view": "pem"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"audio-inspector": {
+"toolId": "audio-inspector",
+"toolName": "Audio Inspector",
+"impl": "audio-inspector",
+"bundle": "media",
+"category": "media",
+"preset": {},
+"hint": null,
+"accepts": [
+"audio"
+],
+"multiple": false
+},
+"audio-waveform": {
+"toolId": "audio-waveform",
+"toolName": "Waveform Viewer",
+"impl": "audio-inspector",
+"bundle": "media",
+"category": "media",
+"preset": {
+"focus": "waveform"
+},
+"hint": null,
+"accepts": [
+"audio"
+],
+"multiple": false
+},
+"audio-trimmer": {
+"toolId": "audio-trimmer",
+"toolName": "Audio Trimmer",
+"impl": "audio-trimmer",
+"bundle": "media",
+"category": "media",
+"preset": {},
+"hint": null,
+"accepts": [
+"audio"
+],
+"multiple": false
+},
+"video-inspector": {
+"toolId": "video-inspector",
+"toolName": "Video Metadata",
+"impl": "video-frames",
+"bundle": "media",
+"category": "media",
+"preset": {
+"focus": "info"
+},
+"hint": null,
+"accepts": [
+"video"
+],
+"multiple": false
+},
+"video-frames": {
+"toolId": "video-frames",
+"toolName": "Video Frame Extractor",
+"impl": "video-frames",
+"bundle": "media",
+"category": "media",
+"preset": {},
+"hint": null,
+"accepts": [
+"video"
+],
+"multiple": false
+},
+"video-thumbnails": {
+"toolId": "video-thumbnails",
+"toolName": "Video Thumbnails",
+"impl": "video-frames",
+"bundle": "media",
+"category": "media",
+"preset": {
+"focus": "sheet"
+},
+"hint": null,
+"accepts": [
+"video"
+],
+"multiple": false
+},
+"video-to-gif": {
+"toolId": "video-to-gif",
+"toolName": "Video to GIF",
+"impl": "video-to-gif",
+"bundle": "media",
+"category": "media",
+"preset": {},
+"hint": null,
+"accepts": [
+"video"
+],
+"multiple": false
+},
+"gif-frames": {
+"toolId": "gif-frames",
+"toolName": "GIF Frame Extractor",
+"impl": "gif-frames",
+"bundle": "media",
+"category": "media",
+"preset": {},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"audio-spectrogram": {
+"toolId": "audio-spectrogram",
+"toolName": "Audio Spectrogram",
+"impl": "audio-spectrogram",
+"bundle": "media",
+"category": "media",
+"preset": {},
+"hint": null,
+"accepts": [
+"audio"
+],
+"multiple": false
+},
+"extract-audio": {
+"toolId": "extract-audio",
+"toolName": "Extract Audio from Video",
+"impl": "audio-trimmer",
+"bundle": "media",
+"category": "media",
+"preset": {
+"source": "video"
+},
+"hint": null,
+"accepts": [
+"video"
+],
+"multiple": false
+},
+"audio-volume": {
+"toolId": "audio-volume",
+"toolName": "Change Audio Volume",
+"impl": "audio-trimmer",
+"bundle": "media",
+"category": "media",
+"preset": {},
+"hint": null,
+"accepts": [
+"audio"
+],
+"multiple": false
+},
+"audio-fade": {
+"toolId": "audio-fade",
+"toolName": "Audio Fade In / Out",
+"impl": "audio-trimmer",
+"bundle": "media",
+"category": "media",
+"preset": {},
+"hint": null,
+"accepts": [
+"audio"
+],
+"multiple": false
+},
+"video-trim": {
+"toolId": "video-trim",
+"toolName": "Trim Video",
+"impl": "video-editor",
+"bundle": "media",
+"category": "media",
+"preset": {
+"focus": "trim"
+},
+"hint": "Re-encoding happens in real time with your browser\u2019s encoder: a 30-second clip takes about 30 seconds.",
+"accepts": [
+"video"
+],
+"multiple": false
+},
+"video-crop": {
+"toolId": "video-crop",
+"toolName": "Crop Video",
+"impl": "video-editor",
+"bundle": "media",
+"category": "media",
+"preset": {
+"focus": "crop"
+},
+"hint": null,
+"accepts": [
+"video"
+],
+"multiple": false
+},
+"video-compress": {
+"toolId": "video-compress",
+"toolName": "Compress Video",
+"impl": "video-editor",
+"bundle": "media",
+"category": "media",
+"preset": {
+"focus": "compress"
+},
+"hint": "Uses the browser\u2019s built-in encoder in real time. Output is WebM (or MP4 in Safari).",
+"accepts": [
+"video"
+],
+"multiple": false
+},
+"video-resize": {
+"toolId": "video-resize",
+"toolName": "Resize Video",
+"impl": "video-editor",
+"bundle": "media",
+"category": "media",
+"preset": {
+"focus": "compress"
+},
+"hint": null,
+"accepts": [
+"video"
+],
+"multiple": false
+},
+"mute-video": {
+"toolId": "mute-video",
+"toolName": "Remove Audio from Video",
+"impl": "video-editor",
+"bundle": "media",
+"category": "media",
+"preset": {
+"focus": "trim"
+},
+"hint": "Tick \u201cRemove audio\u201d before exporting.",
+"accepts": [
+"video"
+],
+"multiple": false
+},
+"gif-maker-media": {
+"toolId": "gif-maker-media",
+"toolName": "Images to GIF",
+"impl": "gif-maker",
+"bundle": "image",
+"category": "media",
+"preset": {},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": true
+},
+"screen-recorder": {
+"toolId": "screen-recorder",
+"toolName": "Screen Recorder",
+"impl": "recorder",
+"bundle": "media",
+"category": "media",
+"preset": {
+"mode": "screen"
+},
+"hint": "Desktop browsers only. Your recording stays in this tab until you download it.",
+"accepts": [],
+"multiple": false
+},
+"webcam-recorder": {
+"toolId": "webcam-recorder",
+"toolName": "Webcam Recorder",
+"impl": "recorder",
+"bundle": "media",
+"category": "media",
+"preset": {
+"mode": "webcam"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"voice-recorder": {
+"toolId": "voice-recorder",
+"toolName": "Voice Recorder",
+"impl": "recorder",
+"bundle": "media",
+"category": "media",
+"preset": {
+"mode": "voice"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"webcam-photo": {
+"toolId": "webcam-photo",
+"toolName": "Webcam Photo",
+"impl": "recorder",
+"bundle": "media",
+"category": "media",
+"preset": {
+"mode": "photo"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"audio-speed": {
+"toolId": "audio-speed",
+"toolName": "Change Audio Speed",
+"impl": "audio-tools",
+"bundle": "media",
+"category": "media",
+"preset": {
+"op": "speed"
+},
+"hint": null,
+"accepts": [
+"audio",
+"video"
+],
+"multiple": false
+},
+"audio-tempo": {
+"toolId": "audio-tempo",
+"toolName": "Change Tempo (Keep Pitch)",
+"impl": "audio-tools",
+"bundle": "media",
+"category": "media",
+"preset": {
+"op": "tempo"
+},
+"hint": null,
+"accepts": [
+"audio",
+"video"
+],
+"multiple": false
+},
+"audio-pitch": {
+"toolId": "audio-pitch",
+"toolName": "Pitch Shifter",
+"impl": "audio-tools",
+"bundle": "media",
+"category": "media",
+"preset": {
+"op": "pitch"
+},
+"hint": null,
+"accepts": [
+"audio",
+"video"
+],
+"multiple": false
+},
+"reverse-audio": {
+"toolId": "reverse-audio",
+"toolName": "Reverse Audio",
+"impl": "audio-tools",
+"bundle": "media",
+"category": "media",
+"preset": {
+"op": "reverse"
+},
+"hint": null,
+"accepts": [
+"audio",
+"video"
+],
+"multiple": false
+},
+"normalize-audio": {
+"toolId": "normalize-audio",
+"toolName": "Normalize Audio",
+"impl": "audio-tools",
+"bundle": "media",
+"category": "media",
+"preset": {
+"op": "normalize"
+},
+"hint": null,
+"accepts": [
+"audio",
+"video"
+],
+"multiple": false
+},
+"remove-silence": {
+"toolId": "remove-silence",
+"toolName": "Remove Silence",
+"impl": "audio-tools",
+"bundle": "media",
+"category": "media",
+"preset": {
+"op": "silence"
+},
+"hint": null,
+"accepts": [
+"audio",
+"video"
+],
+"multiple": false
+},
+"stereo-to-mono": {
+"toolId": "stereo-to-mono",
+"toolName": "Stereo \u2194 Mono",
+"impl": "audio-tools",
+"bundle": "media",
+"category": "media",
+"preset": {
+"op": "channels"
+},
+"hint": null,
+"accepts": [
+"audio",
+"video"
+],
+"multiple": false
+},
+"audio-converter": {
+"toolId": "audio-converter",
+"toolName": "Audio Converter (WAV / WebM Opus)",
+"impl": "audio-tools",
+"bundle": "media",
+"category": "media",
+"preset": {
+"op": "convert"
+},
+"hint": "Choose sample rate and channels for WAV. WebM Opus records in real time in supported browsers. MP3 is input only.",
+"accepts": [
+"audio",
+"video"
+],
+"multiple": false
+},
+"audio-joiner": {
+"toolId": "audio-joiner",
+"toolName": "Audio Joiner",
+"impl": "audio-joiner",
+"bundle": "media",
+"category": "media",
+"preset": {},
+"hint": null,
+"accepts": [
+"audio"
+],
+"multiple": true
+},
+"tone-generator": {
+"toolId": "tone-generator",
+"toolName": "Tone Generator",
+"impl": "tone-generator",
+"bundle": "media",
+"category": "media",
+"preset": {
+"mode": "tone"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"noise-generator": {
+"toolId": "noise-generator",
+"toolName": "White / Pink / Brown Noise",
+"impl": "tone-generator",
+"bundle": "media",
+"category": "media",
+"preset": {
+"mode": "noise"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"frequency-sweep": {
+"toolId": "frequency-sweep",
+"toolName": "Frequency Sweep",
+"impl": "tone-generator",
+"bundle": "media",
+"category": "media",
+"preset": {
+"mode": "sweep"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"binaural-beats": {
+"toolId": "binaural-beats",
+"toolName": "Binaural Beats",
+"impl": "tone-generator",
+"bundle": "media",
+"category": "media",
+"preset": {
+"mode": "binaural"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"dtmf-generator": {
+"toolId": "dtmf-generator",
+"toolName": "DTMF Tone Generator",
+"impl": "tone-generator",
+"bundle": "media",
+"category": "media",
+"preset": {
+"mode": "dtmf"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"metronome": {
+"toolId": "metronome",
+"toolName": "Metronome",
+"impl": "tone-generator",
+"bundle": "media",
+"category": "media",
+"preset": {
+"mode": "metronome"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"video-rotate": {
+"toolId": "video-rotate",
+"toolName": "Rotate / Flip Video",
+"impl": "video-editor",
+"bundle": "media",
+"category": "media",
+"preset": {
+"focus": "rotate"
+},
+"hint": null,
+"accepts": [
+"video"
+],
+"multiple": false
+},
+"video-speed": {
+"toolId": "video-speed",
+"toolName": "Change Video Speed",
+"impl": "video-editor",
+"bundle": "media",
+"category": "media",
+"preset": {
+"focus": "speed"
+},
+"hint": null,
+"accepts": [
+"video"
+],
+"multiple": false
+},
+"video-converter": {
+"toolId": "video-converter",
+"toolName": "Video Converter (WebM / MP4)",
+"impl": "video-editor",
+"bundle": "media",
+"category": "media",
+"preset": {
+"focus": "convert"
+},
+"hint": "Encoding uses MediaRecorder in real time. MP4 output needs a browser that records MP4 (recent Chrome, Edge and Safari).",
+"accepts": [
+"video"
+],
+"multiple": false
+},
+"invoice-generator": {
+"toolId": "invoice-generator",
+"toolName": "Invoice Generator",
+"impl": "document-generator",
+"bundle": "business",
+"category": "business",
+"preset": {
+"kind": "invoice"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"receipt-generator": {
+"toolId": "receipt-generator",
+"toolName": "Receipt Generator",
+"impl": "document-generator",
+"bundle": "business",
+"category": "business",
+"preset": {
+"kind": "receipt"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"quote-generator": {
+"toolId": "quote-generator",
+"toolName": "Quote / Estimate Generator",
+"impl": "document-generator",
+"bundle": "business",
+"category": "business",
+"preset": {
+"kind": "quote"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"bill-generator": {
+"toolId": "bill-generator",
+"toolName": "Simple Bill Generator",
+"impl": "document-generator",
+"bundle": "business",
+"category": "business",
+"preset": {
+"kind": "bill"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"expense-report": {
+"toolId": "expense-report",
+"toolName": "Expense Report",
+"impl": "document-generator",
+"bundle": "business",
+"category": "business",
+"preset": {
+"kind": "expense"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"packing-slip": {
+"toolId": "packing-slip",
+"toolName": "Packing Slip",
+"impl": "document-generator",
+"bundle": "business",
+"category": "business",
+"preset": {
+"kind": "packing"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"profit-margin": {
+"toolId": "profit-margin",
+"toolName": "Profit Margin Calculator",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "business",
+"preset": {
+"formula": "profit-margin"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"markup-calculator": {
+"toolId": "markup-calculator",
+"toolName": "Markup Calculator",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "business",
+"preset": {
+"formula": "markup"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"break-even-calculator": {
+"toolId": "break-even-calculator",
+"toolName": "Break-even Calculator",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "business",
+"preset": {
+"formula": "break-even"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"revenue-calculator": {
+"toolId": "revenue-calculator",
+"toolName": "Revenue Calculator",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "business",
+"preset": {
+"formula": "revenue"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"commission-calculator": {
+"toolId": "commission-calculator",
+"toolName": "Commission Calculator",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "business",
+"preset": {
+"formula": "commission"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"salary-calculator": {
+"toolId": "salary-calculator",
+"toolName": "Hourly \u2194 Annual Salary",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "business",
+"preset": {
+"formula": "salary"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"roi-calculator": {
+"toolId": "roi-calculator",
+"toolName": "ROI Calculator",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "business",
+"preset": {
+"formula": "roi"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"roas-calculator": {
+"toolId": "roas-calculator",
+"toolName": "ROAS Calculator",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "business",
+"preset": {
+"formula": "roas"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"conversion-rate": {
+"toolId": "conversion-rate",
+"toolName": "Conversion Rate Calculator",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "business",
+"preset": {
+"formula": "conversion-rate"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"ctr-calculator": {
+"toolId": "ctr-calculator",
+"toolName": "CTR Calculator",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "business",
+"preset": {
+"formula": "ctr"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"cpm-calculator": {
+"toolId": "cpm-calculator",
+"toolName": "CPM Calculator",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "business",
+"preset": {
+"formula": "cpm"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"cpc-calculator": {
+"toolId": "cpc-calculator",
+"toolName": "CPC Calculator",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "business",
+"preset": {
+"formula": "cpc"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"invoice-hours": {
+"toolId": "invoice-hours",
+"toolName": "Timesheet to Invoice",
+"impl": "document-generator",
+"bundle": "business",
+"category": "business",
+"preset": {
+"kind": "invoice",
+"hourly": true
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"purchase-order": {
+"toolId": "purchase-order",
+"toolName": "Purchase Order Generator",
+"impl": "document-generator",
+"bundle": "business",
+"category": "business",
+"preset": {
+"kind": "purchase"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"proforma-invoice": {
+"toolId": "proforma-invoice",
+"toolName": "Proforma Invoice",
+"impl": "document-generator",
+"bundle": "business",
+"category": "business",
+"preset": {
+"kind": "proforma"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"credit-note": {
+"toolId": "credit-note",
+"toolName": "Credit Note",
+"impl": "document-generator",
+"bundle": "business",
+"category": "business",
+"preset": {
+"kind": "credit"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"freelance-rate-calculator": {
+"toolId": "freelance-rate-calculator",
+"toolName": "Freelance Rate Calculator",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "business",
+"preset": {
+"formula": "freelance-rate"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"social-image-maker": {
+"toolId": "social-image-maker",
+"toolName": "Social Image Maker",
+"impl": "social-image",
+"bundle": "image",
+"category": "social",
+"preset": {},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"social-image-resizer": {
+"toolId": "social-image-resizer",
+"toolName": "Social Image Resizer",
+"impl": "social-image",
+"bundle": "image",
+"category": "social",
+"preset": {
+"size": "instagram-post",
+"resize": true
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"instagram-post-image": {
+"toolId": "instagram-post-image",
+"toolName": "Instagram Post (1080\u00d71080)",
+"impl": "social-image",
+"bundle": "image",
+"category": "social",
+"preset": {
+"size": "instagram-post"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"instagram-story-image": {
+"toolId": "instagram-story-image",
+"toolName": "Instagram Story (1080\u00d71920)",
+"impl": "social-image",
+"bundle": "image",
+"category": "social",
+"preset": {
+"size": "instagram-story"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"x-post-image": {
+"toolId": "x-post-image",
+"toolName": "X / Twitter Post Image (1600\u00d7900)",
+"impl": "social-image",
+"bundle": "image",
+"category": "social",
+"preset": {
+"size": "x-post"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"x-header-image": {
+"toolId": "x-header-image",
+"toolName": "X / Twitter Header (1500\u00d7500)",
+"impl": "social-image",
+"bundle": "image",
+"category": "social",
+"preset": {
+"size": "x-header"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"linkedin-post-image": {
+"toolId": "linkedin-post-image",
+"toolName": "LinkedIn Post (1200\u00d7627)",
+"impl": "social-image",
+"bundle": "image",
+"category": "social",
+"preset": {
+"size": "linkedin-post"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"linkedin-banner-image": {
+"toolId": "linkedin-banner-image",
+"toolName": "LinkedIn Banner (1584\u00d7396)",
+"impl": "social-image",
+"bundle": "image",
+"category": "social",
+"preset": {
+"size": "linkedin-banner"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"youtube-thumbnail-image": {
+"toolId": "youtube-thumbnail-image",
+"toolName": "YouTube Thumbnail (1280\u00d7720)",
+"impl": "social-image",
+"bundle": "image",
+"category": "social",
+"preset": {
+"size": "youtube-thumbnail"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"youtube-banner-image": {
+"toolId": "youtube-banner-image",
+"toolName": "YouTube Banner (2560\u00d71440)",
+"impl": "social-image",
+"bundle": "image",
+"category": "social",
+"preset": {
+"size": "youtube-banner"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"og-image-maker": {
+"toolId": "og-image-maker",
+"toolName": "Open Graph Image (1200\u00d7630)",
+"impl": "social-image",
+"bundle": "image",
+"category": "social",
+"preset": {
+"size": "og-image"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"profile-picture-maker": {
+"toolId": "profile-picture-maker",
+"toolName": "Profile Picture Maker",
+"impl": "social-image",
+"bundle": "image",
+"category": "social",
+"preset": {
+"size": "profile"
+},
+"hint": null,
+"accepts": [
+"image"
+],
+"multiple": false
+},
+"social-character-counter": {
+"toolId": "social-character-counter",
+"toolName": "Social Character Counter",
+"impl": "social-text",
+"bundle": "text",
+"category": "social",
+"preset": {
+"mode": "counter"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"caption-formatter": {
+"toolId": "caption-formatter",
+"toolName": "Caption Formatter",
+"impl": "social-text",
+"bundle": "text",
+"category": "social",
+"preset": {
+"mode": "caption"
+},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"line-break-formatter": {
+"toolId": "line-break-formatter",
+"toolName": "Line Break Formatter",
+"impl": "social-text",
+"bundle": "text",
+"category": "social",
+"preset": {
+"mode": "caption"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"hashtag-formatter": {
+"toolId": "hashtag-formatter",
+"toolName": "Hashtag Formatter",
+"impl": "social-text",
+"bundle": "text",
+"category": "social",
+"preset": {
+"mode": "hashtags"
+},
+"hint": null,
+"accepts": [],
+"multiple": false
+},
+"thread-splitter": {
+"toolId": "thread-splitter",
+"toolName": "Thread Splitter",
+"impl": "thread-splitter",
+"bundle": "text",
+"category": "social",
+"preset": {},
+"hint": null,
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"ai-token-counter": {
+"toolId": "ai-token-counter",
+"toolName": "AI Token Counter & Cost Estimator",
+"impl": "ai-token-counter",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"mode": "tokens"
+},
+"hint": "Paste any prompt or document to estimate tokens across GPT, Claude and Gemini models with zero server uploads.",
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"prompt-cleaner": {
+"toolId": "prompt-cleaner",
+"toolName": "AI Prompt Cleaner & Formatter",
+"impl": "text-cleaner",
+"bundle": "text",
+"category": "text",
+"preset": {
+"ops": "cleanPrompt"
+},
+"hint": "Clean copied prompts, remove zero-width characters, collapse extra spaces and prepare clean Markdown blocks.",
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"env-validator": {
+"toolId": "env-validator",
+"toolName": ".env File Validator & Diff",
+"impl": "env-validator",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"mode": "validate"
+},
+"hint": "Check for duplicate keys, missing quotes or empty values and mask secrets before sharing .env templates.",
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"robots-txt-generator": {
+"toolId": "robots-txt-generator",
+"toolName": "Robots.txt & AI Crawler Generator",
+"impl": "robots-txt-generator",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"mode": "robots"
+},
+"hint": "Toggle search and AI crawler rules, set disallow paths and attach your XML sitemap URL.",
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"schema-jsonld-generator": {
+"toolId": "schema-jsonld-generator",
+"toolName": "Schema.org JSON-LD Generator",
+"impl": "schema-jsonld-generator",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"type": "WebApplication"
+},
+"hint": "Fill out structured fields to generate Google Rich Results and AI-search ready Schema.org JSON-LD.",
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"meta-tag-previewer": {
+"toolId": "meta-tag-previewer",
+"toolName": "Meta Tag & SERP / OG Previewer",
+"impl": "meta-tag-previewer",
+"bundle": "dev",
+"category": "social",
+"preset": {
+"mode": "serp"
+},
+"hint": "Test page title pixel width, meta description truncation and Open Graph card copy before publishing.",
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"svg-to-jsx": {
+"toolId": "svg-to-jsx",
+"toolName": "SVG to React / JSX Converter",
+"impl": "svg-tools",
+"bundle": "design",
+"category": "design",
+"preset": {
+"view": "jsx"
+},
+"hint": "Paste or drop an SVG to convert attributes like class and stroke-width into ready-to-paste JSX.",
+"accepts": [
+"svg",
+"text"
+],
+"multiple": false
+},
+"tailwind-color-shades": {
+"toolId": "tailwind-color-shades",
+"toolName": "Tailwind Color Scale Generator",
+"impl": "color-tools",
+"bundle": "design",
+"category": "design",
+"preset": {
+"tab": "tailwind"
+},
+"hint": "Pick a brand hex color to generate perceptually balanced 50-950 shades with WCAG contrast indicators.",
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"wcag-contrast-matrix": {
+"toolId": "wcag-contrast-matrix",
+"toolName": "WCAG Contrast Matrix",
+"impl": "contrast-checker",
+"bundle": "design",
+"category": "design",
+"preset": {
+"mode": "matrix"
+},
+"hint": "Enter multiple hex colors to inspect every foreground/background pairing in an instant AA/AAA grid.",
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"markdown-table-generator": {
+"toolId": "markdown-table-generator",
+"toolName": "Markdown Table Generator",
+"impl": "markdown-tools",
+"bundle": "text",
+"category": "text",
+"preset": {
+"mode": "table"
+},
+"hint": "Edit cells visually or paste spreadsheet columns to generate aligned GFM Markdown tables.",
+"accepts": [
+"text",
+"csv"
+],
+"multiple": false
+},
+"graphql-formatter": {
+"toolId": "graphql-formatter",
+"toolName": "GraphQL Formatter & Minifier",
+"impl": "code-format",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"lang": "graphql",
+"op": "format"
+},
+"hint": "Format messy GraphQL queries and schemas or minify them for compact network payloads.",
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"har-analyzer": {
+"toolId": "har-analyzer",
+"toolName": "HAR Network File Analyzer",
+"impl": "har-analyzer",
+"bundle": "data",
+"category": "developer",
+"preset": {
+"mode": "summary"
+},
+"hint": "Drop a browser DevTools .har export to audit waterfall timing, MIME breakdown and failed requests privately.",
+"accepts": [
+"json",
+"any"
+],
+"multiple": false
+},
+"css-grid-builder": {
+"toolId": "css-grid-builder",
+"toolName": "CSS Grid Layout Generator",
+"impl": "css-generator",
+"bundle": "design",
+"category": "design",
+"preset": {
+"generator": "grid"
+},
+"hint": "Adjust columns, rows, fr tracks and gap spacing to export clean CSS Grid code.",
+"accepts": [],
+"multiple": false
+},
+"toml-to-json": {
+"toolId": "toml-to-json",
+"toolName": "TOML \u21c4 JSON Converter",
+"impl": "toml-converter",
+"bundle": "data",
+"category": "developer",
+"preset": {
+"mode": "to-json"
+},
+"hint": "Convert wrangler.toml, Cargo.toml or pyproject.toml between TOML and JSON cleanly in your browser.",
+"accepts": [
+"text",
+"json"
+],
+"multiple": false
+},
+"image-savings-calculator": {
+"toolId": "image-savings-calculator",
+"toolName": "WebP & AVIF Bandwidth Calculator",
+"impl": "formula-calculator",
+"bundle": "calc",
+"category": "utilities",
+"preset": {
+"formula": "image-savings"
+},
+"hint": "Enter current page image weight and monthly visits to calculate bandwidth saved with WebP/AVIF.",
+"accepts": [],
+"multiple": false
+},
+"cron-builder": {
+"toolId": "cron-builder",
+"toolName": "Visual Cron Expression Builder",
+"impl": "cron-helper",
+"bundle": "dev",
+"category": "developer",
+"preset": {
+"mode": "builder"
+},
+"hint": "Select minutes, hours, days and months or pick presets to build and test cron schedules locally.",
+"accepts": [
+"text"
+],
+"multiple": false
+},
+"text-to-speech-local": {
+"toolId": "text-to-speech-local",
+"toolName": "Browser Text to Speech Reader",
+"impl": "speech-reader",
+"bundle": "media",
+"category": "media",
+"preset": {
+"mode": "speak"
+},
+"hint": "Uses your browser and operating system voices directly with zero cloud audio transmission.",
+"accepts": [
+"text"
+],
+"multiple": false
+}
+}

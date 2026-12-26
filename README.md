@@ -46,7 +46,8 @@ This repository is a **rebranded remake** of an existing tool site, produced wit
 - ⭐ **Favorites & recent** — stored in `localStorage`, stays on the device.
 - 📱 **Responsive** — designed for 1440×900 desktop and 390×844 phone, fully navigable on mobile.
 - 🚀 **Zero build** — the site is plain static files under `site/`.
-- 🤖 **Agent-readable** — ships `llms.txt`, `llms-full.txt`, `sitemap-0.xml`, `robots`/JSON-LD metadata.
+- 🗂️ **593 pages, zero dead ends** — 563 working tool pages, 12 category hubs, full directory search, favorites, recent, settings, guides, alternatives, compare, about/privacy/terms.
+- 🤖 **Agent-readable** — ships `llms.txt`, `llms-full.txt`, `sitemap-0.xml`, JSON-LD metadata.
 - 🗣️ **No contact / tool-request page** — those links were deliberately removed.
 
 ## Screenshots
@@ -62,6 +63,16 @@ This repository is a **rebranded remake** of an existing tool site, produced wit
 ├── site/                   # The website — this folder is what gets served (static, no build)
 │   ├── index.html          # Homepage
 │   ├── styles.css          # Site styles (palette variables, layout, components)
+│   ├── pages.css           # Styles for generated sub-pages
+│   ├── gm-pages.js         # Sub-page behaviour: directory filter, favorites, recent, settings
+│   ├── tools/<id>/         # 563 tool pages (each loads its captured engine workbench)
+│   ├── images/ … media/    # 12 category hubs (86 image, 61 PDF, 99 developer, … = 563)
+│   ├── all-tools/          # Searchable directory of all 563 tools
+│   ├── favorites/ recent/ settings/
+│   ├── alternatives/       # Hub + 5 local-alternative pages (iLovePDF, Smallpdf, TinyPNG, CyberChef, Ezgif)
+│   ├── guides/             # Guides hub + 2 guides
+│   ├── compare/garage-miii-vs-cloud-tools/
+│   ├── about/ privacy/ terms/
 │   ├── _astro/             # 12 client-side tool engines + vendor bundles
 │   ├── _ext/               # Self-hosted fonts (Plus Jakarta Sans, JetBrains Mono)
 │   ├── _remake/runtime.js  # Small runtime: API replay, unmade-page notice, form guard
@@ -146,9 +157,9 @@ node make-hero.mjs    # hero.png (1280×440) + sticker.png (720×280, transparen
 
 ## Known limits
 
-- **Homepage only.** Only `/` was captured and remade; other routes (`/all-tools/`, `/about/`, …) are not part of this remake — clicking them shows a small *"This page isn't part of this remake."* notice instead of navigating.
+- **Generated sub-pages.** `/` is the captured homepage; the other 592 pages (563 tool pages, 12 category hubs, `/all-tools/`, `/alternatives/`, `/guides/`, `/compare/…`, `/about/`, `/privacy/`, `/terms/`, `/favorites/`, `/recent/`, `/settings/`) are generated from `search-index.json` plus the captured tool configs, so every internal link navigates instead of dead-ending. Tool pages mount the same local engine workbenches used by the site (image, PDF, dev, data, text, media, design, files, business, calc, security); long-form SEO copy from the original sub-pages was not copied.
 - **Placeholder domain.** `remake/remake.json` and a few metadata strings use `garage-miii.example` — replace with the real domain when available.
-- **Swap checklist 7%.** 27 of 370 content slots are swapped to Garage Miii; the rest of the original site's long-form copy (about page text, FAQ answers) remains as captured.
+- **Swap checklist 7%.** 27 of 370 homepage content slots are swapped to Garage Miii; the rest of the captured homepage copy (long-form FAQ/comparison sections) remains as captured. The generated sub-pages are written fresh for Garage Miii.
 - **Numerical copy.** Tool counts in copy (563) match the captured catalogue, not a live count of whichever tools load.
 
 ## Remake score

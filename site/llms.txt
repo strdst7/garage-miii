@@ -11,18 +11,18 @@
 - Full detailed specification: /llms-full.txt
 
 ## Categories
-- [Image tools (100)](/images/): Edit, convert, optimize and transform images locally.
+- [Image tools (86)](/images/): Edit, convert, optimize and transform images locally.
 - [PDF tools (61)](/pdf/): Work with PDFs privately. Merge, split, organize, sign and convert.
-- [Data tools (41)](/data/): Explore, clean, chart and convert CSV and JSON.
-- [Developer tools (149)](/developer/): Formatters, encoders, decoders, generators and references.
-- [Text tools (72)](/text/): Write, clean, count and transform text.
-- [Design tools (49)](/design/): Color, gradients, CSS, SVG and typography.
-- [File tools (18)](/files/): Inspect, archive, rename, compare and analyze files.
-- [Utilities (93)](/utilities/): Unit converters and everyday calculators.
-- [Business tools (36)](/business/): Invoices, receipts, quotes and the numbers behind a business.
-- [Social media tools (34)](/social/): Post images, captions, hashtags and character limits for every platform.
-- [Privacy & security (38)](/security/): Passwords, secrets, metadata removal and redaction.
-- [Media tools (42)](/media/): Inspect and trim audio, extract video frames, make GIFs.
+- [Data tools (25)](/data/): Explore, clean, chart and convert CSV and JSON.
+- [Developer tools (99)](/developer/): Formatters, encoders, decoders, generators and references.
+- [Text tools (62)](/text/): Write, clean, count and transform text.
+- [Design tools (37)](/design/): Color, gradients, CSS, SVG and typography.
+- [File tools (12)](/files/): Inspect, archive, rename, compare and analyze files.
+- [Utilities (79)](/utilities/): Unit converters and everyday calculators.
+- [Business tools (23)](/business/): Invoices, receipts, quotes and the numbers behind a business.
+- [Social media tools (18)](/social/): Post images, captions, hashtags and character limits for every platform.
+- [Privacy & security (20)](/security/): Passwords, secrets, metadata removal and redaction.
+- [Media tools (41)](/media/): Inspect and trim audio, extract video frames, make GIFs.
 
 ## Alternatives, Comparisons & Guides
 - [All 16 Free Local Cloud-Suite Alternatives](/alternatives/): Complete directory comparing Garage Miii local tools against iLovePDF, Smallpdf, PDF24, TinyPNG, Squoosh, Remove.bg, CyberChef, IT-Tools, JSONLint, Regex101, Ezgif, Zamzar and CloudConvert.
