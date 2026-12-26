@@ -31,29 +31,48 @@
     search: '<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.2 4.2"/>',
     sparkle: '<path d="M12 4l1.7 4.6L18 10.3l-4.3 1.7L12 16.6l-1.7-4.6L6 10.3l4.3-1.7z"/><path d="M18.5 16.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/>',
   };
+  /* icons that need separate parts to animate: the motion itself shows what the app does */
+  const ART = {
+    // PDF: one page is cut into two halves, the halves slide apart, then merge back into one page
+    split: '<rect class="gm-one" x="5.2" y="4.4" width="13.6" height="15.2" rx="1.7"/>' +
+           '<path class="gm-one gm-oneln" d="M8.2 9.4h7.6"/><path class="gm-one gm-oneln" d="M8.2 13h5.4"/>' +
+           '<g class="gm-half gm-h1"><rect x="5.2" y="4.4" width="6.6" height="15.2" rx="1.7"/><path d="M7.3 9.4h2.4M7.3 13h2.4"/></g>' +
+           '<g class="gm-half gm-h2"><rect x="12.2" y="4.4" width="6.6" height="15.2" rx="1.7"/><path d="M14.3 9.4h2.4M14.3 13h2.4"/></g>' +
+           '<path class="gm-cut" d="M12 2.8v18.4" stroke-dasharray="2.2 3.2"/>',
+    // Media: a frame with an equaliser inside, the bars keep processing up and down
+    wave: '<rect x="3.4" y="5.2" width="17.2" height="13.6" rx="2.8"/>' +
+          '<path class="gm-bar b1" d="M8.3 14.6V9.4"/><path class="gm-bar b2" d="M12 16.2V7.8"/><path class="gm-bar b3" d="M15.7 14.6V9.4"/>',
+    // Text: lines are rewritten one after another, caret following down = text changing into text
+    type: '<path class="gm-ln l1" d="M5 7.4h13"/><path class="gm-ln l2" d="M5 12.2h13"/><path class="gm-ln l3" d="M5 17h7.5"/>' +
+          '<path class="gm-caret-ln" d="M19.4 5.9v3"/>',
+    // My Files: a page keeps sliding in and out of the folder
+    folder: '<path d="M3.4 8.4h5.8l1.9 2.2h9.5v8.8H3.4z"/>' +
+            '<path class="gm-doc" d="M8.8 3.6h5l1.9 1.9v6.5H8.8z"/><path class="gm-doc" d="M10.6 7.6h3"/>',
+  };
   const svg = (name) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${P[name] || P.grid}</svg>`;
+  const artSvg = (app) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ART[app.art] || P[app.icon] || P.grid}</svg>`;
 
   /* ---------------- app registry ---------------- */
   const APPS = [
-    { id: "wasm-image-studio", name: "Image Studio", tag: "WASM", icon: "image", tint: "#4D6FFF", anim: "convert", route: "/tools/wasm-image-studio/", dock: true },
-    { id: "wasm-pdf-studio", name: "PDF Studio", tag: "WASM", icon: "pdf", tint: "#FF6B5E", anim: "scan", route: "/tools/wasm-pdf-studio/", dock: true },
-    { id: "my-files", name: "My Files", tag: "", icon: "files", tint: "#1E9E6A", anim: "pulse", custom: "files" },
-    { id: "media", name: "Media", tag: "", icon: "media", tint: "#E35BFF", anim: "wave", route: "/media/", dock: true },
-    { id: "text", name: "Text", tag: "", icon: "text", tint: "#D9A400", anim: "type", route: "/text/", dock: true },
-    { id: "images", name: "Images", tag: "", icon: "images", tint: "#4D6FFF", anim: "shuffle", route: "/images/" },
-    { id: "pdf", name: "PDF", tag: "", icon: "pdf", tint: "#FF6B5E", anim: "scan", route: "/pdf/" },
-    { id: "data", name: "Data", tag: "", icon: "data", tint: "#5E8A1E", anim: "pulse", route: "/data/" },
-    { id: "developer", name: "Developer", tag: "", icon: "developer", tint: "#6D5BD0", anim: "pulse", route: "/developer/" },
-    { id: "design", name: "Design", tag: "", icon: "design", tint: "#D6538F", anim: "shuffle", route: "/design/" },
-    { id: "utilities", name: "Utilities", tag: "", icon: "utilities", tint: "#D97A16", anim: "pulse", route: "/utilities/" },
-    { id: "business", name: "Business", tag: "", icon: "business", tint: "#A97742", anim: "pulse", route: "/business/" },
-    { id: "social", name: "Social", tag: "", icon: "social", tint: "#D6337F", anim: "pulse", route: "/social/" },
-    { id: "security", name: "Security", tag: "", icon: "security", tint: "#128A9C", anim: "pulse", route: "/security/" },
-    { id: "all-tools", name: "All Tools", tag: "565", icon: "grid", tint: "#111318", anim: "pulse", route: "/all-tools/", dock: true },
-    { id: "favorites", name: "Favorites", tag: "", icon: "star", tint: "#B45309", anim: "pulse", route: "/favorites/", minor: true },
-    { id: "recent", name: "Recent", tag: "", icon: "clock", tint: "#475569", anim: "pulse", route: "/recent/", minor: true },
-    { id: "settings", name: "Settings", tag: "", icon: "gear", tint: "#64748B", anim: "pulse", route: "/settings/", minor: true },
-    { id: "home", name: "Classic Home", tag: "", icon: "home", tint: "#111318", anim: "pulse", route: "/home/", minor: true },
+    { id: "wasm-image-studio", name: "Image Studio", tag: "WASM", icon: "image", tint: "#4D6FFF", anim: "ink", route: "/tools/wasm-image-studio/", dock: true },
+    { id: "wasm-pdf-studio", name: "PDF Studio", tag: "WASM", icon: "pdf", tint: "#FF6B5E", anim: "split", art: "split", route: "/tools/wasm-pdf-studio/", dock: true },
+    { id: "my-files", name: "My Files", tag: "", icon: "files", tint: "#1E9E6A", anim: "folder", art: "folder", custom: "files" },
+    { id: "media", name: "Media", tag: "", icon: "media", tint: "#E35BFF", anim: "wave", art: "wave", route: "/media/", dock: true },
+    { id: "text", name: "Text", tag: "", icon: "text", tint: "#D9A400", anim: "type", art: "type", route: "/text/", dock: true },
+    { id: "images", name: "Images", tag: "", icon: "images", tint: "#4D6FFF", anim: "ink", route: "/images/" },
+    { id: "pdf", name: "PDF", tag: "", icon: "pdf", tint: "#FF6B5E", anim: "split", art: "split", route: "/pdf/" },
+    { id: "data", name: "Data", tag: "", icon: "data", tint: "#5E8A1E", anim: "grow", route: "/data/" },
+    { id: "developer", name: "Developer", tag: "", icon: "developer", tint: "#6D5BD0", anim: "code", route: "/developer/" },
+    { id: "design", name: "Design", tag: "", icon: "design", tint: "#D6538F", anim: "shape", route: "/design/" },
+    { id: "utilities", name: "Utilities", tag: "", icon: "utilities", tint: "#D97A16", anim: "twist", route: "/utilities/" },
+    { id: "business", name: "Business", tag: "", icon: "business", tint: "#A97742", anim: "lift", route: "/business/" },
+    { id: "social", name: "Social", tag: "", icon: "social", tint: "#D6337F", anim: "net", route: "/social/" },
+    { id: "security", name: "Security", tag: "", icon: "security", tint: "#128A9C", anim: "shield", route: "/security/" },
+    { id: "all-tools", name: "All Tools", tag: "565", icon: "grid", tint: "#111318", anim: "cells", route: "/all-tools/", dock: true },
+    { id: "favorites", name: "Favorites", tag: "", icon: "star", tint: "#B45309", anim: "twinkle", route: "/favorites/", minor: true },
+    { id: "recent", name: "Recent", tag: "", icon: "clock", tint: "#475569", anim: "tick", route: "/recent/", minor: true },
+    { id: "settings", name: "Settings", tag: "", icon: "gear", tint: "#64748B", anim: "spin", route: "/settings/", minor: true },
+    { id: "home", name: "Classic Home", tag: "", icon: "home", tint: "#111318", anim: "lift", route: "/home/", minor: true },
   ];
   const appById = Object.fromEntries(APPS.map((a) => [a.id, a]));
   const TINTS = { images: "#4D6FFF", pdf: "#FF6B5E", data: "#5E8A1E", developer: "#6D5BD0", text: "#D9A400", design: "#D6538F", files: "#1E9E6A", utilities: "#D97A16", business: "#A97742", social: "#D6337F", security: "#128A9C", media: "#E35BFF", wasm: "#0EA5E9" };
@@ -68,10 +87,10 @@
       b.className = "gm-icon";
       b.type = "button";
       b.dataset.app = a.id;
-      b.dataset.anim = a.anim || "pulse";
+      b.dataset.anim = a.anim || "lift";
       b.title = a.tag ? `${a.name} · ${a.tag}` : a.name;
       b.style.setProperty("--d", (i * 0.19).toFixed(2) + "s");
-      b.innerHTML = `<span class="gm-icon-glyph" data-anim="${a.anim || "pulse"}" style="--tint:${a.tint};--d:${(i * 0.19).toFixed(2)}s">${svg(a.icon)}<i class="gm-fx" aria-hidden="true"></i></span><span class="gm-icon-name">${esc(a.name)}</span>${a.tag ? `<small>${esc(a.tag)}</small>` : ""}`;
+      b.innerHTML = `<span class="gm-icon-glyph" data-anim="${a.anim || "lift"}" style="--tint:${a.tint};--d:${(i * 0.19).toFixed(2)}s">${artSvg(a)}<i class="gm-fx" aria-hidden="true"></i></span><span class="gm-icon-name">${esc(a.name)}</span>${a.tag ? `<small>${esc(a.tag)}</small>` : ""}`;
       frag.appendChild(b);
     });
     iconHost.appendChild(frag);
@@ -404,7 +423,7 @@
   function renderFilesPanel(host, rows) {
     host.innerHTML = "";
     if (!rows.length) {
-      host.innerHTML = `<div class="gm-files-empty"><span class="gm-icon-glyph" data-anim="convert" style="--tint:#4D6FFF">${svg("image")}<i class="gm-fx" aria-hidden="true"></i></span>
+      host.innerHTML = `<div class="gm-files-empty"><span class="gm-icon-glyph" data-anim="ink" style="--tint:#4D6FFF">${svg("image")}<i class="gm-fx" aria-hidden="true"></i></span>
         <strong>Nothing saved yet</strong>
         <p>Convert an image in <b>Image Studio</b> or render a PDF in <b>PDF Studio</b> — the result lands here and on the desktop, ready to drag into the next app.</p></div>`;
       return;

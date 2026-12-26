@@ -122,7 +122,7 @@ html[data-theme="dark"] .gm-chip { color: #6ee7a8; }
 .gm-icon-glyph .gm-fx { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
 .gm-icon-name { font-size: 14px; line-height: 1.25; max-width: 100%; }
 .gm-icon small { display: block; font: 700 10.5px/1 "JetBrains Mono", monospace; letter-spacing: 0.07em; color: var(--os-ink-soft); text-transform: uppercase; }
-.gm-icon[data-anim="convert"] .gm-icon-name { max-width: 120px; }
+.gm-icon[data-anim="ink"] .gm-icon-name { max-width: 120px; }
 
 /* file count badge on My Files */
 .gm-icon-glyph[data-count]:not([data-count="0"])::before {
@@ -131,54 +131,116 @@ html[data-theme="dark"] .gm-chip { color: #6ee7a8; }
   font: 800 12.5px/1 "JetBrains Mono", monospace; box-shadow: 0 6px 16px rgba(17, 19, 24, 0.28);
 }
 
-/* ---------- animated tiles (pseudo-desktop, not a real OS) ---------- */
-@keyframes gm-convert {
-  0%, 16% { background: linear-gradient(160deg, #ffffff, #efeeea); color: #111318; box-shadow: 0 18px 38px rgba(17, 19, 24, 0.22), inset 0 1.5px 0 #fff; }
-  22%, 38% { background: linear-gradient(160deg, #24262c, #0b0c0f); color: #ffffff; box-shadow: 0 18px 38px rgba(0, 0, 0, 0.45), inset 0 1.5px 0 rgba(255, 255, 255, 0.22); }
-  44%, 60% { background: linear-gradient(160deg, #fde047, #facc15); color: #111318; box-shadow: 0 18px 38px rgba(250, 204, 21, 0.4), inset 0 1.5px 0 rgba(255, 255, 255, 0.6); }
-  66%, 82% { background: linear-gradient(160deg, #34d399, #16a34a); color: #ffffff; box-shadow: 0 18px 38px rgba(22, 163, 74, 0.42), inset 0 1.5px 0 rgba(255, 255, 255, 0.34); }
-  88%, 100% { background: linear-gradient(160deg, #ffffff, #efeeea); color: #111318; box-shadow: 0 18px 38px rgba(17, 19, 24, 0.22), inset 0 1.5px 0 #fff; }
-}
-.gm-icon-glyph[data-anim="convert"] { animation: gm-convert 5.6s ease-in-out infinite; }
-.gm-icon-glyph[data-anim="convert"] .gm-fx {
-  background: linear-gradient(110deg, transparent 38%, rgba(255, 255, 255, 0.55) 50%, transparent 62%);
-  transform: translateX(-130%); animation: gm-sweep 5.6s ease-in-out infinite;
-}
+/* ---------- animated icon art: each tile shows what its app does ---------- */
+/* the artwork moves and changes colour, the tinted tile underneath stays put */
+.gm-icon-glyph svg, .gm-icon-glyph svg * { transform-box: fill-box; }
 
-@keyframes gm-sweep { 0%, 35% { transform: translateX(-130%); } 70%, 100% { transform: translateX(130%); } }
-.gm-icon-glyph[data-anim="scan"] .gm-fx {
-  background: linear-gradient(105deg, transparent 40%, rgba(255, 255, 255, 0.5) 50%, transparent 60%);
-  animation: gm-sweep 3.6s ease-in-out var(--d, 0s) infinite;
+/* Image Studio + Images — the picture itself changes colour: white → black → green → blue → white */
+@keyframes gm-ink {
+  0%, 10% { color: #ffffff; }
+  22%, 32% { color: #111318; }
+  44%, 54% { color: #34d399; }
+  66%, 76% { color: #7dd3fc; }
+  88%, 100% { color: #ffffff; }
 }
-.gm-icon-glyph[data-anim="scan"] { animation: gm-breathe 3.6s ease-in-out var(--d, 0s) infinite; }
-
-@keyframes gm-breathe {
-  0%, 100% { box-shadow: 0 18px 38px color-mix(in srgb, var(--tint, #2563eb) 28%, transparent), inset 0 1.5px 0 rgba(255, 255, 255, 0.38); }
-  50% { box-shadow: 0 22px 46px color-mix(in srgb, var(--tint, #2563eb) 52%, transparent), inset 0 1.5px 0 rgba(255, 255, 255, 0.5); }
+.gm-icon-glyph[data-anim="ink"] svg { animation: gm-ink 7s ease-in-out var(--d, 0s) infinite; }
+.gm-icon-glyph[data-anim="ink"] .gm-fx {
+  background: linear-gradient(110deg, transparent 40%, rgba(255, 255, 255, 0.45) 50%, transparent 60%);
+  transform: translateX(-130%); animation: gm-sweep 7s ease-in-out var(--d, 0s) infinite;
 }
-.gm-icon-glyph[data-anim="pulse"] { animation: gm-breathe 5.2s ease-in-out var(--d, 0s) infinite; }
+@keyframes gm-sweep { 0%, 30% { transform: translateX(-130%); } 70%, 100% { transform: translateX(130%); } }
 
-@keyframes gm-bob { 0%, 100% { transform: translateY(0) rotate(0deg) scale(1); } 45% { transform: translateY(-3px) rotate(-3deg) scale(1.02); } 70% { transform: translateY(1px) rotate(2.5deg) scale(0.99); } }
-.gm-icon-glyph[data-anim="shuffle"] svg { animation: gm-bob 4.4s ease-in-out var(--d, 0s) infinite; }
+/* PDF Studio + PDF — one page is cut in two, the halves slide apart, then merge back into one */
+@keyframes gm-cut-h1 { 0%, 16% { transform: translateX(0) scaleX(0.5); } 34%, 60% { transform: translateX(-3.4px) scaleX(1); } 84%, 100% { transform: translateX(0) scaleX(0.5); } }
+@keyframes gm-cut-h2 { 0%, 16% { transform: translateX(0) scaleX(0.5); } 34%, 60% { transform: translateX(3.4px) scaleX(1); } 84%, 100% { transform: translateX(0) scaleX(0.5); } }
+@keyframes gm-cut-line { 0%, 16% { opacity: 0; } 30%, 64% { opacity: 0.8; } 82%, 100% { opacity: 0; } }
+@keyframes gm-one-fade { 0%, 16% { opacity: 1; } 30%, 62% { opacity: 0; } 84%, 100% { opacity: 1; } }
+@keyframes gm-half-fade { 0%, 16% { opacity: 0; } 30%, 62% { opacity: 1; } 84%, 100% { opacity: 0; } }
+.gm-icon-glyph[data-anim="split"] .gm-one { animation: gm-one-fade 5.4s ease-in-out var(--d, 0s) infinite; }
+.gm-icon-glyph[data-anim="split"] .gm-h1 { animation: gm-cut-h1 5.4s cubic-bezier(0.45, 0, 0.2, 1) var(--d, 0s) infinite, gm-half-fade 5.4s ease-in-out var(--d, 0s) infinite; }
+.gm-icon-glyph[data-anim="split"] .gm-h2 { animation: gm-cut-h2 5.4s cubic-bezier(0.45, 0, 0.2, 1) var(--d, 0s) infinite, gm-half-fade 5.4s ease-in-out var(--d, 0s) infinite; }
+.gm-icon-glyph[data-anim="split"] .gm-cut { opacity: 0; animation: gm-cut-line 5.4s ease-in-out var(--d, 0s) infinite; }
 
-@keyframes gm-ring { 0% { transform: scale(0.7); opacity: 0.55; } 100% { transform: scale(1.5); opacity: 0; } }
-.gm-icon-glyph[data-anim="wave"] svg { animation: gm-bob 2.4s ease-in-out var(--d, 0s) infinite; }
+/* Media — a frame with an equaliser inside, the bars keep processing up and down */
+@keyframes gm-eq { 0%, 100% { transform: scaleY(0.35); } 50% { transform: scaleY(1); } }
+.gm-icon-glyph[data-anim="wave"] .gm-bar { transform-origin: 50% 50%; animation: gm-eq 1.9s ease-in-out infinite; }
+.gm-icon-glyph[data-anim="wave"] .b2 { animation-delay: calc(var(--d, 0s) + 0.22s); }
+.gm-icon-glyph[data-anim="wave"] .b3 { animation-delay: calc(var(--d, 0s) + 0.44s); }
 .gm-icon-glyph[data-anim="wave"] .gm-fx {
-  inset: 50% auto auto 50%; width: 90px; height: 90px; margin: -45px 0 0 -45px; border-radius: 50%;
-  border: 2px solid rgba(255, 255, 255, 0.7); animation: gm-ring 2.6s ease-out var(--d, 0s) infinite;
+  inset: 50% auto auto 50%; width: 96px; height: 96px; margin: -48px 0 0 -48px; border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.55); animation: gm-ring 2.8s ease-out var(--d, 0s) infinite;
 }
+@keyframes gm-ring { 0% { transform: scale(0.72); opacity: 0.5; } 100% { transform: scale(1.45); opacity: 0; } }
 
-/* text tool: typing caret */
-.gm-icon-glyph[data-anim="type"] .gm-fx::after {
-  content: ""; position: absolute; left: 27%; top: 34%; width: 7px; height: 34px; border-radius: 2px; background: #fff;
-  animation: gm-caret 1.05s steps(2, end) infinite;
-}
-.gm-icon-glyph[data-anim="type"] .gm-fx::before {
-  content: ""; position: absolute; left: 27%; top: 72%; width: 46%; height: 4px; border-radius: 3px; background: rgba(255, 255, 255, 0.75);
-  transform-origin: left center; animation: gm-line 3.2s ease-in-out infinite;
-}
-@keyframes gm-caret { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
-@keyframes gm-line { 0% { transform: scaleX(0.1); opacity: 0.5; } 55% { transform: scaleX(1); opacity: 1; } 100% { transform: scaleX(1); opacity: 1; } }
+/* Text — the lines are rewritten one after another, caret stepping down = text converted into other text */
+@keyframes gm-rewrite { 0% { transform: scaleX(0); opacity: 0.3; } 26%, 74% { transform: scaleX(1); opacity: 1; } 96%, 100% { transform: scaleX(0); opacity: 0.3; } }
+.gm-icon-glyph[data-anim="type"] .gm-ln { transform-origin: 0 50%; animation: gm-rewrite 4.2s ease-in-out infinite; }
+.gm-icon-glyph[data-anim="type"] .l2 { animation-delay: 0.5s; }
+.gm-icon-glyph[data-anim="type"] .l3 { animation-delay: 1s; }
+@keyframes gm-caret-step { 0%, 30% { transform: translateY(0); opacity: 1; } 33%, 62% { transform: translateY(4.8px); opacity: 1; } 66%, 96% { transform: translateY(9.6px); opacity: 1; } 100% { transform: translateY(0); opacity: 0.3; } }
+.gm-icon-glyph[data-anim="type"] .gm-caret-ln { animation: gm-caret-step 4.2s ease-in-out infinite; }
+
+/* My Files — a page keeps sliding in and out of the folder */
+@keyframes gm-doc-out { 0%, 100% { transform: translateY(1.8px) scale(0.94); opacity: 0.45; } 22%, 48% { transform: translateY(-1.6px) scale(1); opacity: 1; } }
+.gm-icon-glyph[data-anim="folder"] .gm-doc { animation: gm-doc-out 3.6s ease-in-out var(--d, 0s) infinite; }
+
+/* Data — the bars grow and shrink like a chart loading */
+@keyframes gm-grow { 0%, 100% { transform: scaleY(0.32); } 50% { transform: scaleY(1); } }
+.gm-icon-glyph[data-anim="grow"] svg path:nth-child(1) { transform-origin: 50% 100%; animation: gm-grow 2.8s ease-in-out var(--d, 0s) infinite; }
+.gm-icon-glyph[data-anim="grow"] svg path:nth-child(2) { transform-origin: 50% 100%; animation: gm-grow 2.8s ease-in-out calc(var(--d, 0s) + 0.18s) infinite; }
+.gm-icon-glyph[data-anim="grow"] svg path:nth-child(3) { transform-origin: 50% 100%; animation: gm-grow 2.8s ease-in-out calc(var(--d, 0s) + 0.36s) infinite; }
+
+/* Developer — the two brackets open and close like a parser */
+@keyframes gm-code-l { 0%, 100% { transform: translateX(1.6px); } 50% { transform: translateX(-1.6px); } }
+@keyframes gm-code-r { 0%, 100% { transform: translateX(-1.6px); } 50% { transform: translateX(1.6px); } }
+.gm-icon-glyph[data-anim="code"] svg path:nth-child(1) { animation: gm-code-l 3s ease-in-out var(--d, 0s) infinite; }
+.gm-icon-glyph[data-anim="code"] svg path:nth-child(2) { animation: gm-code-r 3s ease-in-out var(--d, 0s) infinite; }
+
+/* Design — the swatches pop one after another */
+@keyframes gm-shape { 0%, 100% { transform: scale(0.72); opacity: 0.55; } 40%, 60% { transform: scale(1.12); opacity: 1; } }
+.gm-icon-glyph[data-anim="shape"] svg circle:nth-child(2) { transform-origin: 50% 50%; animation: gm-shape 2.6s ease-in-out var(--d, 0s) infinite; }
+.gm-icon-glyph[data-anim="shape"] svg circle:nth-child(3) { transform-origin: 50% 50%; animation: gm-shape 2.6s ease-in-out calc(var(--d, 0s) + 0.22s) infinite; }
+.gm-icon-glyph[data-anim="shape"] svg circle:nth-child(4) { transform-origin: 50% 50%; animation: gm-shape 2.6s ease-in-out calc(var(--d, 0s) + 0.44s) infinite; }
+
+/* Utilities — the wrench twists */
+@keyframes gm-twist { 0%, 100% { transform: rotate(-15deg); } 50% { transform: rotate(15deg); } }
+.gm-icon-glyph[data-anim="twist"] svg { animation: gm-twist 3.4s ease-in-out var(--d, 0s) infinite; }
+
+/* Business + Classic Home — a gentle float */
+@keyframes gm-lift { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2.6px); } }
+.gm-icon-glyph[data-anim="lift"] svg { animation: gm-lift 3.8s ease-in-out var(--d, 0s) infinite; }
+
+/* Social — the nodes pulse along their links */
+@keyframes gm-net { 0%, 100% { transform: scale(0.8); opacity: 0.6; } 45%, 60% { transform: scale(1.16); opacity: 1; } }
+.gm-icon-glyph[data-anim="net"] svg circle:nth-child(1) { transform-origin: 50% 50%; animation: gm-net 2.8s ease-in-out var(--d, 0s) infinite; }
+.gm-icon-glyph[data-anim="net"] svg circle:nth-child(2) { transform-origin: 50% 50%; animation: gm-net 2.8s ease-in-out calc(var(--d, 0s) + 0.3s) infinite; }
+.gm-icon-glyph[data-anim="net"] svg circle:nth-child(3) { transform-origin: 50% 50%; animation: gm-net 2.8s ease-in-out calc(var(--d, 0s) + 0.6s) infinite; }
+
+/* Security — the tick is drawn, then the shield holds it */
+@keyframes gm-draw { 0%, 6% { stroke-dashoffset: 16; opacity: 0.25; } 40%, 82% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 16; opacity: 0.25; } }
+.gm-icon-glyph[data-anim="shield"] svg path:nth-child(2) { stroke-dasharray: 16; animation: gm-draw 3.8s ease-in-out var(--d, 0s) infinite; }
+
+/* All Tools — the 2×2 cells light up in order */
+@keyframes gm-cell { 0%, 100% { opacity: 0.32; } 18%, 42% { opacity: 1; } }
+.gm-icon-glyph[data-anim="cells"] svg rect { animation: gm-cell 3s ease-in-out infinite; }
+.gm-icon-glyph[data-anim="cells"] svg rect:nth-child(1) { animation-delay: calc(var(--d, 0s) + 0s); }
+.gm-icon-glyph[data-anim="cells"] svg rect:nth-child(2) { animation-delay: calc(var(--d, 0s) + 0.28s); }
+.gm-icon-glyph[data-anim="cells"] svg rect:nth-child(3) { animation-delay: calc(var(--d, 0s) + 0.84s); }
+.gm-icon-glyph[data-anim="cells"] svg rect:nth-child(4) { animation-delay: calc(var(--d, 0s) + 0.56s); }
+.gm-icon-glyph[data-anim="cells"] svg { animation: gm-lift 3s ease-in-out var(--d, 0s) infinite; }
+
+/* Favorites — the star twinkles */
+@keyframes gm-twinkle { 0%, 100% { transform: rotate(-8deg) scale(0.92); } 45%, 60% { transform: rotate(6deg) scale(1.1); } }
+.gm-icon-glyph[data-anim="twinkle"] svg { animation: gm-twinkle 3.2s ease-in-out var(--d, 0s) infinite; }
+
+/* Recent — the clock hand sweeps round */
+.gm-icon-glyph[data-anim="tick"] svg path:nth-child(2) { transform-box: view-box; transform-origin: 12px 12px; animation: gm-tick 6s linear infinite; }
+@keyframes gm-tick { to { transform: rotate(360deg); } }
+
+/* Settings — the gear turns */
+.gm-icon-glyph[data-anim="spin"] svg { transform-box: view-box; transform-origin: 50% 50%; animation: gm-spin 14s linear infinite; }
+@keyframes gm-spin { to { transform: rotate(360deg); } }
+
 
 /* ---------- desktop file tiles (created by the WASM studios) ---------- */
 .gm-file-sep {
@@ -434,6 +496,6 @@ html[data-theme="dark"] .gm-chip { color: #6ee7a8; }
 }
 @media (prefers-reduced-motion: reduce) {
   .gm-win, .gm-spot-card { animation: none; }
-  .gm-icon-glyph, .gm-icon-glyph .gm-fx, .gm-icon-glyph svg, .gm-icon-glyph .gm-fx::before, .gm-icon-glyph .gm-fx::after { animation: none !important; }
+  .gm-icon-glyph, .gm-icon-glyph *, .gm-icon-glyph svg, .gm-icon-glyph svg *, .gm-icon-glyph .gm-fx, .gm-icon-glyph .gm-fx::before, .gm-icon-glyph .gm-fx::after { animation: none !important; }
   .gm-dock-app, .gm-dock-tip { transition: none; }
 }
