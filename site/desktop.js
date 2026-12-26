@@ -124,9 +124,15 @@
     document.querySelector(`.gm-dock-app[data-app="${entry.app.id}"]`)?.classList.add("is-focussed");
   }
 
+  function dismissHint() {
+    const h = $("#gm-hint");
+    if (h) h.classList.remove("is-on");
+  }
+
   function openApp(appId) {
     const app = typeof appId === "string" ? appById[appId] : appId;
     if (!app) return;
+    dismissHint();
     if (openWins.has(app.id)) {
       const entry = openWins.get(app.id);
       entry.min = false;
@@ -296,6 +302,7 @@
   startBtn.addEventListener("click", (e) => {
     e.stopPropagation();
     const willOpen = startMenu.hidden;
+    dismissHint();
     startMenu.hidden = !willOpen;
     startBtn.setAttribute("aria-expanded", String(willOpen));
   });
@@ -374,6 +381,7 @@
     }).join("");
   }
   function openSpot() {
+    dismissHint();
     spot.hidden = false;
     spotInput.value = "";
     renderSpot("");
