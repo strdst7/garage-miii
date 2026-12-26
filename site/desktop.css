@@ -13,6 +13,11 @@
   --os-window: #ffffff;
   --os-shadow: 0 24px 70px rgba(17, 19, 24, 0.22), 0 2px 8px rgba(17, 19, 24, 0.08);
   --os-accent: #2563eb;
+  /* icon ink cycle: base → green → blue, tuned per theme so bare icons stay readable */
+  --gm-ink-0: #111318;
+  --gm-ink-1: #0f9d63;
+  --gm-ink-2: #2563eb;
+  --gm-dock-mix: 60%;
 }
 html[data-theme="dark"] {
   --os-bg: #0d0f13;
@@ -24,6 +29,9 @@ html[data-theme="dark"] {
   --os-line: rgba(255, 255, 255, 0.13);
   --os-panel: rgba(24, 27, 33, 0.86);
   --os-window: #14171c;
+  --gm-ink-0: #f4f4f6;
+  --gm-ink-1: #34d399;
+  --gm-ink-2: #7dd3fc;
   --os-shadow: 0 26px 80px rgba(0, 0, 0, 0.6), 0 2px 8px rgba(0, 0, 0, 0.4);
 }
 
@@ -111,23 +119,23 @@ html[data-theme="dark"] .gm-chip { color: #6ee7a8; }
 .gm-icon:focus-visible { outline: 2px solid var(--os-accent); outline-offset: 2px; }
 .gm-icon.is-sel { background: color-mix(in srgb, var(--os-accent) 16%, transparent); border-color: color-mix(in srgb, var(--os-accent) 50%, transparent); }
 
-/* the big tile: 3× the old 54px glyph */
+/* bare icon: no tile, no box — the artwork itself floats on the wallpaper and does the talking */
 .gm-icon-glyph {
-  position: relative; width: 140px; height: 140px; border-radius: 34px; display: grid; place-items: center; color: #fff;
-  background: linear-gradient(160deg, var(--tint, #2563eb), color-mix(in srgb, var(--tint, #2563eb) 72%, #000));
-  box-shadow: 0 18px 38px color-mix(in srgb, var(--tint, #2563eb) 32%, transparent), inset 0 1.5px 0 rgba(255, 255, 255, 0.38);
-  overflow: hidden; isolation: isolate; flex: 0 0 auto;
+  position: relative; width: 132px; height: 132px; border-radius: 30px; display: grid; place-items: center;
+  color: var(--gm-ink-0, var(--os-ink)); background: transparent; box-shadow: none;
+  overflow: visible; isolation: isolate; flex: 0 0 auto;
 }
-.gm-icon-glyph svg { width: 66px; height: 66px; position: relative; z-index: 1; stroke-width: 1.45; }
-.gm-icon-glyph .gm-fx { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
+.gm-icon-glyph svg { width: 88px; height: 88px; position: relative; z-index: 1; stroke-width: 1.3; }
+/* the old tile overlays (sweep / ring) need a tile to read against, so they are retired */
+.gm-icon-glyph .gm-fx { display: none; }
 .gm-icon-name { font-size: 14px; line-height: 1.25; max-width: 100%; }
 .gm-icon small { display: block; font: 700 10.5px/1 "JetBrains Mono", monospace; letter-spacing: 0.07em; color: var(--os-ink-soft); text-transform: uppercase; }
 .gm-icon[data-anim="ink"] .gm-icon-name { max-width: 120px; }
 
 /* file count badge on My Files */
 .gm-icon-glyph[data-count]:not([data-count="0"])::before {
-  content: attr(data-count); position: absolute; top: 9px; right: 9px; z-index: 3; min-width: 26px; height: 26px; padding: 0 7px;
-  display: grid; place-items: center; border-radius: 999px; background: #fff; color: #111318;
+  content: attr(data-count); position: absolute; top: 14px; right: 14px; z-index: 3; min-width: 26px; height: 26px; padding: 0 7px;
+  display: grid; place-items: center; border-radius: 999px; background: var(--os-accent); color: #fff;
   font: 800 12.5px/1 "JetBrains Mono", monospace; box-shadow: 0 6px 16px rgba(17, 19, 24, 0.28);
 }
 
@@ -135,29 +143,14 @@ html[data-theme="dark"] .gm-chip { color: #6ee7a8; }
 /* the artwork moves and changes colour, the tinted tile underneath stays put */
 .gm-icon-glyph svg, .gm-icon-glyph svg * { transform-box: fill-box; }
 
-/* ---------- colour cycle: every icon glyph changes colour white → black → green → blue → white ---------- */
+/* ---------- colour cycle: every bare icon breathes ink → green → blue → ink ---------- */
 @keyframes gm-ink {
-  0%, 10% { color: #ffffff; }
-  22%, 32% { color: #111318; }
-  44%, 54% { color: #34d399; }
-  66%, 76% { color: #7dd3fc; }
-  88%, 100% { color: #ffffff; }
-}
-/* tiles whose own background is near-black skip the black beat so the strokes stay readable */
-@keyframes gm-ink-light {
-  0%, 10% { color: #ffffff; }
-  22%, 32% { color: #38bdf8; }
-  44%, 54% { color: #34d399; }
-  66%, 76% { color: #fde047; }
-  88%, 100% { color: #ffffff; }
+  0%, 12% { color: var(--gm-ink-0); }
+  26%, 38% { color: var(--gm-ink-1); }
+  52%, 64% { color: var(--gm-ink-2); }
+  78%, 100% { color: var(--gm-ink-0); }
 }
 .gm-icon-glyph { animation: gm-ink 7s ease-in-out var(--d, 0s) infinite; }
-.gm-icon-glyph[data-dark="1"] { animation: gm-ink-light 7s ease-in-out var(--d, 0s) infinite; }
-.gm-icon-glyph[data-anim="ink"] .gm-fx {
-  background: linear-gradient(110deg, transparent 40%, rgba(255, 255, 255, 0.45) 50%, transparent 60%);
-  transform: translateX(-130%); animation: gm-sweep 7s ease-in-out var(--d, 0s) infinite;
-}
-@keyframes gm-sweep { 0%, 30% { transform: translateX(-130%); } 70%, 100% { transform: translateX(130%); } }
 
 /* PDF Converter — one page is cut in two, the halves slide apart, then merge back into one */
 @keyframes gm-cut-h1 { 0%, 16% { transform: translateX(0) scaleX(0.5); } 34%, 60% { transform: translateX(-3.4px) scaleX(1); } 84%, 100% { transform: translateX(0) scaleX(0.5); } }
@@ -175,11 +168,7 @@ html[data-theme="dark"] .gm-chip { color: #6ee7a8; }
 .gm-icon-glyph[data-anim="wave"] .gm-bar { transform-origin: 50% 50%; animation: gm-eq 1.9s ease-in-out infinite; }
 .gm-icon-glyph[data-anim="wave"] .b2 { animation-delay: calc(var(--d, 0s) + 0.22s); }
 .gm-icon-glyph[data-anim="wave"] .b3 { animation-delay: calc(var(--d, 0s) + 0.44s); }
-.gm-icon-glyph[data-anim="wave"] .gm-fx {
-  inset: 50% auto auto 50%; width: 96px; height: 96px; margin: -48px 0 0 -48px; border-radius: 50%;
-  border: 2px solid rgba(255, 255, 255, 0.55); animation: gm-ring 2.8s ease-out var(--d, 0s) infinite;
-}
-@keyframes gm-ring { 0% { transform: scale(0.72); opacity: 0.5; } 100% { transform: scale(1.45); opacity: 0; } }
+
 
 /* Text — the lines are rewritten one after another, caret stepping down = text converted into other text */
 @keyframes gm-rewrite { 0% { transform: scaleX(0); opacity: 0.3; } 26%, 74% { transform: scaleX(1); opacity: 1; } 96%, 100% { transform: scaleX(0); opacity: 0.3; } }
@@ -270,18 +259,18 @@ html[data-theme="dark"] .gm-chip { color: #6ee7a8; }
 .gm-file.is-sel { background: color-mix(in srgb, var(--os-accent) 16%, transparent); border-color: color-mix(in srgb, var(--os-accent) 50%, transparent); }
 .gm-file.is-dragging { opacity: 0.55; }
 .gm-file-glyph {
-  position: relative; width: 108px; height: 128px; border-radius: 16px 16px 18px 18px; display: grid; place-items: center; color: #fff;
-  background: linear-gradient(160deg, #94a3b8, #64748b);
-  box-shadow: 0 16px 32px rgba(17, 19, 24, 0.24), inset 0 1.5px 0 rgba(255, 255, 255, 0.4); overflow: hidden;
+  position: relative; width: 108px; height: 128px; border-radius: 18px; display: grid; place-items: center;
+  color: color-mix(in srgb, var(--os-ink-soft) 86%, var(--os-ink)); background: transparent; box-shadow: none;
 }
-.gm-file-glyph::after { content: ""; position: absolute; top: 0; right: 0; width: 30px; height: 30px; background: rgba(255, 255, 255, 0.34); clip-path: polygon(0 0, 100% 100%, 0 100%); }
-.gm-file-glyph svg { width: 54px; height: 54px; stroke-width: 1.5; }
-.gm-file-glyph[data-kind="image"] { background: linear-gradient(160deg, #5b7cff, #2f49c9); }
-.gm-file-glyph[data-kind="pdf"] { background: linear-gradient(160deg, #ff7a6d, #d93a2b); }
-.gm-file-glyph[data-kind="text"] { background: linear-gradient(160deg, #f0b429, #b57e00); }
-.gm-file-glyph.is-sm { width: 40px; height: 46px; border-radius: 10px; box-shadow: 0 6px 14px rgba(17, 19, 24, 0.18); flex: 0 0 auto; }
-.gm-file-glyph.is-sm::after { width: 13px; height: 13px; }
-.gm-file-glyph.is-sm svg { width: 21px; height: 21px; }
+.gm-file-glyph svg { width: 74px; height: 74px; stroke-width: 1.3; }
+.gm-file-glyph[data-kind="image"] { color: #3b6bff; }
+.gm-file-glyph[data-kind="pdf"] { color: #ef4d3d; }
+.gm-file-glyph[data-kind="text"] { color: #c98a00; }
+html[data-theme="dark"] .gm-file-glyph[data-kind="image"] { color: #7aa2ff; }
+html[data-theme="dark"] .gm-file-glyph[data-kind="pdf"] { color: #ff8577; }
+html[data-theme="dark"] .gm-file-glyph[data-kind="text"] { color: #f0b429; }
+.gm-file-glyph.is-sm { width: 40px; height: 46px; border-radius: 12px; flex: 0 0 auto; }
+.gm-file-glyph.is-sm svg { width: 28px; height: 28px; }
 .gm-file-name { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; word-break: break-all; max-width: 100%; }
 .gm-file small { font: 600 11px/1 "JetBrains Mono", monospace; color: var(--os-ink-soft); }
 .gm-file-del {
@@ -343,7 +332,7 @@ html[data-theme="dark"] .gm-chip { color: #6ee7a8; }
 .gm-files-empty strong { font: 800 15px/1.2 "Plus Jakarta Sans", system-ui, sans-serif; color: var(--os-ink); }
 .gm-files-empty p { margin: 0; max-width: 380px; font: 500 13px/1.5 "Plus Jakarta Sans", system-ui, sans-serif; }
 .gm-files-empty .gm-icon-glyph { width: 104px; height: 104px; border-radius: 26px; }
-.gm-files-empty .gm-icon-glyph svg { width: 50px; height: 50px; }
+.gm-files-empty .gm-icon-glyph svg { width: 74px; height: 74px; }
 
 /* ---------- windows ---------- */
 .gm-wins { position: fixed; inset: 0; pointer-events: none; z-index: 5000; }
@@ -400,13 +389,13 @@ html[data-theme="dark"] .gm-chip { color: #6ee7a8; }
 .gm-dock::-webkit-scrollbar { display: none; }
 .gm-dock-sep { width: 1px; height: 34px; background: var(--os-line); margin: 0 4px; flex: 0 0 auto; }
 .gm-dock-app {
-  position: relative; width: 52px; height: 52px; flex: 0 0 auto; border-radius: 14px; border: 0; cursor: pointer; padding: 0;
-  display: grid; place-items: center; color: #fff; background: linear-gradient(160deg, var(--tint, #2563eb), color-mix(in srgb, var(--tint, #2563eb) 72%, #000));
-  box-shadow: 0 6px 16px color-mix(in srgb, var(--tint, #2563eb) 32%, transparent), inset 0 1px 0 rgba(255, 255, 255, 0.3);
-  transition: transform 140ms cubic-bezier(0.2, 0.9, 0.3, 1);
+  position: relative; width: 46px; height: 46px; flex: 0 0 auto; border-radius: 13px; border: 0; cursor: pointer; padding: 0;
+  display: grid; place-items: center; background: transparent; box-shadow: none;
+  color: color-mix(in srgb, var(--tint, #2563eb) var(--gm-dock-mix, 60%), var(--os-ink));
+  transition: transform 140ms cubic-bezier(0.2, 0.9, 0.3, 1), background 140ms;
 }
-.gm-dock-app:hover { transform: translateY(-3px) scale(1.04); }
-.gm-dock-app svg { width: 25px; height: 25px; }
+.gm-dock-app:hover { transform: translateY(-3px) scale(1.06); background: color-mix(in srgb, var(--os-ink) 9%, transparent); }
+.gm-dock-app svg { width: 30px; height: 30px; stroke-width: 1.5; }
 .gm-dock-app::after {
   content: ""; position: absolute; left: 50%; bottom: -6px; width: 5px; height: 5px; border-radius: 50%;
   transform: translateX(-50%) scale(0); background: var(--os-ink); transition: transform 140ms;
@@ -489,7 +478,7 @@ html[data-theme="dark"] .gm-chip { color: #6ee7a8; }
   .gm-icon-glyph svg { width: 40px; height: 40px; }
   .gm-icon small { font-size: 9.5px; }
   .gm-file-glyph { width: 72px; height: 84px; border-radius: 12px; }
-  .gm-file-glyph svg { width: 34px; height: 34px; }
+  .gm-file-glyph svg { width: 50px; height: 50px; }
   .gm-file { font-size: 11.5px; gap: 5px; padding: 8px 4px; }
   .gm-toasts { left: 10px; right: 10px; max-width: none; align-items: stretch; top: calc(var(--gm-bar) + 8px); }
   .gm-win {
