@@ -1,0 +1,960 @@
+{
+ "bases": {
+  "page": "<path d=\"M15 7h12l7 7v27H15z\"/><path d=\"M27 7v7h7\"/>",
+  "img": "<rect x=\"7\" y=\"11\" width=\"34\" height=\"26\" rx=\"5\"/><circle cx=\"15.5\" cy=\"18.5\" r=\"2.4\"/>",
+  "table": "<rect x=\"8\" y=\"10\" width=\"32\" height=\"28\" rx=\"4\"/><path d=\"M8 19h32M8 28h32M21 10v28\"/>",
+  "code": "<path d=\"M15 15l-8 9.5 8 9.5M33 15l8 9.5-8 9.5\"/>",
+  "palette": "<path d=\"M24 7c9 0 15 6 15 13 0 4-3 5-6 5h-3a3 3 0 000 6c1 3-1 5-5 5-8 0-14-6-14-13C11 13 16 7 24 7z\"/>",
+  "media": "<rect x=\"6\" y=\"10\" width=\"36\" height=\"28\" rx=\"6\"/>",
+  "dial": "<rect x=\"7\" y=\"7\" width=\"34\" height=\"34\" rx=\"10\"/>",
+  "shield": "<path d=\"M24 6l15 5v11c0 9-7 16-15 21-8-5-15-12-15-21V11z\"/>",
+  "bubble": "<path d=\"M10 9h28a4 4 0 014 4v15a4 4 0 01-4 4H25l-9 8v-8h-6a4 4 0 01-4-4V13a4 4 0 014-4z\"/>",
+  "folder": "<path d=\"M7 13h11l4 5h19a2 2 0 012 2v17a2 2 0 01-2 2H9a2 2 0 01-2-2z\"/>",
+  "chip": "<rect x=\"12\" y=\"12\" width=\"24\" height=\"24\" rx=\"5\"/><path d=\"M18 6v6M30 6v6M18 36v6M30 36v6M6 18h6M6 30h6M36 18h6M36 30h6\"/>",
+  "receipt": "<path d=\"M15 6h18v34l-3-3-3 3-3-3-3 3-3-3-3 3z\"/>"
+ },
+ "motifs": {
+  "bookmark": {
+   "art": "<path d=\"M21 16h6v15l-3-3-3 3z\"/>",
+   "anim": "drop"
+  },
+  "split": {
+   "art": "<path d=\"M18 25h-4M20 21l-4 4 4 4M30 25h4M28 21l4 4-4 4\"/><path d=\"M24 15v20\" stroke-dasharray=\"2 3\"/>",
+   "anim": "out"
+  },
+  "merge": {
+   "art": "<path d=\"M16 21l-3 4 3 4M32 21l3 4-3 4M20 25h8\"/>",
+   "anim": "in"
+  },
+  "compress": {
+   "art": "<path d=\"M24 15v6M24 34v-6M21 18l3-3 3 3M21 30l3 3 3-3\"/>",
+   "anim": "squeeze"
+  },
+  "rotate": {
+   "art": "<path d=\"M31 25a7 7 0 10-7 7\"/><path d=\"M31 19v6h-6\"/>",
+   "anim": "spin"
+  },
+  "crop": {
+   "art": "<path d=\"M19 16v18h18M15 20h18v18\"/>",
+   "anim": "crop"
+  },
+  "resize": {
+   "art": "<path d=\"M17 32l14-14M31 18h-6M31 18v6\"/><rect x=\"16\" y=\"16\" width=\"9\" height=\"9\" rx=\"2\"/>",
+   "anim": "out"
+  },
+  "lock": {
+   "art": "<rect x=\"18\" y=\"24\" width=\"12\" height=\"10\" rx=\"2.5\"/><path d=\"M21 24v-3a3 3 0 016 0v3\"/>",
+   "anim": "turn"
+  },
+  "unlock": {
+   "art": "<rect x=\"18\" y=\"24\" width=\"12\" height=\"10\" rx=\"2.5\"/><path d=\"M21 24v-3a3 3 0 016-1\"/>",
+   "anim": "turn"
+  },
+  "watermark": {
+   "art": "<path d=\"M24 16c4 5 6 8 6 10.5a6 6 0 01-12 0C18 24 20 21 24 16z\"/>",
+   "anim": "drop"
+  },
+  "pen": {
+   "art": "<path d=\"M17 33l2.5-7 9.5-9.5 4 4-9.5 9.5z\"/><path d=\"M28 17.5l4 4\"/>",
+   "anim": "wiggle"
+  },
+  "hash": {
+   "art": "<path d=\"M21 17l-2 15M29 17l-2 15M17 21h15M16 28h15\"/>",
+   "anim": "pulse"
+  },
+  "text": {
+   "art": "<path d=\"M17 19h14M24 19v14\"/>",
+   "anim": "pulse"
+  },
+  "image": {
+   "art": "<rect x=\"16\" y=\"18\" width=\"16\" height=\"14\" rx=\"3\"/><circle cx=\"20.6\" cy=\"22.6\" r=\"1.8\"/><path d=\"M18 31l5-5 4 4 3-3 4 4\"/>",
+   "anim": "pulse"
+  },
+  "swap": {
+   "art": "<path d=\"M16 22h15l-4-4M32 28H17l4 4\"/>",
+   "anim": "swap"
+  },
+  "out": {
+   "art": "<path d=\"M17 25h12M29 25l-4-4M29 25l-4 4\"/>",
+   "anim": "out"
+  },
+  "scissors": {
+   "art": "<circle cx=\"19\" cy=\"20.5\" r=\"2.6\"/><circle cx=\"19\" cy=\"30.5\" r=\"2.6\"/><path d=\"M21.2 22.2l10.3 8M21.2 28.8l10.3-8\"/>",
+   "anim": "snip"
+  },
+  "plus": {
+   "art": "<path d=\"M24 17v16M16 25h16\"/>",
+   "anim": "pulse"
+  },
+  "check": {
+   "art": "<path d=\"M17 26l5 5 9-11\"/>",
+   "anim": "draw"
+  },
+  "cross": {
+   "art": "<path d=\"M18 19l12 12M30 19L18 31\"/>",
+   "anim": "shake"
+  },
+  "eye": {
+   "art": "<path d=\"M13 25s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z\"/><circle cx=\"24\" cy=\"25\" r=\"3\"/>",
+   "anim": "blink"
+  },
+  "search": {
+   "art": "<circle cx=\"22\" cy=\"23\" r=\"6\"/><path d=\"M26.5 27.5L32 33\"/>",
+   "anim": "peek"
+  },
+  "clock": {
+   "art": "<circle cx=\"24\" cy=\"25\" r=\"9\"/><path class=\"gm-hand\" d=\"M24 19v6l5 3\"/>",
+   "anim": "tick"
+  },
+  "calendar": {
+   "art": "<rect x=\"16\" y=\"18\" width=\"16\" height=\"15\" rx=\"2.5\"/><path d=\"M16 23h16M21 15v5M27 15v5\"/>",
+   "anim": "drop"
+  },
+  "key": {
+   "art": "<circle cx=\"18.5\" cy=\"25\" r=\"3.5\"/><path d=\"M22 25h11M30 25v4M27 25v3\"/>",
+   "anim": "turn"
+  },
+  "shieldcheck": {
+   "art": "<path d=\"M24 16l8 3v6c0 5-4 8-8 10-4-2-8-5-8-10v-6z\"/><path d=\"M21 25l2.5 2.5 4.5-5\"/>",
+   "anim": "pulse"
+  },
+  "asterisk": {
+   "art": "<path d=\"M24 16v18M17 20l14 10M31 20L17 30\"/>",
+   "anim": "spin"
+  },
+  "qr": {
+   "art": "<rect x=\"16\" y=\"17\" width=\"7\" height=\"7\"/><rect x=\"26\" y=\"17\" width=\"7\" height=\"7\"/><rect x=\"16\" y=\"27\" width=\"7\" height=\"7\"/><path d=\"M26 27h3v3h-3zM31 28h2v6h-2zM26 32h3\"/>",
+   "anim": "fade"
+  },
+  "barcode": {
+   "art": "<path d=\"M17 17v16M20 17v16M23 17v16M27 17v16M30 17v16M33 17v16\"/>",
+   "anim": "bars"
+  },
+  "calc": {
+   "art": "<rect x=\"17\" y=\"15\" width=\"14\" height=\"20\" rx=\"2.5\"/><path d=\"M20 20h8M20 25h1M24 25h1M28 25h1M20 30h1M24 30h1M28 30h1\"/>",
+   "anim": "pulse"
+  },
+  "percent": {
+   "art": "<path d=\"M18 32l12-14\"/><circle cx=\"19\" cy=\"20\" r=\"2.5\"/><circle cx=\"29\" cy=\"30\" r=\"2.5\"/>",
+   "anim": "pulse"
+  },
+  "coin": {
+   "art": "<circle cx=\"24\" cy=\"25\" r=\"9\"/><path d=\"M24 19v12M21 22h4.5a2 2 0 010 4H22a2 2 0 000 4h5\"/>",
+   "anim": "bob"
+  },
+  "chart": {
+   "art": "<path d=\"M17 33v-8M24 33V17M31 33v-12\"/>",
+   "anim": "bars"
+  },
+  "diff": {
+   "art": "<path d=\"M18 21h7M23 29h7M25 19l3 3-3 3\"/>",
+   "anim": "swap"
+  },
+  "sort": {
+   "art": "<path d=\"M19 17v16M19 33l-3-3M19 33l3-3M29 33V17M29 17l-3 3M29 17l3 3\"/>",
+   "anim": "bob"
+  },
+  "filter": {
+   "art": "<path d=\"M17 18h14l-5 7v7l-4-2v-5z\"/>",
+   "anim": "squeeze"
+  },
+  "list": {
+   "art": "<path d=\"M17 20h14M17 25h14M17 30h9\"/>",
+   "anim": "bars"
+  },
+  "mail": {
+   "art": "<rect x=\"15\" y=\"19\" width=\"18\" height=\"13\" rx=\"2.5\"/><path d=\"M15.5 20.5L24 27l8.5-6.5\"/>",
+   "anim": "bob"
+  },
+  "link": {
+   "art": "<path d=\"M21.5 27a4.5 4.5 0 000 6.4l1.6 1.6a4.5 4.5 0 006.4-6.4M26.5 23a4.5 4.5 0 000-6.4L25 15a4.5 4.5 0 00-6.4 6.4\"/>",
+   "anim": "pulse"
+  },
+  "star": {
+   "art": "<path d=\"M24 15l3.2 7 7.3.8-5.4 5 1.5 7.2-6.6-3.8-6.6 3.8 1.5-7.2-5.4-5 7.3-.8z\"/>",
+   "anim": "twinkle"
+  },
+  "dots": {
+   "art": "<circle cx=\"19\" cy=\"21\" r=\"2.4\"/><circle cx=\"29\" cy=\"21\" r=\"2.4\"/><circle cx=\"24\" cy=\"30\" r=\"2.4\"/>",
+   "anim": "fade"
+  },
+  "swatch": {
+   "art": "<rect x=\"16\" y=\"17\" width=\"16\" height=\"16\" rx=\"4\"/><path d=\"M16 25h16M24 17v16\"/>",
+   "anim": "pulse"
+  },
+  "blur": {
+   "art": "<circle cx=\"22\" cy=\"23\" r=\"5.5\"/><circle cx=\"27\" cy=\"28\" r=\"5.5\" stroke-dasharray=\"2 3\"/>",
+   "anim": "fade"
+  },
+  "dropper": {
+   "art": "<path d=\"M25.5 17.5l5 5-9 9-5-5zM29 14l5 5M17 32l-1.5 3.5L19 34\"/>",
+   "anim": "drop"
+  },
+  "undo": {
+   "art": "<path d=\"M18 21h8a5 5 0 010 10h-8M22 17l-4 4 4 4\"/>",
+   "anim": "swap"
+  },
+  "copy": {
+   "art": "<rect x=\"16\" y=\"16\" width=\"11\" height=\"13\" rx=\"2.5\"/><path d=\"M21 22h10v9a2.5 2.5 0 01-2.5 2.5h-5A2.5 2.5 0 0121 31z\"/>",
+   "anim": "bob"
+  },
+  "wave": {
+   "art": "<path d=\"M16 25v-.1M19.5 19v12M23 15v20M26.5 20v10M30 23v4\"/>",
+   "anim": "eq"
+  },
+  "play": {
+   "art": "<path d=\"M20 17l10 8-10 8z\"/>",
+   "anim": "pulse"
+  },
+  "mic": {
+   "art": "<rect x=\"20.5\" y=\"15\" width=\"7\" height=\"11\" rx=\"3.5\"/><path d=\"M17 25a7 7 0 0014 0M24 32v4\"/>",
+   "anim": "pulse"
+  },
+  "camera": {
+   "art": "<rect x=\"15\" y=\"19\" width=\"13\" height=\"11\" rx=\"2.5\"/><path d=\"M28 25l5-3.5v7z\"/>",
+   "anim": "pulse"
+  },
+  "sparkle": {
+   "art": "<path d=\"M21 16l2 4.6 4.6 2-4.6 2L21 29l-2-4.4-4.6-2 4.6-2z\"/><path d=\"M31 25l1 2.2 2.2 1-2.2 1-1 2.2-1-2.2-2.2-1 2.2-1z\"/>",
+   "anim": "twinkle"
+  },
+  "people": {
+   "art": "<circle cx=\"20\" cy=\"20\" r=\"3\"/><circle cx=\"29\" cy=\"20\" r=\"3\"/><path d=\"M15 31a5 5 0 0110 0M23 31a5 5 0 0110 0\"/>",
+   "anim": "pulse"
+  },
+  "share": {
+   "art": "<circle cx=\"18\" cy=\"25\" r=\"2.6\"/><circle cx=\"30\" cy=\"19\" r=\"2.6\"/><circle cx=\"30\" cy=\"31\" r=\"2.6\"/><path d=\"M20.3 23.8l7.4-3.6M20.3 26.2l7.4 3.6\"/>",
+   "anim": "net"
+  },
+  "tag": {
+   "art": "<path d=\"M15 19l9-4 9 4v11l-9 4-9-4z\"/><circle cx=\"24\" cy=\"24.5\" r=\"2\"/>",
+   "anim": "bob"
+  },
+  "book": {
+   "art": "<path d=\"M15 18h9v15h-9zM24 18h9v15h-9z\"/>",
+   "anim": "open"
+  },
+  "grid": {
+   "art": "<rect x=\"16\" y=\"17\" width=\"7\" height=\"7\"/><rect x=\"25\" y=\"17\" width=\"7\" height=\"7\"/><rect x=\"16\" y=\"26\" width=\"7\" height=\"7\"/><rect x=\"25\" y=\"26\" width=\"7\" height=\"7\"/>",
+   "anim": "fade"
+  },
+  "sliders": {
+   "art": "<path d=\"M17 20h14M17 25h14M17 30h14\"/><circle cx=\"21\" cy=\"20\" r=\"2\"/><circle cx=\"27\" cy=\"25\" r=\"2\"/><circle cx=\"22\" cy=\"30\" r=\"2\"/>",
+   "anim": "peek"
+  },
+  "info": {
+   "art": "<circle cx=\"24\" cy=\"25\" r=\"9\"/><path d=\"M24 24v7M24 20v.1\"/>",
+   "anim": "pulse"
+  },
+  "ruler": {
+   "art": "<path d=\"M15 21h18v9H15z\"/><path d=\"M19 21v4M23 21v6M27 21v4\"/>",
+   "anim": "out"
+  },
+  "globe": {
+   "art": "<circle cx=\"24\" cy=\"25\" r=\"9\"/><path d=\"M15 25h18M24 16c3 3 3 15 0 18M24 16c-3 3-3 15 0 18\"/>",
+   "anim": "spin"
+  },
+  "half": {
+   "art": "<circle cx=\"24\" cy=\"25\" r=\"9\"/><path d=\"M24 16a9 9 0 010 18z\" fill=\"currentColor\" stroke=\"none\"/>",
+   "anim": "blink"
+  },
+  "layers": {
+   "art": "<path d=\"M24 16l10 5-10 5-10-5z\"/><path d=\"M14 26l10 5 10-5\"/>",
+   "anim": "bob"
+  },
+  "device": {
+   "art": "<rect x=\"17\" y=\"16\" width=\"14\" height=\"17\" rx=\"2.5\"/><path d=\"M21 34h6\"/>",
+   "anim": "bob"
+  },
+  "zip": {
+   "art": "<path d=\"M24 16v4M24 22v4M24 28v4\"/><rect x=\"21\" y=\"31\" width=\"6\" height=\"4\" rx=\"1\"/>",
+   "anim": "drop"
+  },
+  "unzip": {
+   "art": "<path d=\"M24 16v4M24 22v4\"/><path d=\"M24 28v6M20 31l4 4 4-4\"/>",
+   "anim": "out"
+  },
+  "button": {
+   "art": "<rect x=\"15\" y=\"20\" width=\"18\" height=\"10\" rx=\"5\"/>",
+   "anim": "pulse"
+  },
+  "plain": {
+   "art": "",
+   "anim": "bob"
+  }
+ },
+ "rules": {
+  "pdf": [
+   [
+    "booklet",
+    "book"
+   ],
+   [
+    "date",
+    "calendar"
+   ],
+   [
+    "margin",
+    "crop"
+   ],
+   [
+    "compress",
+    "compress"
+   ],
+   [
+    "^(text|markdown|word|powerpoint|html|excel|images?) to pdf|pdf to (images?|text|html|jpe?g|png|webp|word)",
+    "swap"
+   ],
+   [
+    "merge|front & back",
+    "merge"
+   ],
+   [
+    "split|extract odd|extract pages|odd or even",
+    "split"
+   ],
+   [
+    "extract pdf images",
+    "image"
+   ],
+   [
+    "delete pages|remove pages",
+    "cross"
+   ],
+   [
+    "reorder|organi[sz]er",
+    "sort"
+   ],
+   [
+    "reverse pages",
+    "undo"
+   ],
+   [
+    "duplicate pages",
+    "copy"
+   ],
+   [
+    "rotate",
+    "rotate"
+   ],
+   [
+    "watermark",
+    "watermark"
+   ],
+   [
+    "page number|bates|header & footer|word counter|page counter",
+    "hash"
+   ],
+   [
+    "redact",
+    "blur"
+   ],
+   [
+    "flatten",
+    "layers"
+   ],
+   [
+    "attachment",
+    "out"
+   ],
+   [
+    "color space",
+    "swatch"
+   ],
+   [
+    "crop",
+    "crop"
+   ],
+   [
+    "page size|resize",
+    "resize"
+   ],
+   [
+    "screenshot",
+    "device"
+   ],
+   [
+    "compare",
+    "diff"
+   ],
+   [
+    "metadata|inspector|version|size analyzer|structure",
+    "info"
+   ],
+   [
+    "unlock",
+    "unlock"
+   ],
+   [
+    "protect|password|permission",
+    "lock"
+   ],
+   [
+    "presentation",
+    "play"
+   ],
+   [
+    "viewer",
+    "eye"
+   ],
+   [
+    "n-up",
+    "grid"
+   ],
+   [
+    "sign|annotat|editor|studio",
+    "pen"
+   ]
+  ],
+  "images": [
+   [
+    "remove .*background|green screen|signature extractor",
+    "sparkle"
+   ],
+   [
+    "favicon|app icon|\\bico\\b|letter / emoji",
+    "star"
+   ],
+   [
+    "sprite sheet|contact sheet|screenshot studio|mockup",
+    "device"
+   ],
+   [
+    "stitch|combiner|combine",
+    "merge"
+   ],
+   [
+    "splitter",
+    "split"
+   ],
+   [
+    "compress|optimizer",
+    "compress"
+   ],
+   [
+    "resiz|dimension|resolution",
+    "resize"
+   ],
+   [
+    "crop|border|frame|rounded|circle",
+    "crop"
+   ],
+   [
+    "rotat|flip",
+    "rotate"
+   ],
+   [
+    "metadata",
+    "info"
+   ],
+   [
+    "compare",
+    "diff"
+   ],
+   [
+    "watermark",
+    "watermark"
+   ],
+   [
+    "filter|effects|grayscale|sepia|invert|posterize|threshold|emboss|edge|pencil|halftone|vignette|grain|blur|sharpen|gamma|solarize|pixelate|duotone|hue|colorize",
+    "swatch"
+   ],
+   [
+    "gif",
+    "play"
+   ],
+   [
+    "meme|caption|add text|ascii",
+    "text"
+   ],
+   [
+    "base64|(jpg|jpeg|png|webp|avif|bmp|gif|tiff|svg|ico|pdf) to |to (jpg|jpeg|png|webp|avif|bmp|gif|ico|base64)",
+    "swap"
+   ],
+   [
+    "color extractor|palette|blindness",
+    "dots"
+   ],
+   [
+    "viewer",
+    "eye"
+   ],
+   [
+    "redact",
+    "swatch"
+   ],
+   [
+    "batch",
+    "copy"
+   ],
+   [
+    "placeholder",
+    "image"
+   ]
+  ],
+  "data": [
+   [
+    "chart",
+    "chart"
+   ],
+   [
+    "cleaner|clean",
+    "filter"
+   ],
+   [
+    "valid",
+    "check"
+   ],
+   [
+    "format",
+    "list"
+   ],
+   [
+    "sort|filter",
+    "filter"
+   ],
+   [
+    "diff",
+    "diff"
+   ],
+   [
+    "viewer",
+    "eye"
+   ],
+   [
+    "schema",
+    "grid"
+   ],
+   [
+    "statistic|deviation|percentile|analyzer|missing",
+    "chart"
+   ],
+   [
+    "duplicate",
+    "copy"
+   ],
+   [
+    "split",
+    "split"
+   ],
+   [
+    "merge",
+    "merge"
+   ],
+   [
+    " to |delimiter|tsv",
+    "swap"
+   ]
+  ],
+  "developer": [
+   [
+    "regex",
+    "asterisk"
+   ],
+   [
+    "diff",
+    "diff"
+   ],
+   [
+    "jwt|token|secret|\\bkey\\b|keys",
+    "key"
+   ],
+   [
+    "base64|base32|hex|url encoder|url decoder|html encoder|html decoder|rot13|morse|binary|octal|unicode|escape|unescape|code points|ascii codes",
+    "swap"
+   ],
+   [
+    "valid",
+    "check"
+   ],
+   [
+    "sort keys|flatten|unflatten",
+    "sort"
+   ],
+   [
+    "hash",
+    "hash"
+   ],
+   [
+    "uuid|nano id|mock|random",
+    "dots"
+   ],
+   [
+    "robots|crawler",
+    "globe"
+   ],
+   [
+    "cron",
+    "calendar"
+   ],
+   [
+    "timestamp|time zone|week",
+    "clock"
+   ],
+   [
+    "playground",
+    "play"
+   ],
+   [
+    "git|semver|commit|branch|chmod",
+    "tag"
+   ],
+   [
+    "sql|yaml|xml|json|csv|toml|html|css|graphql",
+    "list"
+   ],
+   [
+    "http|curl|fetch|axios|httpie|user-agent|subnet|cidr|ip\\b|ipv|url parser|url cleaner|utm|query string|har",
+    "globe"
+   ],
+   [
+    "mime|status|reference|ascii table|browser info|keyboard|character inspector",
+    "info"
+   ]
+  ],
+  "utilities": [
+   [
+    "\\bqr\\b|vcard",
+    "qr"
+   ],
+   [
+    "barcode|ean|upc",
+    "barcode"
+   ],
+   [
+    "random|dice|picker|name generator|color",
+    "dots"
+   ],
+   [
+    "percent|discount|tip\\b|tax|vat|gst|interest|loan|emi|mortgage|inflation|savings|72|unit price|split bill|markup|margin|break-even|bmi|calorie|fuel|electricity|bandwidth",
+    "percent"
+   ],
+   [
+    "age|time|date|week|countdown|duration|working days|add / subtract|world clock|stopwatch|pomodoro|timer",
+    "clock"
+   ],
+   [
+    "calculator|calc|prime|gcd|lcm|factorial|exponent|logarithm|modulo|quadratic|fraction|proportion|average",
+    "calc"
+   ],
+   [
+    "aspect|dpi|resolution|converter|unit|length|weight|temperature|speed|area|volume|bytes|base|roman|words",
+    "swap"
+   ]
+  ],
+  "text": [
+   [
+    "diff",
+    "diff"
+   ],
+   [
+    "cleaner|whitespace|strip|trim|extra spaces|smart quotes|empty lines",
+    "filter"
+   ],
+   [
+    "duplicate|repeated",
+    "copy"
+   ],
+   [
+    "sort|reverse lines|shuffle",
+    "sort"
+   ],
+   [
+    "extract|link extractor|find & replace",
+    "search"
+   ],
+   [
+    "counter|numbers|analyzer|reading time|line numbers",
+    "hash"
+   ],
+   [
+    "case|camel|pascal|snake|kebab|constant|dot\\.case|path/case|lowercase|uppercase|title case|sentence case|slug",
+    "text"
+   ],
+   [
+    "lorem",
+    "dots"
+   ],
+   [
+    "upside down",
+    "rotate"
+   ],
+   [
+    "fancy|bold|italic|cursive|strikethrough|small caps|bubble|prompt cleaner|plain text",
+    "text"
+   ],
+   [
+    "to html|html to markdown|toc|table generator",
+    "grid"
+   ],
+   [
+    "preview",
+    "eye"
+   ],
+   [
+    "markdown",
+    "pen"
+   ]
+  ],
+  "design": [
+   [
+    "color picker|dropper",
+    "dropper"
+   ],
+   [
+    "contrast|wcag|blindness",
+    "half"
+   ],
+   [
+    "svg|react|jsx",
+    "pen"
+   ],
+   [
+    "button",
+    "button"
+   ],
+   [
+    "border radius|rounded",
+    "crop"
+   ],
+   [
+    "grid",
+    "grid"
+   ],
+   [
+    "gradient|mesh|pattern|noise|blob|background|shadow|glass|neu|brutal",
+    "swatch"
+   ],
+   [
+    "font|type scale|spacing|clamp|viewport|8px|golden|rem\\b|em\\b",
+    "ruler"
+   ],
+   [
+    "palette|tailwind|color",
+    "dots"
+   ]
+  ],
+  "media": [
+   [
+    "waveform|spectrogram|tone|noise|frequency|dtmf|metronome",
+    "wave"
+   ],
+   [
+    "compress",
+    "compress"
+   ],
+   [
+    "resize",
+    "resize"
+   ],
+   [
+    "inspect|metadata|info",
+    "info"
+   ],
+   [
+    "trim|cut",
+    "scissors"
+   ],
+   [
+    "crop",
+    "crop"
+   ],
+   [
+    "rotate|flip",
+    "rotate"
+   ],
+   [
+    "record|voice|mic",
+    "mic"
+   ],
+   [
+    "webcam photo|frame|thumbnail",
+    "camera"
+   ],
+   [
+    "extract|remove audio|joiner|converter|to wav",
+    "swap"
+   ],
+   [
+    "gif",
+    "play"
+   ],
+   [
+    "volume|fade|normalize|silence|stereo|speed|tempo|pitch|reverse",
+    "wave"
+   ],
+   [
+    "speech|reader",
+    "play"
+   ]
+  ],
+  "business": [
+   [
+    "margin|markup|break-even|conversion|ctr|cpm|cpc",
+    "percent"
+   ],
+   [
+    "revenue|roi|roas|profit",
+    "chart"
+   ],
+   [
+    "salary|commission|freelance|timesheet",
+    "coin"
+   ],
+   [
+    "invoice|receipt|quote|bill|slip|order|proforma|credit note|expense",
+    "coin"
+   ]
+  ],
+  "social": [
+   [
+    "character counter|line break|caption|hashtag|thread splitter",
+    "hash"
+   ],
+   [
+    "meta tag|serp|preview",
+    "eye"
+   ],
+   [
+    "resiz|resize",
+    "resize"
+   ],
+   [
+    "image|post|story|header|banner|thumbnail|profile",
+    "image"
+   ]
+  ],
+  "security": [
+   [
+    "key|ssh|rsa|pair",
+    "key"
+   ],
+   [
+    "password|passphrase|\\bpin\\b|secret",
+    "asterisk"
+   ],
+   [
+    "random|hex|base64",
+    "dots"
+   ],
+   [
+    "exif",
+    "info"
+   ],
+   [
+    "redactor",
+    "blur"
+   ],
+   [
+    "token|inspector",
+    "search"
+   ],
+   [
+    "hash|checksum",
+    "hash"
+   ],
+   [
+    "encrypt|decrypt",
+    "lock"
+   ],
+   [
+    "2fa|totp",
+    "clock"
+   ]
+  ],
+  "files": [
+   [
+    "zip extractor|archive",
+    "unzip"
+   ],
+   [
+    "zip creator|zip",
+    "zip"
+   ],
+   [
+    "inspector|detector|analyzer|overview|hex",
+    "info"
+   ],
+   [
+    "rename",
+    "text"
+   ],
+   [
+    "duplicate",
+    "copy"
+   ],
+   [
+    "compare",
+    "diff"
+   ],
+   [
+    "batch",
+    "copy"
+   ]
+  ],
+  "wasm": [
+   [
+    "image|pdf",
+    "swap"
+   ]
+  ]
+ },
+ "catBase": {
+  "images": "img",
+  "pdf": "page",
+  "data": "table",
+  "developer": "code",
+  "text": "page",
+  "design": "palette",
+  "files": "folder",
+  "utilities": "dial",
+  "business": "receipt",
+  "social": "bubble",
+  "security": "shield",
+  "media": "media",
+  "wasm": "chip"
+ },
+ "catFallback": {
+  "images": "plain",
+  "pdf": "list",
+  "data": "chart",
+  "developer": "asterisk",
+  "text": "text",
+  "design": "dots",
+  "files": "info",
+  "utilities": "calc",
+  "business": "coin",
+  "social": "people",
+  "security": "lock",
+  "media": "play",
+  "wasm": "swap"
+ },
+ "overrides": {
+  "PDF Studio": "sliders",
+  "CSV Studio": "sliders",
+  "JSON Studio": "sliders",
+  "Markdown Editor": "pen",
+  "Markdown Formatter": "list",
+  "Image Metadata": "info",
+  "Duotone Effect": "swatch",
+  "AI Token Counter & Cost Estimator": "sparkle",
+  "AI Prompt Cleaner & Formatter": "sparkle",
+  "Robots.txt & AI Crawler Generator": "globe",
+  "Secret Key Generator": "key",
+  "Random Hex Generator": "dots",
+  "Random Base64 / Key Generator": "dots",
+  "Random String Generator": "dots",
+  "Audio Spectrogram": "wave",
+  "Compress Video": "compress",
+  "Resize Video": "resize",
+  "Social Image Resizer": "resize",
+  "JSON Sort Keys": "sort",
+  "XML Validator": "check",
+  "Age Calculator": "calendar",
+  "WebP & AVIF Bandwidth Calculator": "compress",
+  "Number to Words": "text",
+  "Amount in Words (Cheque Writer)": "text",
+  "Add Date to PDF": "calendar",
+  "Add Margins to PDF": "crop"
+ }
+}

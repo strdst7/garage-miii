@@ -5,10 +5,27 @@
   function gmUrl(p) { return GM_BASE + String(p).replace(/^\/+/, ""); }
   var FAV = "jk_favorites_v1", REC = "jk_recent_v1", THEME = "jk-theme", OPTOUT = "jk_analytics_optout";
 
+  var TI = window.GM_TOOL_ICONS;
+  function gmToolIcon(id, cat) {
+    var rec = TI && TI.map && TI.map[id];
+    if (!rec) return document.createComment("icon");
+    var s = document.createElement("span");
+    s.className = "gm-ti";
+    s.setAttribute("data-c", rec[2] || cat || "utilities");
+    s.setAttribute("data-b", rec[0]);
+    s.setAttribute("data-m", rec[1]);
+    s.setAttribute("aria-hidden", "true");
+    s.style.setProperty("--d", (rec[4] || 0) + "s");
+    s.innerHTML = '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' +
+      (TI.bases[rec[0]] || "") + '<g class="gm-mot" data-a="' + (rec[3] || "bob") + '">' +
+      ((TI.motifs && TI.motifs[rec[1]]) || "") + "</g></svg>";
+    return s;
+  }
   function toolCard(t) {
     var a = document.createElement("a");
     a.className = "jk-tool-card";
     a.href = gmUrl("/tools/" + t.id + "/");
+    if (window.GM_TOOL_ICONS) a.appendChild(gmToolIcon(t.id, t.c));
     var h = document.createElement("h3");
     h.textContent = t.n;
     var p = document.createElement("p");
