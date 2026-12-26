@@ -521,7 +521,7 @@
         <div class="gm-ex-actions"><button type="button" class="gm-ex-open" data-ex-open>Open</button><button type="button" class="gm-ex-ghost" data-ex-hub>Page ↗</button></div>
         <dl class="gm-ex-meta">
           <div><dt>Type</dt><dd>${esc((CAT_TITLE[cat] || cat).replace(/ tools?$/i, ""))} tool</dd></div>
-          <div><dt>Folder</dt><dd>miii_garage/desktop/${esc(cat)}</dd></div>
+          <div><dt>Folder</dt><dd>miii_garage/&#8203;desktop/&#8203;${esc(cat)}</dd></div>
           <div><dt>File</dt><dd>${esc(id)}.json</dd></div>
           <div><dt>Icon</dt><dd>${esc(motif)}</dd></div>
           <div><dt>Runs</dt><dd>In this browser</dd></div>

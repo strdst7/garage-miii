@@ -528,9 +528,9 @@ html[data-theme="dark"] .gm-file-glyph[data-kind="text"] { color: #f0b429; }
 .gm-ex-ghost { background: none; color: var(--os-ink); border-color: var(--os-line); }
 .gm-ex-ghost:hover { border-color: var(--os-accent); }
 .gm-ex-meta { margin: 6px 0 0; display: flex; flex-direction: column; gap: 7px; }
-.gm-ex-meta > div { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 8px; align-items: baseline; }
+.gm-ex-meta > div { display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 8px; align-items: baseline; }
 .gm-ex-meta dt { font: 600 11px/1.3 "Plus Jakarta Sans", system-ui, sans-serif; color: var(--os-ink-soft); }
-.gm-ex-meta dd { margin: 0; font: 500 11.5px/1.35 "JetBrains Mono", ui-monospace, monospace; color: var(--os-ink); overflow-wrap: anywhere; }
+.gm-ex-meta dd { margin: 0; font: 500 11px/1.4 "JetBrains Mono", ui-monospace, monospace; color: var(--os-ink); overflow-wrap: break-word; }
 .gm-ex-empty { display: grid; place-items: center; height: 100%; text-align: center; color: var(--os-ink-soft); font: 500 13px/1.5 "Plus Jakarta Sans", system-ui, sans-serif; }
 .gm-ex-status { display: flex; gap: 14px; padding: 7px 12px; border-top: 1px solid var(--os-line); font: 500 11.5px/1.2 "Plus Jakarta Sans", system-ui, sans-serif; color: var(--os-ink-soft); flex: 0 0 auto; }
 .gm-ex-status [data-ex-sel] { margin-left: 0; }
