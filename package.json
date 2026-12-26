@@ -5,8 +5,5 @@
   "description": "Garage Miii, made with github.com/rubenhassid1/remake",
   "scripts": {
     "build": "node -e \"console.log('Static site: nothing to build. Files are in site/.')\""
-  },
-  "dependencies": {
-    "@vercel/functions": "^3.1.0"
   }
 }

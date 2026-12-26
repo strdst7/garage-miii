@@ -75,8 +75,7 @@ This repository is a **rebranded remake** of an existing tool site, produced wit
 │   ├── og-image.png, og.html, make-brand.mjs   # OG image + icon generator
 │   ├── hero.png, sticker.png, make-hero.mjs    # README art generator
 │   └── shot-desktop.png, shot-phone.png
-├── middleware.js           # Passcode gate (Vercel middleware, REMAKE_PASSCODE env)
-├── vercel.json             # Static deploy config (outputDirectory: site, noindex header)
+├── vercel.json             # Static deploy config (outputDirectory: site)
 ├── package.json
 ├── REPORT.md               # Latest remake score report
 ├── MAKE-IT-YOURS.md        # Slot-by-slot swap checklist
@@ -108,8 +107,7 @@ Then open <http://localhost:4310>.
 
 The site is fully static, so any static host works (Vercel, Netlify, Cloudflare Pages, GitHub Pages, S3…).
 
-**Vercel:** import this repo — `vercel.json` already sets `outputDirectory: site` and a `noindex` header.
-`middleware.js` adds a passcode gate; remove the `REMAKE_PASSCODE` environment variable (and `middleware.js`) to open the site publicly.
+The site is public — there is no passcode gate. `vercel.json` sets `outputDirectory: site`; import the repo in Vercel, or deploy from the CLI with `vercel --prod`.
 
 ## Brand assets
 
