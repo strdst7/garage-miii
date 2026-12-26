@@ -1,0 +1,12 @@
+{
+  "id": "wcag-contrast-matrix",
+  "name": "WCAG Contrast Matrix",
+  "desc": "Test an entire palette of colors against every background for WCAG AA and AAA contrast ratios",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "half",
+    "anim": "blink"
+  },
+  "keywords": "wcag contrast matrix color palette accessibility aa aaa grid contrast grid checker"
+}

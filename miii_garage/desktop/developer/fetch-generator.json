@@ -1,0 +1,12 @@
+{
+  "id": "fetch-generator",
+  "name": "fetch() Code Generator",
+  "desc": "JavaScript fetch code for any request",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "globe",
+    "anim": "spin"
+  },
+  "keywords": "fetch generator javascript fetch fetch code"
+}

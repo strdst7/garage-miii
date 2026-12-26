@@ -1,0 +1,12 @@
+{
+  "id": "json-unflatten",
+  "name": "JSON Unflatten",
+  "desc": "Dot-path keys back to nested JSON",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "sort",
+    "anim": "bob"
+  },
+  "keywords": "json unflatten nest expand"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "html-minifier",
+  "name": "HTML Minifier",
+  "desc": "Remove whitespace and comments from HTML",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "list",
+    "anim": "bars"
+  },
+  "keywords": "html minifier minify html compress html"
+}

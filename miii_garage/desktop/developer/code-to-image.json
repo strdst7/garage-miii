@@ -1,0 +1,12 @@
+{
+  "id": "code-to-image",
+  "name": "Code to Image",
+  "desc": "Beautiful highlighted code screenshots for slides and posts",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "globe",
+    "anim": "spin"
+  },
+  "keywords": "code screenshot code to image carbon code snippet image ray.so share code"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "octal-converter",
+  "name": "Text ⇄ Octal",
+  "desc": "Characters to octal byte values",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "octal base 8"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "base64",
+  "name": "Base64 Encoder",
+  "desc": "Encode text or files as Base64 and data URLs",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "base64 encode data url btoa"
+}

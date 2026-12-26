@@ -1,0 +1,12 @@
+{
+  "id": "cron-helper",
+  "name": "Cron Expression Helper",
+  "desc": "Explain cron schedules and preview next runs",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "calendar",
+    "anim": "drop"
+  },
+  "keywords": "cron crontab schedule expression next run every minute"
+}

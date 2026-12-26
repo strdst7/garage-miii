@@ -1,0 +1,12 @@
+{
+  "id": "css-formatter",
+  "name": "CSS Formatter",
+  "desc": "Beautify CSS rules and media queries",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "list",
+    "anim": "bars"
+  },
+  "keywords": "css formatter beautify css css prettify"
+}

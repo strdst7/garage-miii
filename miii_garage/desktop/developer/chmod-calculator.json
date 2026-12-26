@@ -1,0 +1,12 @@
+{
+  "id": "chmod-calculator",
+  "name": "chmod Calculator",
+  "desc": "Unix permissions: checkboxes, octal, symbolic and umask",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "tag",
+    "anim": "bob"
+  },
+  "keywords": "chmod file permissions 755 644 rwx unix permissions"
+}

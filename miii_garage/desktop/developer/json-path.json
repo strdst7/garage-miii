@@ -1,0 +1,12 @@
+{
+  "id": "json-path",
+  "name": "JSONPath Tester",
+  "desc": "Query JSON with $.store.book[*].title and filters",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "list",
+    "anim": "bars"
+  },
+  "keywords": "jsonpath json path query filter jq"
+}

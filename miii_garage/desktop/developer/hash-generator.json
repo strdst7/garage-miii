@@ -1,0 +1,12 @@
+{
+  "id": "hash-generator",
+  "name": "Hash Generator",
+  "desc": "SHA-1, SHA-256, SHA-384, SHA-512 and HMAC",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "hash",
+    "anim": "pulse"
+  },
+  "keywords": "hash sha sha256 sha512 checksum digest"
+}

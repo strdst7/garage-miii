@@ -1,0 +1,12 @@
+{
+  "id": "sql-in-clause",
+  "name": "SQL IN Clause Generator",
+  "desc": "Turn a list of values into IN (…)",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "list",
+    "anim": "bars"
+  },
+  "keywords": "sql in in clause where in list to sql"
+}

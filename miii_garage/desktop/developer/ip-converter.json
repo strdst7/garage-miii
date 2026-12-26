@@ -1,0 +1,12 @@
+{
+  "id": "ip-converter",
+  "name": "IP Address Converter",
+  "desc": "IPv4 as integer, hex, binary and IPv4-mapped IPv6",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "globe",
+    "anim": "spin"
+  },
+  "keywords": "ip to decimal ip to integer ip to hex ip to binary int to ip"
+}

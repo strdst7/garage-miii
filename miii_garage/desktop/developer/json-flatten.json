@@ -1,0 +1,12 @@
+{
+  "id": "json-flatten",
+  "name": "JSON Flatten",
+  "desc": "Nested objects to dot-path keys",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "sort",
+    "anim": "bob"
+  },
+  "keywords": "json flatten dot notation paths"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "hex-decoder",
+  "name": "Hex Decoder",
+  "desc": "Hexadecimal bytes back to text",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "hex decode hex to text 0x"
+}

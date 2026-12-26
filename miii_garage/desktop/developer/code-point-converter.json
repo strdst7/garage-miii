@@ -1,0 +1,12 @@
+{
+  "id": "code-point-converter",
+  "name": "Text ⇄ Unicode Code Points",
+  "desc": "U+0041 notation for every character",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "code point U+ unicode"
+}

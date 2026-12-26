@@ -1,0 +1,12 @@
+{
+  "id": "sql-insert-generator",
+  "name": "SQL INSERT Generator",
+  "desc": "Batch INSERTs for PostgreSQL, MySQL, SQLite and SQL Server",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "list",
+    "anim": "bars"
+  },
+  "keywords": "sql insert insert generator bulk insert"
+}

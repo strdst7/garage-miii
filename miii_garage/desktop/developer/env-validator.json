@@ -1,0 +1,12 @@
+{
+  "id": "env-validator",
+  "name": ".env File Validator & Diff",
+  "desc": "Validate, sort, mask secrets and compare .env files side by side in your browser",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "diff",
+    "anim": "swap"
+  },
+  "keywords": "env validator dotenv checker env diff mask env secrets dotenv formatter env example generator"
+}

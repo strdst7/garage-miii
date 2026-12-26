@@ -1,0 +1,12 @@
+{
+  "id": "robots-txt-generator",
+  "name": "Robots.txt & AI Crawler Generator",
+  "desc": "Generate clean robots.txt rules for Googlebot, Bingbot, OAI-SearchBot, Claude-SearchBot and PerplexityBot",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "globe",
+    "anim": "spin"
+  },
+  "keywords": "robots.txt generator ai crawler robots.txt gptbot robots oai-searchbot seo robots generator perplexitybot"
+}

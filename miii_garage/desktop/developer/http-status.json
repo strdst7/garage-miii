@@ -1,0 +1,12 @@
+{
+  "id": "http-status",
+  "name": "HTTP Status Codes",
+  "desc": "Every status code with meaning and usage",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "globe",
+    "anim": "spin"
+  },
+  "keywords": "http status 404 500 status code response reference"
+}

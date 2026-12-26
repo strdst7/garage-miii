@@ -1,0 +1,13 @@
+{
+  "id": "regex-tester",
+  "name": "Regex Tester",
+  "desc": "Live matching, capture groups and replace",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "asterisk",
+    "anim": "spin"
+  },
+  "keywords": "regex regexp regular expression match replace pattern",
+  "rank": 1
+}

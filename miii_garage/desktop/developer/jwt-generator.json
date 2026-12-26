@@ -1,0 +1,12 @@
+{
+  "id": "jwt-generator",
+  "name": "JWT Generator / Signer",
+  "desc": "Sign JWTs with HS256, RS256, PS256, ES256 or EdDSA",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "key",
+    "anim": "turn"
+  },
+  "keywords": "jwt generator sign jwt create jwt jwt encoder hs256 rs256"
+}

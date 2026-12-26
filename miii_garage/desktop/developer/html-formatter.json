@@ -1,0 +1,12 @@
+{
+  "id": "html-formatter",
+  "name": "HTML Formatter",
+  "desc": "Beautify HTML with consistent indentation",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "list",
+    "anim": "bars"
+  },
+  "keywords": "html formatter beautify html html prettify indent html"
+}

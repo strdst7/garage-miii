@@ -1,0 +1,12 @@
+{
+  "id": "github-url-parser",
+  "name": "GitHub URL Parser",
+  "desc": "Owner, repo, branch and path, plus raw, clone and ZIP links",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "tag",
+    "anim": "bob"
+  },
+  "keywords": "github url raw github clone url github link"
+}

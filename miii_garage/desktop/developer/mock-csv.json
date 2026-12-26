@@ -1,0 +1,12 @@
+{
+  "id": "mock-csv",
+  "name": "Mock CSV Generator",
+  "desc": "Synthetic CSV datasets from a schema",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "dots",
+    "anim": "fade"
+  },
+  "keywords": "mock csv fake csv sample csv"
+}

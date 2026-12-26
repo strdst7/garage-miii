@@ -1,0 +1,12 @@
+{
+  "id": "base64-decode",
+  "name": "Base64 Decoder",
+  "desc": "Decode Base64 back to text or a file",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "base64 decode atob decode data url to file"
+}

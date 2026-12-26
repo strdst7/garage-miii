@@ -1,0 +1,12 @@
+{
+  "id": "semver-calculator",
+  "name": "SemVer Calculator",
+  "desc": "Parse, compare and bump versions; check npm ranges",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "tag",
+    "anim": "bob"
+  },
+  "keywords": "semver semantic version version bump npm range caret tilde"
+}

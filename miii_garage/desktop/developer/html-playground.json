@@ -1,0 +1,12 @@
+{
+  "id": "html-playground",
+  "name": "HTML / CSS / JS Playground",
+  "desc": "Write code and see it run in a locked-down sandbox",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "play",
+    "anim": "pulse"
+  },
+  "keywords": "playground html playground codepen jsfiddle sandbox live preview"
+}

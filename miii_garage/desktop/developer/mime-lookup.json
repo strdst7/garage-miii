@@ -1,0 +1,12 @@
+{
+  "id": "mime-lookup",
+  "name": "MIME Type Lookup",
+  "desc": "Find the MIME type for an extension, or the reverse",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "info",
+    "anim": "pulse"
+  },
+  "keywords": "mime content type media type extension application/json"
+}

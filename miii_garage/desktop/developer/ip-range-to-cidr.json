@@ -1,0 +1,12 @@
+{
+  "id": "ip-range-to-cidr",
+  "name": "IP Range to CIDR",
+  "desc": "The smallest set of CIDR blocks covering a range",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "globe",
+    "anim": "spin"
+  },
+  "keywords": "ip range to cidr range to subnet cidr list firewall rules"
+}

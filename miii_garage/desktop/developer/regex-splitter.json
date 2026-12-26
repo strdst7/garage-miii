@@ -1,0 +1,12 @@
+{
+  "id": "regex-splitter",
+  "name": "Regex Splitter",
+  "desc": "Split text on a regular expression",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "asterisk",
+    "anim": "spin"
+  },
+  "keywords": "regex split split text split by regex"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "morse-code",
+  "name": "Morse Code Translator",
+  "desc": "Text ⇄ Morse code",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "morse morse code dots dashes telegraph"
+}

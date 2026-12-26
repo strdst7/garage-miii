@@ -1,0 +1,12 @@
+{
+  "id": "ipv6-calculator",
+  "name": "IPv6 Calculator",
+  "desc": "Compress, expand and analyse IPv6 addresses and prefixes",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "globe",
+    "anim": "spin"
+  },
+  "keywords": "ipv6 ipv6 compress expand ipv6 ipv6 subnet ip6.arpa link local"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "schema-jsonld-generator",
+  "name": "Schema.org JSON-LD Generator",
+  "desc": "Build valid JSON-LD structured data for Articles, FAQs, Products, Organizations and Software Apps",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "list",
+    "anim": "bars"
+  },
+  "keywords": "schema generator json-ld generator faq schema structured data builder seo schema markup rich snippets",
+  "rank": 1
+}

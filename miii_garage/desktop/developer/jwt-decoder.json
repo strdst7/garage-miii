@@ -1,0 +1,13 @@
+{
+  "id": "jwt-decoder",
+  "name": "JWT Decoder",
+  "desc": "Decode header and claims, verify HMAC signatures",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "key",
+    "anim": "turn"
+  },
+  "keywords": "jwt token decode json web token bearer claims",
+  "rank": 1
+}

@@ -1,0 +1,12 @@
+{
+  "id": "mock-json",
+  "name": "Mock JSON Generator",
+  "desc": "Synthetic JSON records from a schema",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "dots",
+    "anim": "fade"
+  },
+  "keywords": "mock json fake json json generator"
+}

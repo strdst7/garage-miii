@@ -1,0 +1,12 @@
+{
+  "id": "subnet-calculator",
+  "name": "Subnet / CIDR Calculator",
+  "desc": "Network, broadcast, host range and mask for any IPv4 CIDR",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "globe",
+    "anim": "spin"
+  },
+  "keywords": "subnet calculator cidr netmask ip range broadcast address subnetting"
+}

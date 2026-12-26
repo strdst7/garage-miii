@@ -1,0 +1,12 @@
+{
+  "id": "html-entities",
+  "name": "HTML Encoder",
+  "desc": "Escape text as HTML entities",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "html encode escape entities &amp; sanitize"
+}

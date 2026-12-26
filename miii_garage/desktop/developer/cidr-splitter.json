@@ -1,0 +1,12 @@
+{
+  "id": "cidr-splitter",
+  "name": "Subnet Splitter",
+  "desc": "Divide a network into equal smaller subnets",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "globe",
+    "anim": "spin"
+  },
+  "keywords": "split subnet vlsm divide network subnetting cidr split"
+}

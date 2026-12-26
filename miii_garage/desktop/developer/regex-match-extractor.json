@@ -1,0 +1,12 @@
+{
+  "id": "regex-match-extractor",
+  "name": "Regex Match Extractor",
+  "desc": "Pull every match or capture group into a list",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "asterisk",
+    "anim": "spin"
+  },
+  "keywords": "regex extract match extractor capture groups extract matches"
+}

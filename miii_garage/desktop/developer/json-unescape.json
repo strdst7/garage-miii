@@ -1,0 +1,12 @@
+{
+  "id": "json-unescape",
+  "name": "JSON Unescape",
+  "desc": "Turn a JSON string literal back into text",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "json unescape parse string \\n"
+}

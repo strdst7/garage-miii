@@ -1,0 +1,12 @@
+{
+  "id": "sql-minifier",
+  "name": "SQL Minifier",
+  "desc": "Collapse SQL onto a single line",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "list",
+    "anim": "bars"
+  },
+  "keywords": "sql minify compress sql one line"
+}

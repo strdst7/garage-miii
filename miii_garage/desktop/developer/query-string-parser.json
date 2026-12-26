@@ -1,0 +1,12 @@
+{
+  "id": "query-string-parser",
+  "name": "Query String Parser",
+  "desc": "See every parameter in a URL, decoded",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "globe",
+    "anim": "spin"
+  },
+  "keywords": "query string parser parse query url params"
+}

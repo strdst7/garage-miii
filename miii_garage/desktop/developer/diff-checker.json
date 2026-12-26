@@ -1,0 +1,13 @@
+{
+  "id": "diff-checker",
+  "name": "Diff Checker",
+  "desc": "Compare text, JSON or code side by side",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "diff",
+    "anim": "swap"
+  },
+  "keywords": "diff compare difference changes code merge",
+  "rank": 1
+}

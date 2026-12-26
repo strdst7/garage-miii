@@ -1,0 +1,12 @@
+{
+  "id": "browser-info",
+  "name": "Browser Info",
+  "desc": "Screen, features and capabilities of this browser",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "info",
+    "anim": "pulse"
+  },
+  "keywords": "browser info capabilities screen size device pixel ratio webgl features"
+}

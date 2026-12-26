@@ -1,0 +1,12 @@
+{
+  "id": "timestamp-converter",
+  "name": "Timestamp Converter",
+  "desc": "Unix time, ISO 8601 and time zones",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "clock",
+    "anim": "tick"
+  },
+  "keywords": "timestamp unix epoch date iso time zone"
+}

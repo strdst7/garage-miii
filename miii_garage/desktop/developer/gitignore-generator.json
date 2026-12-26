@@ -1,0 +1,12 @@
+{
+  "id": "gitignore-generator",
+  "name": "Gitignore Generator",
+  "desc": "Combine templates for Node, Python, Go, Rust, Next.js, IDEs and OSes",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "tag",
+    "anim": "bob"
+  },
+  "keywords": ".gitignore gitignore generator gitignore template ignore files"
+}

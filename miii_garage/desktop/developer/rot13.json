@@ -1,0 +1,12 @@
+{
+  "id": "rot13",
+  "name": "ROT13",
+  "desc": "The classic letter-rotation cipher",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "rot13 caesar cipher spoiler"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "graphql-formatter",
+  "name": "GraphQL Formatter & Minifier",
+  "desc": "Pretty-print, indent or minify GraphQL queries, mutations and SDL schemas in your browser",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "list",
+    "anim": "bars"
+  },
+  "keywords": "graphql formatter graphql beautifier graphql minifier gql pretty print"
+}

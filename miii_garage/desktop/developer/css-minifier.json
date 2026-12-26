@@ -1,0 +1,12 @@
+{
+  "id": "css-minifier",
+  "name": "CSS Minifier",
+  "desc": "Smaller CSS with strings and comments handled safely",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "list",
+    "anim": "bars"
+  },
+  "keywords": "css minifier minify css compress css"
+}

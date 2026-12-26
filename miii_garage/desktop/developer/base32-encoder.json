@@ -1,0 +1,12 @@
+{
+  "id": "base32-encoder",
+  "name": "Base32 Encode / Decode",
+  "desc": "RFC 4648 Base32 (used by TOTP secrets)",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "base32 rfc4648 totp 2fa secret"
+}

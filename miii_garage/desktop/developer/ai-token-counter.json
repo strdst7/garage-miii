@@ -1,0 +1,13 @@
+{
+  "id": "ai-token-counter",
+  "name": "AI Token Counter & Cost Estimator",
+  "desc": "Estimate LLM token counts and API costs for GPT, Claude and Gemini prompts locally",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "sparkle",
+    "anim": "twinkle"
+  },
+  "keywords": "ai token counter llm token counter gpt token counter claude token estimator prompt length api cost calculator",
+  "rank": 1
+}

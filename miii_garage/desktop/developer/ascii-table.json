@@ -1,0 +1,12 @@
+{
+  "id": "ascii-table",
+  "name": "ASCII Table",
+  "desc": "All 128 ASCII characters with decimal, hex, octal and binary",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "info",
+    "anim": "pulse"
+  },
+  "keywords": "ascii table ascii codes character codes control characters"
+}

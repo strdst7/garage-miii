@@ -1,0 +1,12 @@
+{
+  "id": "http-client",
+  "name": "HTTP Client",
+  "desc": "Send GET, POST, PUT, PATCH and DELETE requests from your browser",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "globe",
+    "anim": "spin"
+  },
+  "keywords": "http client api client rest client postman request fetch"
+}

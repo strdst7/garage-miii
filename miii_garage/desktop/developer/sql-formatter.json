@@ -1,0 +1,12 @@
+{
+  "id": "sql-formatter",
+  "name": "SQL Formatter",
+  "desc": "Format and highlight SQL for many dialects",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "list",
+    "anim": "bars"
+  },
+  "keywords": "sql format beautify query postgres mysql"
+}

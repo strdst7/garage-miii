@@ -1,0 +1,12 @@
+{
+  "id": "json-minifier",
+  "name": "JSON Minifier",
+  "desc": "Remove whitespace and see the size saved",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "list",
+    "anim": "bars"
+  },
+  "keywords": "json minify compress json compact"
+}

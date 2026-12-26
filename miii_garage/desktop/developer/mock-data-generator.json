@@ -1,0 +1,12 @@
+{
+  "id": "mock-data-generator",
+  "name": "Mock Data Generator",
+  "desc": "Synthetic users, orders and more, JSON, CSV, SQL or TypeScript",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "dots",
+    "anim": "fade"
+  },
+  "keywords": "mock data fake data test data dummy data seed data faker"
+}

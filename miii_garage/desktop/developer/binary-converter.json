@@ -1,0 +1,12 @@
+{
+  "id": "binary-converter",
+  "name": "Text ⇄ Binary",
+  "desc": "Text to 8-bit binary and back",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "binary text to binary bits 01"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "nanoid-generator",
+  "name": "Nano ID Generator",
+  "desc": "Short, URL-safe random IDs with custom alphabets",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "dots",
+    "anim": "fade"
+  },
+  "keywords": "nanoid short id random id slug id url safe"
+}

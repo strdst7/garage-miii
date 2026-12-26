@@ -1,0 +1,12 @@
+{
+  "id": "json-sort-keys",
+  "name": "JSON Sort Keys",
+  "desc": "Alphabetize keys at every level",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "sort",
+    "anim": "bob"
+  },
+  "keywords": "json sort keys order canonical"
+}

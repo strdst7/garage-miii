@@ -1,0 +1,12 @@
+{
+  "id": "cron-builder",
+  "name": "Visual Cron Expression Builder",
+  "desc": "Build standard 5-field cron schedules visually with human explanations and next 10 run timestamps",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "calendar",
+    "anim": "drop"
+  },
+  "keywords": "cron builder cron expression generator crontab maker schedule generator cloudflare cron"
+}

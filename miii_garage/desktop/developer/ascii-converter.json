@@ -1,0 +1,12 @@
+{
+  "id": "ascii-converter",
+  "name": "Text ⇄ ASCII Codes",
+  "desc": "Characters to decimal byte values and back",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "ascii ascii codes char codes decimal bytes"
+}

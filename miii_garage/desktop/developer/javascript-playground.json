@@ -1,0 +1,12 @@
+{
+  "id": "javascript-playground",
+  "name": "JavaScript Playground",
+  "desc": "Run JavaScript with a console, no network access",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "play",
+    "anim": "pulse"
+  },
+  "keywords": "javascript playground js console run javascript"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "query-string-builder",
+  "name": "Query String Builder",
+  "desc": "Build properly encoded ?key=value strings",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "globe",
+    "anim": "spin"
+  },
+  "keywords": "query string build url url params search params encode"
+}

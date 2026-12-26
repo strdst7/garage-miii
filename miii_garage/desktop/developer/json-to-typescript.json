@@ -1,0 +1,12 @@
+{
+  "id": "json-to-typescript",
+  "name": "JSON to TypeScript",
+  "desc": "Generate interfaces from a JSON sample",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "list",
+    "anim": "bars"
+  },
+  "keywords": "json to typescript interface types ts codegen"
+}

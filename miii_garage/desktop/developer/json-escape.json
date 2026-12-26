@@ -1,0 +1,12 @@
+{
+  "id": "json-escape",
+  "name": "JSON Escape",
+  "desc": "Turn text into a JSON string literal",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "json escape string quotes stringify"
+}

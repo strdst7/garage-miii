@@ -1,0 +1,12 @@
+{
+  "id": "keyboard-tester",
+  "name": "Keyboard Inspector",
+  "desc": "See key, code and modifiers for any keypress, plus app shortcuts",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "info",
+    "anim": "pulse"
+  },
+  "keywords": "keyboard keycode event.key event.code shortcuts keyboard shortcut reference"
+}

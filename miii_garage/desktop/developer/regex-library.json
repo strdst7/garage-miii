@@ -1,0 +1,12 @@
+{
+  "id": "regex-library",
+  "name": "Regex Patterns",
+  "desc": "Ready-made patterns for emails, URLs, dates and more",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "asterisk",
+    "anim": "spin"
+  },
+  "keywords": "regex generator common patterns email regex url regex phone regex cheatsheet"
+}

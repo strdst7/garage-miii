@@ -1,0 +1,12 @@
+{
+  "id": "csv-to-sql",
+  "name": "CSV to SQL INSERT",
+  "desc": "INSERT statements (and CREATE TABLE) from CSV",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "list",
+    "anim": "bars"
+  },
+  "keywords": "csv to sql sql insert insert statements import csv"
+}

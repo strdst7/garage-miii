@@ -1,0 +1,12 @@
+{
+  "id": "json-to-sql",
+  "name": "JSON to SQL INSERT",
+  "desc": "INSERT statements from an array of JSON objects",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "list",
+    "anim": "bars"
+  },
+  "keywords": "json to sql sql insert from json"
+}

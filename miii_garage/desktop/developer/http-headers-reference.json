@@ -1,0 +1,12 @@
+{
+  "id": "http-headers-reference",
+  "name": "HTTP Headers Reference",
+  "desc": "What every common request and response header does",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "globe",
+    "anim": "spin"
+  },
+  "keywords": "http headers headers reference cors headers cache-control security headers"
+}

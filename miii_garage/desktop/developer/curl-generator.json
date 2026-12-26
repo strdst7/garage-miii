@@ -1,0 +1,12 @@
+{
+  "id": "curl-generator",
+  "name": "cURL Generator",
+  "desc": "Build a cURL command from a request form",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "globe",
+    "anim": "spin"
+  },
+  "keywords": "curl generator curl command build curl"
+}

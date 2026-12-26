@@ -1,0 +1,12 @@
+{
+  "id": "har-analyzer",
+  "name": "HAR Network File Analyzer",
+  "desc": "Inspect HTTP Archive (.har) requests, slowest endpoints, status codes and transfer sizes locally",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "globe",
+    "anim": "spin"
+  },
+  "keywords": "har viewer har analyzer http archive inspector network waterfall local devtools har"
+}

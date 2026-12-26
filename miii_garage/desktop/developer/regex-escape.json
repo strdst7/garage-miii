@@ -1,0 +1,12 @@
+{
+  "id": "regex-escape",
+  "name": "Regex Escape",
+  "desc": "Escape special characters so text matches literally",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "asterisk",
+    "anim": "spin"
+  },
+  "keywords": "regex escape escape regex literal regex"
+}
