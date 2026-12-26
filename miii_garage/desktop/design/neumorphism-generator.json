@@ -1,0 +1,12 @@
+{
+  "id": "neumorphism-generator",
+  "name": "Neumorphism Generator",
+  "desc": "Soft UI surfaces: flat, concave, convex, pressed",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "neumorphism soft ui neumorphic inset shadow"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "proforma-invoice",
+  "name": "Proforma Invoice",
+  "desc": "A preliminary invoice for quotes and customs",
+  "cat": "business",
+  "icon": {
+    "base": "receipt",
+    "motif": "coin",
+    "anim": "bob"
+  },
+  "keywords": "proforma invoice pro forma preliminary invoice customs invoice"
+}

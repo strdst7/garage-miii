@@ -1,0 +1,12 @@
+{
+  "id": "conversion-rate",
+  "name": "Conversion Rate Calculator",
+  "desc": "Conversions as a share of visitors",
+  "cat": "business",
+  "icon": {
+    "base": "receipt",
+    "motif": "percent",
+    "anim": "pulse"
+  },
+  "keywords": "conversion rate cro visitors conversions"
+}

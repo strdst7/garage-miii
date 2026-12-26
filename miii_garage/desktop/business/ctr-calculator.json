@@ -1,0 +1,12 @@
+{
+  "id": "ctr-calculator",
+  "name": "CTR Calculator",
+  "desc": "Click-through rate from impressions and clicks",
+  "cat": "business",
+  "icon": {
+    "base": "receipt",
+    "motif": "percent",
+    "anim": "pulse"
+  },
+  "keywords": "ctr click through rate clicks impressions"
+}

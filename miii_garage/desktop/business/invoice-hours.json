@@ -1,0 +1,12 @@
+{
+  "id": "invoice-hours",
+  "name": "Timesheet to Invoice",
+  "desc": "Turn hours × rate into an invoice",
+  "cat": "business",
+  "icon": {
+    "base": "receipt",
+    "motif": "coin",
+    "anim": "bob"
+  },
+  "keywords": "timesheet hours hourly invoice freelance consulting"
+}

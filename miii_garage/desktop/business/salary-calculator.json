@@ -1,0 +1,12 @@
+{
+  "id": "salary-calculator",
+  "name": "Hourly ↔ Annual Salary",
+  "desc": "Convert between hourly, weekly, monthly and yearly pay",
+  "cat": "business",
+  "icon": {
+    "base": "receipt",
+    "motif": "coin",
+    "anim": "bob"
+  },
+  "keywords": "salary hourly annual wage pay per hour"
+}

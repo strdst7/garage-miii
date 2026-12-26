@@ -1,0 +1,13 @@
+{
+  "id": "tailwind-color-shades",
+  "name": "Tailwind Color Scale Generator",
+  "desc": "Generate complete 50-950 Tailwind CSS v4 @theme and CSS variable color ramps from any hex",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "dots",
+    "anim": "fade"
+  },
+  "keywords": "tailwind color generator tailwind 50 950 shades css color scale oklch palette brand color ramp",
+  "rank": 1
+}

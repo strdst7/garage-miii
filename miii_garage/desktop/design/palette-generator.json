@@ -1,0 +1,12 @@
+{
+  "id": "palette-generator",
+  "name": "Palette Generator",
+  "desc": "Harmonies, shades, tints and full scales",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "dots",
+    "anim": "fade"
+  },
+  "keywords": "palette complementary analogous triadic shades tints"
+}

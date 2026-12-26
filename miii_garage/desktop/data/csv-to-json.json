@@ -1,0 +1,12 @@
+{
+  "id": "csv-to-json",
+  "name": "CSV to JSON",
+  "desc": "Turn CSV rows into a JSON array of objects",
+  "cat": "data",
+  "icon": {
+    "base": "table",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "csv to json convert array objects"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "json-diff",
+  "name": "JSON Diff",
+  "desc": "Compare two JSON documents, key order ignored",
+  "cat": "data",
+  "icon": {
+    "base": "table",
+    "motif": "diff",
+    "anim": "swap"
+  },
+  "keywords": "json diff compare json difference changes"
+}

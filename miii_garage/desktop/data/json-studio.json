@@ -1,0 +1,13 @@
+{
+  "id": "json-studio",
+  "name": "JSON Studio",
+  "desc": "Format, validate, explore and convert JSON",
+  "cat": "data",
+  "icon": {
+    "base": "table",
+    "motif": "sliders",
+    "anim": "peek"
+  },
+  "keywords": "json format beautify minify validate tree",
+  "rank": 1
+}

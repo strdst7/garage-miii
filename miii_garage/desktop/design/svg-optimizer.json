@@ -1,0 +1,12 @@
+{
+  "id": "svg-optimizer",
+  "name": "SVG Optimizer",
+  "desc": "Minify SVG and strip editor metadata",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "pen",
+    "anim": "wiggle"
+  },
+  "keywords": "svg optimize minify svg svgo smaller"
+}

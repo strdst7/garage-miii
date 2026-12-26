@@ -1,0 +1,12 @@
+{
+  "id": "json-to-csv",
+  "name": "JSON to CSV",
+  "desc": "Flatten JSON arrays into a spreadsheet",
+  "cat": "data",
+  "icon": {
+    "base": "table",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "json to csv flatten spreadsheet export excel"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "noise-texture-generator",
+  "name": "Noise Texture Generator",
+  "desc": "Grainy textures as PNG",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "noise texture grain texture png"
+}

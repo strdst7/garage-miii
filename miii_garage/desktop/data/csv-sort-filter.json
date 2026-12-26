@@ -1,0 +1,12 @@
+{
+  "id": "csv-sort-filter",
+  "name": "Sort & Filter Data",
+  "desc": "Sort by any column and filter rows instantly",
+  "cat": "data",
+  "icon": {
+    "base": "table",
+    "motif": "filter",
+    "anim": "squeeze"
+  },
+  "keywords": "sort filter search rows query data sorter data filter"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "svg-inspector",
+  "name": "SVG Inspector",
+  "desc": "viewBox, dimensions, elements and safety report",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "pen",
+    "anim": "wiggle"
+  },
+  "keywords": "svg inspector viewbox elements dimensions sanitize"
+}

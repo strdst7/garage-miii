@@ -1,0 +1,12 @@
+{
+  "id": "mesh-gradient-generator",
+  "name": "Mesh Gradient Generator",
+  "desc": "Soft, blended multi-color gradients",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "mesh gradient aurora blurred gradient gradient background"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "tsv-to-csv",
+  "name": "TSV to CSV",
+  "desc": "Tab-separated to comma-separated, with correct quoting",
+  "cat": "data",
+  "icon": {
+    "base": "table",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "tsv to csv tab to comma convert tsv"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "csv-split-column",
+  "name": "Column Splitter",
+  "desc": "Split one column into several by a delimiter",
+  "cat": "data",
+  "icon": {
+    "base": "table",
+    "motif": "split",
+    "anim": "out"
+  },
+  "keywords": "split column separate delimiter first last name"
+}

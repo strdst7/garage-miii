@@ -1,0 +1,12 @@
+{
+  "id": "csv-merge-columns",
+  "name": "Column Merger",
+  "desc": "Join columns into one with a separator",
+  "cat": "data",
+  "icon": {
+    "base": "table",
+    "motif": "merge",
+    "anim": "in"
+  },
+  "keywords": "merge columns concatenate join columns combine"
+}

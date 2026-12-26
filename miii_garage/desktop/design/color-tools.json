@@ -1,0 +1,13 @@
+{
+  "id": "color-tools",
+  "name": "Color Picker",
+  "desc": "Pick and convert HEX, RGB, HSL, HSV and OKLCH",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "dropper",
+    "anim": "drop"
+  },
+  "keywords": "color picker hex rgb hsl hsv",
+  "rank": 1
+}

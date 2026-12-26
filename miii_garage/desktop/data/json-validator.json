@@ -1,0 +1,12 @@
+{
+  "id": "json-validator",
+  "name": "JSON Validator",
+  "desc": "Find syntax errors with exact line and column",
+  "cat": "data",
+  "icon": {
+    "base": "table",
+    "motif": "check",
+    "anim": "draw"
+  },
+  "keywords": "json validator lint syntax error validate check json"
+}

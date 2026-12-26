@@ -1,0 +1,12 @@
+{
+  "id": "standard-deviation",
+  "name": "Standard Deviation Calculator",
+  "desc": "Sample and population standard deviation and variance",
+  "cat": "data",
+  "icon": {
+    "base": "table",
+    "motif": "chart",
+    "anim": "bars"
+  },
+  "keywords": "standard deviation stdev variance sigma"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "type-scale",
+  "name": "Type Scale",
+  "desc": "Modular typographic scale as CSS",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "ruler",
+    "anim": "out"
+  },
+  "keywords": "typography type scale font size modular scale css rem"
+}

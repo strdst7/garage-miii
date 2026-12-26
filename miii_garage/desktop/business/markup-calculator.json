@@ -1,0 +1,12 @@
+{
+  "id": "markup-calculator",
+  "name": "Markup Calculator",
+  "desc": "Selling price from cost and markup",
+  "cat": "business",
+  "icon": {
+    "base": "receipt",
+    "motif": "percent",
+    "anim": "pulse"
+  },
+  "keywords": "markup price cost plus"
+}

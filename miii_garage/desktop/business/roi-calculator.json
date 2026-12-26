@@ -1,0 +1,12 @@
+{
+  "id": "roi-calculator",
+  "name": "ROI Calculator",
+  "desc": "Return on investment, with annualized return",
+  "cat": "business",
+  "icon": {
+    "base": "receipt",
+    "motif": "chart",
+    "anim": "bars"
+  },
+  "keywords": "roi return on investment return profit"
+}

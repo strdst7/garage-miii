@@ -1,0 +1,12 @@
+{
+  "id": "background-generator",
+  "name": "Background Generator",
+  "desc": "Wallpapers: mesh, gradients, noise and patterns at any size",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "background wallpaper mesh gradient generator desktop background"
+}

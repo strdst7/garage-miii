@@ -1,0 +1,12 @@
+{
+  "id": "text-shadow-generator",
+  "name": "Text Shadow Generator",
+  "desc": "Layered, 3D and neo-brutal text shadows",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "text shadow css text shadow 3d text long shadow"
+}

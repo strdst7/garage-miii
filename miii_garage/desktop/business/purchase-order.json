@@ -1,0 +1,12 @@
+{
+  "id": "purchase-order",
+  "name": "Purchase Order Generator",
+  "desc": "Purchase orders to send to suppliers",
+  "cat": "business",
+  "icon": {
+    "base": "receipt",
+    "motif": "coin",
+    "anim": "bob"
+  },
+  "keywords": "purchase order po po generator order form supplier order"
+}

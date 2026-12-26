@@ -149,6 +149,42 @@ python3 remake/build-gh-pages.py docs /garage-miii   # output dir, base path
 
 The workflow `.github/workflows/pages.yml` runs on every push to `main`: `node remake/fetch-wasm-assets.mjs` pulls the two WASM binaries that are too big for git (`pdfium.wasm` 5.1 MB, `avif_enc.wasm` 3.3 MB, checksum-verified from npm's CDN), `remake/build-gh-pages.py` builds `docs/`, then `actions/deploy-pages` publishes it. `docs/` and those two `.wasm` files are **not committed** — they are generated/fetched at build time and gitignored. Pages has to be enabled once in the repo: **Settings → Pages → Source = GitHub Actions**.
 
+## Where the tools live — `miii_garage/desktop/`
+
+Every tool is **one JSON file** inside its category folder, and one folder is one desktop app:
+
+```
+miii_garage/desktop/
+  pdf/      pdf-merge.json  pdf-split.json  pdf-annotate.json  pdf-compress.json  … (61)
+  images/   image-crop.json  image-resize.json  image-compress.json  … (86)
+  text/     word-counter.json  case-converter.json  … (62)
+  data/  developer/  design/  files/  utilities/  business/  social/  security/  media/  wasm/
+```
+
+```json
+{
+  "id": "pdf-merge",
+  "name": "Merge PDF",
+  "desc": "Combine multiple PDFs in any order",
+  "cat": "pdf",
+  "icon": { "base": "page", "motif": "merge", "anim": "in" },
+  "keywords": "merge combine join append pdf",
+  "rank": 1
+}
+```
+
+Adding a tool = dropping one file in its folder and running `remake/build-tools-data.py` + `remake/build-pages.py`. `build-tools-data.py` rebuilds `site/search-index.json` (spotlight + Favorites/Recent lists) and `site/gm-explorer.json` (what the desktop explorer windows read); `build-pages.py` reads those files as the single source of truth for the hub pages, the 565 tool pages, the sitemap and `site/gm-toolicons.js`. Icons: `base` is the category shape, `motif` + `anim` say what the tool does and how it moves — see `remake/tool-icons.json` for the 12 bases / 67 motifs and the regex rules used when a file does not carry an explicit `icon`.
+
+## Desktop explorer windows
+
+Opening a desktop app (Image Converter, PDF Converter, Video & Audio, Text Tools, CSV & JSON, Dev Tools, Design Tools, Everyday Tools, Business Docs, Social Images, Security Tools, All Tools) does **not** drop you straight into a converter — it opens a File-Explorer style window on that folder:
+
+- **Left** — the folder's features as a grid of large animated icons (61 PDF features: Merge, Split, Compress, Annotate, Sign, Watermark, Page numbers, Rotate, Protect, Unlock, N-up, Booklet, Bates, Redact, Flatten, Compare, PDF→JPG/PNG/WebP/HTML/Text, Text/Word/HTML/Markdown→PDF …), each icon drawn to show what that tool does. The app's own WASM studio (Image Converter / PDF Converter) is pinned first in its folder.
+- **Right** — the **details pane**: big preview icon, name, description, `Open` and `Page ↗` buttons, and metadata rows (`Type`, `Folder`, `File`, `Icon`, `Runs`) in the spirit of Windows Explorer's Details pane. Click any icon to update it; arrow keys move the selection, `Enter` or a double-click opens that tool in its own window.
+- **Toolbar** — breadcrumb `miii_garage / desktop / <cat>` and a live search box (`resize` → the six resize tools out of 565).
+- **Status bar** — `62 items   1 selected · Split PDF`.
+- **All Tools** opens the same window on the whole 565-tool garage; below 820px the details pane drops under the grid.
+
 ## Desktop workspace
 
 `site/index.html` is an OS-style shell, not a scrolling page:

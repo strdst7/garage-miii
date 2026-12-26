@@ -1,0 +1,12 @@
+{
+  "id": "revenue-calculator",
+  "name": "Revenue Calculator",
+  "desc": "Revenue now and projected with monthly growth",
+  "cat": "business",
+  "icon": {
+    "base": "receipt",
+    "motif": "chart",
+    "anim": "bars"
+  },
+  "keywords": "revenue sales projection growth forecast"
+}

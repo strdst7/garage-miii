@@ -1,0 +1,12 @@
+{
+  "id": "percentile-calculator",
+  "name": "Percentile Calculator",
+  "desc": "Quartiles, IQR and P10–P99",
+  "cat": "data",
+  "icon": {
+    "base": "table",
+    "motif": "chart",
+    "anim": "bars"
+  },
+  "keywords": "percentile quartile iqr p90 p95"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "cpc-calculator",
+  "name": "CPC Calculator",
+  "desc": "Cost per click",
+  "cat": "business",
+  "icon": {
+    "base": "receipt",
+    "motif": "percent",
+    "anim": "pulse"
+  },
+  "keywords": "cpc cost per click ppc ads"
+}

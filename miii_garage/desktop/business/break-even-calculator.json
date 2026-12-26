@@ -1,0 +1,12 @@
+{
+  "id": "break-even-calculator",
+  "name": "Break-even Calculator",
+  "desc": "Units and revenue needed to cover costs",
+  "cat": "business",
+  "icon": {
+    "base": "receipt",
+    "motif": "percent",
+    "anim": "pulse"
+  },
+  "keywords": "break even breakeven fixed costs contribution margin"
+}

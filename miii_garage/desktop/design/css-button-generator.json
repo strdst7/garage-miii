@@ -1,0 +1,12 @@
+{
+  "id": "css-button-generator",
+  "name": "CSS Button Generator",
+  "desc": "Solid, outline, soft and neo-brutal buttons with hover states",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "button",
+    "anim": "pulse"
+  },
+  "keywords": "css button button generator button style hover"
+}

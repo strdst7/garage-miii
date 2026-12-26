@@ -1,0 +1,12 @@
+{
+  "id": "cpm-calculator",
+  "name": "CPM Calculator",
+  "desc": "Cost per thousand impressions",
+  "cat": "business",
+  "icon": {
+    "base": "receipt",
+    "motif": "percent",
+    "anim": "pulse"
+  },
+  "keywords": "cpm cost per mille impressions advertising"
+}

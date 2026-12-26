@@ -1,0 +1,12 @@
+{
+  "id": "csv-delimiter-converter",
+  "name": "CSV Delimiter Converter",
+  "desc": "Switch between comma, semicolon, tab and pipe",
+  "cat": "data",
+  "icon": {
+    "base": "table",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "delimiter semicolon csv pipe delimited change separator"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "credit-note",
+  "name": "Credit Note",
+  "desc": "Credit notes for refunds and invoice corrections",
+  "cat": "business",
+  "icon": {
+    "base": "receipt",
+    "motif": "coin",
+    "anim": "bob"
+  },
+  "keywords": "credit note credit memo refund note invoice correction"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "csv-chart",
+  "name": "CSV Charts",
+  "desc": "Bar, line, histogram, scatter and pie charts",
+  "cat": "data",
+  "icon": {
+    "base": "table",
+    "motif": "chart",
+    "anim": "bars"
+  },
+  "keywords": "chart graph visualize plot bar chart line chart"
+}

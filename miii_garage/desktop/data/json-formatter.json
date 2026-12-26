@@ -1,0 +1,12 @@
+{
+  "id": "json-formatter",
+  "name": "JSON Formatter",
+  "desc": "Beautify or minify JSON with your indentation",
+  "cat": "data",
+  "icon": {
+    "base": "table",
+    "motif": "list",
+    "anim": "bars"
+  },
+  "keywords": "json formatter beautify pretty print minify indent"
+}

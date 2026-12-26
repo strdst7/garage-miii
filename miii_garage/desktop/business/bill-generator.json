@@ -1,0 +1,12 @@
+{
+  "id": "bill-generator",
+  "name": "Simple Bill Generator",
+  "desc": "A quick bill for a customer",
+  "cat": "business",
+  "icon": {
+    "base": "receipt",
+    "motif": "coin",
+    "anim": "bob"
+  },
+  "keywords": "bill simple bill cash memo"
+}

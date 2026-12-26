@@ -1,0 +1,12 @@
+{
+  "id": "commission-calculator",
+  "name": "Commission Calculator",
+  "desc": "Sales commission and total earnings",
+  "cat": "business",
+  "icon": {
+    "base": "receipt",
+    "motif": "coin",
+    "anim": "bob"
+  },
+  "keywords": "commission sales commission earnings"
+}

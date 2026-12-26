@@ -1,0 +1,13 @@
+{
+  "id": "csv-studio",
+  "name": "CSV Studio",
+  "desc": "Explore, profile, clean, chart and export tabular data",
+  "cat": "data",
+  "icon": {
+    "base": "table",
+    "motif": "sliders",
+    "anim": "peek"
+  },
+  "keywords": "csv tsv table spreadsheet data excel",
+  "rank": 1
+}

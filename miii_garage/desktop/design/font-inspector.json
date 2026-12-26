@@ -1,0 +1,12 @@
+{
+  "id": "font-inspector",
+  "name": "Font Preview",
+  "desc": "Preview local font files and type specimens",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "ruler",
+    "anim": "out"
+  },
+  "keywords": "font ttf otf woff preview specimen"
+}

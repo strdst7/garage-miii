@@ -1,0 +1,12 @@
+{
+  "id": "color-blindness-simulator",
+  "name": "Color Blindness Simulator",
+  "desc": "See images and palettes as people with color vision deficiencies do",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "half",
+    "anim": "blink"
+  },
+  "keywords": "color blindness colorblind deuteranopia protanopia tritanopia achromatopsia"
+}

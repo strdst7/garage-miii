@@ -1,0 +1,12 @@
+{
+  "id": "csv-analyzer",
+  "name": "CSV Analyzer",
+  "desc": "Column types, statistics, distributions and outliers",
+  "cat": "data",
+  "icon": {
+    "base": "table",
+    "motif": "chart",
+    "anim": "bars"
+  },
+  "keywords": "analyze statistics profile mean median std dev"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "csv-duplicates",
+  "name": "Duplicate Row Finder",
+  "desc": "Count and remove exact duplicate rows",
+  "cat": "data",
+  "icon": {
+    "base": "table",
+    "motif": "copy",
+    "anim": "bob"
+  },
+  "keywords": "duplicates dedupe unique rows duplicate finder"
+}

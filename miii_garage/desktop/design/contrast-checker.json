@@ -1,0 +1,12 @@
+{
+  "id": "contrast-checker",
+  "name": "Contrast Checker",
+  "desc": "WCAG 2 contrast ratio for text and UI",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "half",
+    "anim": "blink"
+  },
+  "keywords": "contrast wcag accessibility a11y aa aaa"
+}

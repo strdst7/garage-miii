@@ -1,0 +1,12 @@
+{
+  "id": "svg-to-jsx",
+  "name": "SVG to React / JSX Converter",
+  "desc": "Convert raw SVG markup into clean camelCase React, Preact or Astro components locally",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "pen",
+    "anim": "wiggle"
+  },
+  "keywords": "svg to jsx svg to react svg component converter svgr online clean svg react"
+}

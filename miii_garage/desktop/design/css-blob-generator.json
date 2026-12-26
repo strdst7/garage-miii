@@ -1,0 +1,12 @@
+{
+  "id": "css-blob-generator",
+  "name": "CSS Blob Generator",
+  "desc": "Organic blob shapes with pure border-radius",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "blob organic shape css blob fancy border radius"
+}

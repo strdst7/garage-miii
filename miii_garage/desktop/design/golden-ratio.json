@@ -1,0 +1,12 @@
+{
+  "id": "golden-ratio",
+  "name": "Golden Ratio Calculator",
+  "desc": "Split a size by φ and build a golden type scale",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "ruler",
+    "anim": "out"
+  },
+  "keywords": "golden ratio phi 1.618 proportion"
+}

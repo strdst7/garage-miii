@@ -1,0 +1,12 @@
+{
+  "id": "csv-missing",
+  "name": "Missing Value Analyzer",
+  "desc": "Find empty cells per column at a glance",
+  "cat": "data",
+  "icon": {
+    "base": "table",
+    "motif": "chart",
+    "anim": "bars"
+  },
+  "keywords": "missing empty null blank completeness data quality"
+}

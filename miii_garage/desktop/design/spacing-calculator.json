@@ -1,0 +1,12 @@
+{
+  "id": "spacing-calculator",
+  "name": "Spacing Calculator",
+  "desc": "px ⇄ rem and spacing scales as CSS tokens",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "ruler",
+    "anim": "out"
+  },
+  "keywords": "spacing px to rem rem to px scale design tokens 4pt grid"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "json-viewer",
+  "name": "JSON Viewer",
+  "desc": "Collapsible tree view for large documents",
+  "cat": "data",
+  "icon": {
+    "base": "table",
+    "motif": "eye",
+    "anim": "blink"
+  },
+  "keywords": "json viewer tree explore collapse navigate"
+}

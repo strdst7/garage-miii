@@ -1,0 +1,12 @@
+{
+  "id": "border-radius",
+  "name": "Border Radius",
+  "desc": "Per-corner border-radius CSS",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "crop",
+    "anim": "crop"
+  },
+  "keywords": "border radius rounded corners css blob"
+}

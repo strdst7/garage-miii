@@ -1,0 +1,12 @@
+{
+  "id": "roas-calculator",
+  "name": "ROAS Calculator",
+  "desc": "Return on ad spend",
+  "cat": "business",
+  "icon": {
+    "base": "receipt",
+    "motif": "chart",
+    "anim": "bars"
+  },
+  "keywords": "roas return on ad spend ads marketing"
+}

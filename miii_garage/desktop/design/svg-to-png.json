@@ -1,0 +1,12 @@
+{
+  "id": "svg-to-png",
+  "name": "SVG to PNG",
+  "desc": "Rasterize SVG at any size",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "pen",
+    "anim": "wiggle"
+  },
+  "keywords": "svg to png rasterize export png icon png"
+}

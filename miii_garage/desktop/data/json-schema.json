@@ -1,0 +1,12 @@
+{
+  "id": "json-schema",
+  "name": "JSON Schema Generator",
+  "desc": "Infer a JSON Schema from sample data",
+  "cat": "data",
+  "icon": {
+    "base": "table",
+    "motif": "grid",
+    "anim": "fade"
+  },
+  "keywords": "json schema infer generate schema types draft 2020"
+}

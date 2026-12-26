@@ -1,0 +1,12 @@
+{
+  "id": "glassmorphism-generator",
+  "name": "Glassmorphism Generator",
+  "desc": "Frosted-glass cards with backdrop blur",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "glassmorphism glass frosted backdrop filter blur card"
+}

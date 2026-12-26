@@ -1,0 +1,12 @@
+{
+  "id": "expense-report",
+  "name": "Expense Report",
+  "desc": "Itemized expenses for reimbursement",
+  "cat": "business",
+  "icon": {
+    "base": "receipt",
+    "motif": "coin",
+    "anim": "bob"
+  },
+  "keywords": "expense expense report reimbursement expenses"
+}

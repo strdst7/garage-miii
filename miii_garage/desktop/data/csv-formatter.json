@@ -1,0 +1,12 @@
+{
+  "id": "csv-formatter",
+  "name": "CSV Formatter",
+  "desc": "Normalize quoting, trim cells and fix line endings",
+  "cat": "data",
+  "icon": {
+    "base": "table",
+    "motif": "list",
+    "anim": "bars"
+  },
+  "keywords": "csv formatter format csv clean csv quoting"
+}

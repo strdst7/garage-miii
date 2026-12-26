@@ -1,0 +1,12 @@
+{
+  "id": "csv-to-tsv",
+  "name": "CSV to TSV",
+  "desc": "Comma-separated to tab-separated",
+  "cat": "data",
+  "icon": {
+    "base": "table",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "csv to tsv comma to tab excel paste"
+}

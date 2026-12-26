@@ -1,0 +1,12 @@
+{
+  "id": "clamp-generator",
+  "name": "CSS clamp() Generator",
+  "desc": "Fluid font sizes and spacing between two viewport widths",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "ruler",
+    "anim": "out"
+  },
+  "keywords": "clamp fluid typography responsive font vw fluid type css clamp"
+}

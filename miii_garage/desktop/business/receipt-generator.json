@@ -1,0 +1,13 @@
+{
+  "id": "receipt-generator",
+  "name": "Receipt Generator",
+  "desc": "Payment receipts as printable PDFs",
+  "cat": "business",
+  "icon": {
+    "base": "receipt",
+    "motif": "coin",
+    "anim": "bob"
+  },
+  "keywords": "receipt payment receipt paid proof of payment",
+  "rank": 1
+}

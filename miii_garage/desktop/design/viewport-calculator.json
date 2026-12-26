@@ -1,0 +1,12 @@
+{
+  "id": "viewport-calculator",
+  "name": "Viewport Unit Calculator",
+  "desc": "vw, vh, vmin and vmax to pixels",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "ruler",
+    "anim": "out"
+  },
+  "keywords": "vw to px vh viewport units vw calculator"
+}

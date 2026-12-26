@@ -1,0 +1,12 @@
+{
+  "id": "freelance-rate-calculator",
+  "name": "Freelance Rate Calculator",
+  "desc": "Hourly and day rate from your income goal, costs and tax",
+  "cat": "business",
+  "icon": {
+    "base": "receipt",
+    "motif": "coin",
+    "anim": "bob"
+  },
+  "keywords": "freelance rate hourly rate day rate consulting rate what to charge"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "responsive-font-calculator",
+  "name": "Responsive Font Calculator",
+  "desc": "Font size that scales with the viewport, as clamp()",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "ruler",
+    "anim": "out"
+  },
+  "keywords": "responsive font font size viewport scale"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "quote-generator",
+  "name": "Quote / Estimate Generator",
+  "desc": "Price quotes with validity dates",
+  "cat": "business",
+  "icon": {
+    "base": "receipt",
+    "motif": "coin",
+    "anim": "bob"
+  },
+  "keywords": "quote estimate quotation proposal pricing",
+  "rank": 1
+}

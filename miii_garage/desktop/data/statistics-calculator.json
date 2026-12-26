@@ -1,0 +1,12 @@
+{
+  "id": "statistics-calculator",
+  "name": "Statistics Calculator",
+  "desc": "Mean, median, mode, standard deviation, percentiles and outliers",
+  "cat": "data",
+  "icon": {
+    "base": "table",
+    "motif": "chart",
+    "anim": "bars"
+  },
+  "keywords": "statistics mean median mode standard deviation variance"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "grid-calculator",
+  "name": "8px Grid Calculator",
+  "desc": "Snap sizes to an 8-point (or any) grid",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "grid",
+    "anim": "fade"
+  },
+  "keywords": "8px grid 8pt grid spacing grid baseline grid"
+}

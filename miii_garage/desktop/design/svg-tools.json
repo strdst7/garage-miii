@@ -1,0 +1,13 @@
+{
+  "id": "svg-tools",
+  "name": "SVG Viewer",
+  "desc": "Preview and inspect SVG safely",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "pen",
+    "anim": "wiggle"
+  },
+  "keywords": "svg viewer vector icon preview",
+  "rank": 1
+}

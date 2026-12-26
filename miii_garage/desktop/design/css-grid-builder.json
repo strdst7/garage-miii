@@ -1,0 +1,12 @@
+{
+  "id": "css-grid-builder",
+  "name": "CSS Grid Layout Generator",
+  "desc": "Design responsive CSS Grid templates with columns, rows, gaps and copyable CSS code",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "grid",
+    "anim": "fade"
+  },
+  "keywords": "css grid generator grid layout builder responsive css grid grid template columns"
+}

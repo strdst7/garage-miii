@@ -1,0 +1,12 @@
+{
+  "id": "packing-slip",
+  "name": "Packing Slip",
+  "desc": "Shipment contents without prices",
+  "cat": "business",
+  "icon": {
+    "base": "receipt",
+    "motif": "coin",
+    "anim": "bob"
+  },
+  "keywords": "packing slip packing list shipping delivery note"
+}

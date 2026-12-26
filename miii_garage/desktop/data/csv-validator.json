@@ -1,0 +1,12 @@
+{
+  "id": "csv-validator",
+  "name": "CSV Validator",
+  "desc": "Find ragged rows, duplicate headers and parse errors",
+  "cat": "data",
+  "icon": {
+    "base": "table",
+    "motif": "check",
+    "anim": "draw"
+  },
+  "keywords": "csv validator validate csv csv lint check csv"
+}

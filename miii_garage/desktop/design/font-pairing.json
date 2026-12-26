@@ -1,0 +1,12 @@
+{
+  "id": "font-pairing",
+  "name": "Font Pairing",
+  "desc": "Try heading and body font combinations",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "ruler",
+    "anim": "out"
+  },
+  "keywords": "font pairing typography heading font body font specimen playground"
+}

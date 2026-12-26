@@ -1,0 +1,12 @@
+{
+  "id": "profit-margin",
+  "name": "Profit Margin Calculator",
+  "desc": "Margin, markup and profit from cost and price",
+  "cat": "business",
+  "icon": {
+    "base": "receipt",
+    "motif": "percent",
+    "anim": "pulse"
+  },
+  "keywords": "profit margin margin gross margin profit"
+}

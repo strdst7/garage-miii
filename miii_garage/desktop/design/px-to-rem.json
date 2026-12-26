@@ -1,0 +1,12 @@
+{
+  "id": "px-to-rem",
+  "name": "px ⇄ rem / em Converter",
+  "desc": "Pixels to rem and em (and back) for any root size",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "ruler",
+    "anim": "out"
+  },
+  "keywords": "px to rem rem to px px to em css units"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "neo-brutalism-generator",
+  "name": "Neo-Brutalism Generator",
+  "desc": "Thick borders, hard shadows and tactile states",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "neo brutalism brutalist hard shadow offset shadow border"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "csv-cleaner",
+  "name": "CSV Cleaner",
+  "desc": "Trim, dedupe, rename, split and convert columns",
+  "cat": "data",
+  "icon": {
+    "base": "table",
+    "motif": "filter",
+    "anim": "squeeze"
+  },
+  "keywords": "clean trim whitespace dedupe rename case"
+}

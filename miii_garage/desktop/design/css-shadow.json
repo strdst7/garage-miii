@@ -1,0 +1,12 @@
+{
+  "id": "css-shadow",
+  "name": "Shadow Generator",
+  "desc": "Layered CSS box-shadows with live preview",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "shadow box-shadow css elevation drop shadow"
+}

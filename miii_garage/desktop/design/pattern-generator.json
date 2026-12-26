@@ -1,0 +1,12 @@
+{
+  "id": "pattern-generator",
+  "name": "Pattern Generator",
+  "desc": "Dots, grids, stripes, waves, checks and geometric patterns",
+  "cat": "design",
+  "icon": {
+    "base": "palette",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "pattern seamless dots grid stripes geometric"
+}

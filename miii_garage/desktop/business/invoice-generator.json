@@ -1,0 +1,13 @@
+{
+  "id": "invoice-generator",
+  "name": "Invoice Generator",
+  "desc": "Professional invoices with line items, tax and discounts, saved as PDF",
+  "cat": "business",
+  "icon": {
+    "base": "receipt",
+    "motif": "coin",
+    "anim": "bob"
+  },
+  "keywords": "invoice bill billing freelance pdf invoice tax invoice",
+  "rank": 1
+}
