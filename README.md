@@ -146,7 +146,7 @@ GitHub Pages serves project sites from a sub-path (`/garage-miii/`), so absolute
 python3 remake/build-gh-pages.py docs /garage-miii   # output dir, base path
 ```
 
-The workflow `.github/workflows/pages.yml` runs that on every push to `main`, uploads `docs/` and deploys it with `actions/deploy-pages` (with `configure-pages` `enablement: true`, which turns Pages on the first time). `docs/` is **not committed** — it is generated in CI and gitignored.
+The workflow `.github/workflows/pages.yml` runs on every push to `main`: `node remake/fetch-wasm-assets.mjs` pulls the two WASM binaries that are too big for git (`pdfium.wasm` 5.1 MB, `avif_enc.wasm` 3.3 MB, checksum-verified from npm's CDN), `remake/build-gh-pages.py` builds `docs/`, then `actions/deploy-pages` publishes it. `docs/` and those two `.wasm` files are **not committed** — they are generated/fetched at build time and gitignored. Pages has to be enabled once in the repo: **Settings → Pages → Source = GitHub Actions**.
 
 ## Desktop workspace
 
