@@ -1,0 +1,430 @@
+[
+  {
+    "url": "https://garage-miii.example/_astro/pdf.worker.mjs",
+    "status": "missing"
+  },
+  {
+    "url": "https://garage-miii.example/",
+    "local": "//index.html",
+    "kind": "pages",
+    "contentType": "text/html",
+    "size": 31905,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/styles.css",
+    "local": "/styles.css",
+    "kind": "styles",
+    "contentType": "text/css",
+    "size": 29072,
+    "source": "live"
+  },
+  {
+    "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "local": "/_ext/static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 31853,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BOiM0JWs.js",
+    "local": "/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BOiM0JWs.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 31540,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap",
+    "local": "/_ext/fonts.googleapis.com/css2__4be0e2c8.css",
+    "kind": "styles",
+    "contentType": "text/css",
+    "size": 13268,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/theme-init.js",
+    "local": "/theme-init.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 343,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/favicon.svg",
+    "local": "/favicon.svg",
+    "kind": "images",
+    "contentType": "image/svg+xml",
+    "size": 670,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/telemetry.js",
+    "local": "/telemetry.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 4847,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yw.woff2",
+    "local": "/_ext/fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yw.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 27348,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwg.woff2",
+    "local": "/_ext/fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwg.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 31432,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/cdn-cgi/rum?",
+    "local": "/_remake/net/3d83d910b181.txt",
+    "kind": "api",
+    "contentType": "text/plain",
+    "size": 0,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/cdn-cgi/rum?",
+    "local": "/_remake/net/00bba50d881d.txt",
+    "kind": "api",
+    "contentType": "text/plain",
+    "size": 0,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/og-image.png",
+    "local": "/og-image.png",
+    "kind": "images",
+    "contentType": "image/png",
+    "size": 52883,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/manifest.webmanifest",
+    "local": "/manifest.webmanifest.bin",
+    "kind": "other",
+    "contentType": "application/manifest+json",
+    "size": 842,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/favicon.ico",
+    "local": "/favicon.ico",
+    "kind": "images",
+    "contentType": "image/vnd.microsoft.icon",
+    "size": 10153,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/favicon-48x48.png",
+    "local": "/favicon-48x48.png",
+    "kind": "images",
+    "contentType": "image/png",
+    "size": 3072,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/favicon-96x96.png",
+    "local": "/favicon-96x96.png",
+    "kind": "images",
+    "contentType": "image/png",
+    "size": 6623,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/icon-192.png",
+    "local": "/icon-192.png",
+    "kind": "images",
+    "contentType": "image/png",
+    "size": 1767,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/icon-180.png",
+    "local": "/icon-180.png",
+    "kind": "images",
+    "contentType": "image/png",
+    "size": 1607,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/llms.txt",
+    "local": "/llms.txt",
+    "kind": "other",
+    "contentType": "text/plain",
+    "size": 59224,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/llms-full.txt",
+    "local": "/llms-full.txt",
+    "kind": "other",
+    "contentType": "text/plain",
+    "size": 134988,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/icon-512.png",
+    "local": "/icon-512.png",
+    "kind": "images",
+    "contentType": "image/png",
+    "size": 5416,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/_astro/engine-image.Bv9Hg266.js",
+    "local": "/_astro/engine-image.Bv9Hg266.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 32204,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/_astro/engine-pdf.MiSLOof7.js",
+    "local": "/_astro/engine-pdf.MiSLOof7.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 52486,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/_astro/engine-data.CslX7Y7p.js",
+    "local": "/_astro/engine-data.CslX7Y7p.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 27394,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/_astro/engine-dev.BqiaVGKF.js",
+    "local": "/_astro/engine-dev.BqiaVGKF.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 64949,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/_astro/engine-text.DLz49K9f.js",
+    "local": "/_astro/engine-text.DLz49K9f.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 23784,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/_astro/engine-design.CQRrL6dF.js",
+    "local": "/_astro/engine-design.CQRrL6dF.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 23451,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/_astro/engine-files.B_RUKkmN.js",
+    "local": "/_astro/engine-files.B_RUKkmN.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 13996,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/_astro/engine-calc.C442Y3Ex.js",
+    "local": "/_astro/engine-calc.C442Y3Ex.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 43226,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/_astro/engine-business.BbujyPeq.js",
+    "local": "/_astro/engine-business.BbujyPeq.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 10930,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/_astro/engine-security.B-naqAGX.js",
+    "local": "/_astro/engine-security.B-naqAGX.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 21944,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/_astro/engine-media.enGyZGut.js",
+    "local": "/_astro/engine-media.enGyZGut.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 30798,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx3cwhsk.woff2",
+    "local": "/_ext/fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx3cwhsk.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 1640,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxTcwhsk.woff2",
+    "local": "/_ext/fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxTcwhsk.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 8872,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxPcwhsk.woff2",
+    "local": "/_ext/fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxPcwhsk.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 6836,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx_cwhsk.woff2",
+    "local": "/_ext/fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx_cwhsk.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 5888,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx7cwhsk.woff2",
+    "local": "/_ext/fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx7cwhsk.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 11624,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko70yyygA.woff2",
+    "local": "/_ext/fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko70yyygA.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 1716,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko50yyygA.woff2",
+    "local": "/_ext/fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko50yyygA.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 8352,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko40yyygA.woff2",
+    "local": "/_ext/fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko40yyygA.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 21728,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/_astro/vendor-jszip.B5yEc9pG.js",
+    "local": "/_astro/vendor-jszip.B5yEc9pG.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 97476,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/_astro/vendor-gif.CnQ3XFIa.js",
+    "local": "/_astro/vendor-gif.CnQ3XFIa.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 7345,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/_astro/vendor-pdf-lib.DaOZxQLy.js",
+    "local": "/_astro/vendor-pdf-lib.DaOZxQLy.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 429389,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/_astro/vendor-pdfjs.D7FhZtRO.js",
+    "local": "/_astro/vendor-pdfjs.D7FhZtRO.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 413695,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/_astro/vendor-diff.SELG1YgQ.js",
+    "local": "/_astro/vendor-diff.SELG1YgQ.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 3472,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/search-index.json",
+    "local": "/search-index.json",
+    "kind": "other",
+    "contentType": "application/json",
+    "size": 101786,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/sitemap-index.xml",
+    "local": "/sitemap-index.xml",
+    "kind": "other",
+    "contentType": "application/xml",
+    "size": 164,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/_astro/vendor-yaml.BccGX7PZ.js",
+    "local": "/_astro/vendor-yaml.BccGX7PZ.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 44021,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/_astro/vendor-sql.D7QY6izT.js",
+    "local": "/_astro/vendor-sql.D7QY6izT.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 293112,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/_astro/vendor-marked.B5D8JARp.js",
+    "local": "/_astro/vendor-marked.B5D8JARp.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 39474,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/_astro/vendor-codes.B5PeuyrS.js",
+    "local": "/_astro/vendor-codes.B5PeuyrS.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 93549,
+    "source": "live"
+  },
+  {
+    "url": "https://garage-miii.example/sitemap-0.xml",
+    "local": "/sitemap-0.xml",
+    "kind": "other",
+    "contentType": "application/xml",
+    "size": 86711,
+    "source": "live"
+  }
+]

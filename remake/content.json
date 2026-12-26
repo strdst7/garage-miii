@@ -1,0 +1,6765 @@
+{
+  "site": "https://garage-miii.example/",
+  "generatedAt": "2026-12-05T04:13:02.093Z",
+  "howToSwap": "Set a slot's `swap`, then run `remake apply`. Text and attributes: the new words. Images: a path to your file. Videos: a path to an MP4, or to a photo (it becomes a slow-zoom clip). Fonts: a Google Fonts family name (e.g. \"Inter\"). Links: the new URL. Forms: the address that should receive submissions. Colours: any CSS colour. Inline SVG logos: a path to your .svg. Leave `swap` null to keep the original.",
+  "summary": {
+    "total": 370,
+    "swapped": 26,
+    "yours": 7,
+    "groups": {
+      "Copy": {
+        "slots": 36,
+        "swapped": 6,
+        "words": 509
+      },
+      "Headlines": {
+        "slots": 27,
+        "swapped": 2,
+        "words": 97
+      },
+      "Buttons & menus": {
+        "slots": 164,
+        "swapped": 7,
+        "words": 515
+      },
+      "Fonts": {
+        "slots": 2,
+        "swapped": 0,
+        "words": 0
+      },
+      "Colours": {
+        "slots": 10,
+        "swapped": 0,
+        "words": 0
+      },
+      "Links & contact": {
+        "slots": 112,
+        "swapped": 2,
+        "words": 0
+      },
+      "Image descriptions": {
+        "slots": 7,
+        "swapped": 0,
+        "words": 0
+      },
+      "Search & sharing": {
+        "slots": 6,
+        "swapped": 3,
+        "words": 0
+      },
+      "Icons": {
+        "slots": 6,
+        "swapped": 6,
+        "words": 0
+      }
+    }
+  },
+  "slots": [
+    {
+      "id": "t-713e861e",
+      "kind": "text",
+      "group": "Copy",
+      "value": "What is Garage Miii? Garage Miii is a fast, privacy-first web toolbox combining 563 free browser-local utilities across 12 categories. Instead of uploading sensitive PDFs, images, spreadsheets or API tokens to remote servers, every tool runs directly inside your browser tab using WebAssembly, HTML5 Canvas, PDF-lib, Web Audio and the Web Crypto API. Updated December 3, 2026 by Garage Miii Engineering.",
+      "section": "section.jk-seo-block",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": "What is Garage Miii? Garage Miii is a fast, privacy-first web toolbox combining 563 free browser-local utilities across 12 categories. Instead of uploading sensitive PDFs, images, spreadsheets or API tokens to remote servers, every tool runs directly inside your browser tab using WebAssembly, HTML5 Canvas, PDF-lib, Web Audio and the Web Crypto API. Updated December 3, 2026 by Garage Miii Engineering.",
+      "status": "applied",
+      "appliedAt": "2026-12-24T17:05:44.513Z"
+    },
+    {
+      "id": "t-f15cf189",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Garage Miii is a browser-local online toolbox with 563 free tools across 12 categories: images, PDFs, data, developer utilities, text, design, files, calculators, business documents, social media, security and audio/video media. Every tool runs locally in your browser with zero uploads, no ads and no sign-up.",
+      "section": "section.jk-seo-block",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": "Garage Miii is a browser-local online toolbox with 563 free tools across 12 categories: images, PDFs, data, developer utilities, text, design, files, calculators, business documents, social media, security and audio/video media. Every tool runs locally in your browser with zero uploads, no ads and no sign-up.",
+      "status": "applied",
+      "appliedAt": "2026-12-24T17:05:44.553Z"
+    },
+    {
+      "id": "t-e7415ed6",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Cloud file suites require uploading your documents to third-party servers and often restrict free users to 2 to 20 tasks per day or add watermarks. Garage Miii runs offline on your own CPU with unlimited usage, zero watermarks, instant tool-to-tool chaining and complete privacy.",
+      "section": "section.jk-seo-block",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": "Cloud file suites require uploading your documents to third-party servers and often restrict free users to 2 to 20 tasks per day or add watermarks. Garage Miii runs offline on your own CPU with unlimited usage, zero watermarks, instant tool-to-tool chaining and complete privacy.",
+      "status": "applied",
+      "appliedAt": "2026-12-24T17:05:44.571Z"
+    },
+    {
+      "id": "t-ab54492c",
+      "kind": "text",
+      "group": "Copy",
+      "value": "No. Every tool on Garage Miii processes files and text strictly inside your local browser memory using HTML5 Canvas, PDF-lib, PDF.js, JSZip, Web Audio and the Web Crypto API. Zero bytes of your files leave your device.",
+      "section": "section.jk-seo-block",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": "No. Every tool on Garage Miii processes files and text strictly inside your local browser memory using HTML5 Canvas, PDF-lib, PDF.js, JSZip, Web Audio and the Web Crypto API. Zero bytes of your files leave your device.",
+      "status": "applied",
+      "appliedAt": "2026-12-24T17:05:44.587Z"
+    },
+    {
+      "id": "t-8a4d0edb",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Yes. After your first visit, Garage Miii caches core pages via its Progressive Web App service worker so tools continue working on Windows, macOS, Linux, iPhone and Android even with an unstable or offline connection.",
+      "section": "section.jk-seo-block",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": "Yes. After your first visit, Garage Miii caches core pages via its Progressive Web App service worker so tools continue working on Windows, macOS, Linux, iPhone and Android even with an unstable or offline connection.",
+      "status": "applied",
+      "appliedAt": "2026-12-24T17:05:44.602Z"
+    },
+    {
+      "id": "t-386dca20",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Edit images, merge or compress PDFs, inspect JSON and CSV datasets, generate invoices and encrypt files directly in your browser. No sign-up, no sponsor clutter, no daily caps.",
+      "section": "section.jk-home-grid",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-f3225b2c",
+      "kind": "text",
+      "group": "Copy",
+      "value": "563 free browser-local tools for images, PDFs, data, developer workflows, design, audio, video and security. Zero uploads, zero watermarks, works offline.",
+      "section": "footer.jk-footer",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-04807bf1",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Jump directly into the most popular browser-local utilities across all 12 hubs, or browse the",
+      "section": "section.jk-seo-block",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "node"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-8756b111",
+      "kind": "text",
+      "group": "Copy",
+      "value": "PNG · JPG · WebP · SVG · PDF · CSV · JSON · HAR · ZIP · MP3 · WAV · MP4 · JWT · URL",
+      "section": "div#jk-universal-drop",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-914374af",
+      "kind": "text",
+      "group": "Copy",
+      "value": "How client-side web APIs eliminate cloud upload risks for sensitive files.",
+      "section": "section.jk-seo-block",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-4c11ff1e",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Merge, split, compress, redact and convert PDFs with zero server uploads.",
+      "section": "section.jk-seo-block",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-3cfbb266",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Post images, captions, hashtags and character limits for every platform.",
+      "section": "section",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-9684d04f",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Create animated GIFs and extract video frames with zero ads or queues.",
+      "section": "section.jk-seo-block",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-d1061bb4",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Fast encoding, hashing, AES-256 encryption, JWT and regex workbench.",
+      "section": "section.jk-seo-block",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-2105a697",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Work with PDFs privately. Merge, split, organize, sign and convert.",
+      "section": "section",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-3731d0b4",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Batch compress unlimited WebP, JPEG, PNG and AVIF images locally.",
+      "section": "section.jk-seo-block",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-03b73df4",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Unlimited daily PDF tasks with no 2-file restriction or paywall.",
+      "section": "section.jk-seo-block",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-fba79a18",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Invoices, receipts, quotes and the numbers behind a business.",
+      "section": "section",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-9539cce9",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Formatters, encoders, decoders, generators and references.",
+      "section": "section",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-03e9048d",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Inspect and trim audio, extract video frames, make GIFs.",
+      "section": "section",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-c1f623d2",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Edit, convert, optimize and transform images locally.",
+      "section": "section",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-bcaba9b8",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Inspect, archive, rename, compare and analyze files.",
+      "section": "section",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-ac80144f",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Passwords, secrets, metadata removal and redaction.",
+      "section": "section",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-8ad1cac8",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Explore, clean, chart and convert CSV and JSON.",
+      "section": "section",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-1f417ff4",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Send outputs directly between tools in memory",
+      "section": "section.jk-seo-block",
+      "tag": "td",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-36b39c2a",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Color, gradients, CSS, SVG and typography.",
+      "section": "section",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-6cc65402",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Typically 2 to 20 files/day before paywall",
+      "section": "section.jk-seo-block",
+      "tag": "td",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-4351795d",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Unit converters and everyday calculators.",
+      "section": "section",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-eb289548",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Fails without high-speed upload bandwidth",
+      "section": "section.jk-seo-block",
+      "tag": "td",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-8766748e",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Write, clean, count and transform text.",
+      "section": "section",
+      "tag": "p",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-59e3c334",
+      "kind": "text",
+      "group": "Copy",
+      "value": "0 bytes uploaded (runs in browser RAM)",
+      "section": "section.jk-seo-block",
+      "tag": "td",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-4ac6e567",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Uploaded to third-party cloud servers",
+      "section": "section.jk-seo-block",
+      "tag": "td",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-ac675ce4",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Watermarks or forced account creation",
+      "section": "section.jk-seo-block",
+      "tag": "td",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-076d7079",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Download and re-upload at every step",
+      "section": "section.jk-seo-block",
+      "tag": "td",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-c2eb6c9a",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Garage Miii (Local Browser)",
+      "section": "section.jk-seo-block",
+      "tag": "th",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": "Garage Miii (Local Browser)",
+      "status": "applied",
+      "appliedAt": "2026-12-24T17:05:44.616Z"
+    },
+    {
+      "id": "t-52e621f8",
+      "kind": "text",
+      "group": "Copy",
+      "value": "Works offline via PWA cache",
+      "section": "section.jk-seo-block",
+      "tag": "td",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-e3777281",
+      "kind": "text",
+      "group": "Headlines",
+      "value": "Why teams switch from cloud upload sites to Garage Miii",
+      "section": "section.jk-seo-block",
+      "tag": "h2",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": "Why teams switch from cloud upload sites to Garage Miii",
+      "status": "applied",
+      "appliedAt": "2026-12-24T17:05:44.626Z"
+    },
+    {
+      "id": "t-0b0d7999",
+      "kind": "text",
+      "group": "Headlines",
+      "value": "Garage Miii: 563 Free Online Browser Tools, No Upload",
+      "section": "page",
+      "tag": "title",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": "Garage Miii: 563 Free Online Browser Tools, No Upload",
+      "status": "applied",
+      "appliedAt": "2026-12-24T17:05:44.648Z"
+    },
+    {
+      "id": "t-21d7bd7e",
+      "kind": "text",
+      "group": "Headlines",
+      "value": "563 free browser tools. Zero file uploads.",
+      "section": "section.jk-home-grid",
+      "tag": "h1",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-9330d01a",
+      "kind": "text",
+      "group": "Headlines",
+      "value": "Popular comparison guides & alternatives",
+      "section": "section.jk-seo-block",
+      "tag": "h2",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-0724c3ab",
+      "kind": "text",
+      "group": "Headlines",
+      "value": "Local Browser Privacy Architecture",
+      "section": "section.jk-seo-block",
+      "tag": "h3",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-a537a747",
+      "kind": "text",
+      "group": "Headlines",
+      "value": "Most searched tools by category",
+      "section": "section.jk-seo-block",
+      "tag": "h2",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-fe083ae4",
+      "kind": "text",
+      "group": "Headlines",
+      "value": "Free Local iLovePDF Alternative",
+      "section": "section.jk-seo-block",
+      "tag": "h3",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-cbaa758c",
+      "kind": "text",
+      "group": "Headlines",
+      "value": "Free Local Smallpdf Alternative",
+      "section": "section.jk-seo-block",
+      "tag": "h3",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-ad8b9556",
+      "kind": "text",
+      "group": "Headlines",
+      "value": "Ad-Free Local Ezgif Alternative",
+      "section": "section.jk-seo-block",
+      "tag": "h3",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-a1fb98e1",
+      "kind": "text",
+      "group": "Headlines",
+      "value": "TinyPNG & Squoosh Alternative",
+      "section": "section.jk-seo-block",
+      "tag": "h3",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-e1c3e030",
+      "kind": "text",
+      "group": "Headlines",
+      "value": "Modern CyberChef Alternative",
+      "section": "section.jk-seo-block",
+      "tag": "h3",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-c6716ee9",
+      "kind": "text",
+      "group": "Headlines",
+      "value": "Drop any file or paste text",
+      "section": "div#jk-universal-drop",
+      "tag": "h2",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-e466bfa9",
+      "kind": "text",
+      "group": "Headlines",
+      "value": "Frequently asked questions",
+      "section": "section.jk-seo-block",
+      "tag": "h2",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-ccc5d006",
+      "kind": "text",
+      "group": "Headlines",
+      "value": "Explore all 12 categories",
+      "section": "section",
+      "tag": "h2",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-0c2f949d",
+      "kind": "text",
+      "group": "Headlines",
+      "value": "Social media tools",
+      "section": "section",
+      "tag": "h3",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        },
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-c125a71d",
+      "kind": "text",
+      "group": "Headlines",
+      "value": "Privacy & security",
+      "section": "section",
+      "tag": "h3",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        },
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-60c92be6",
+      "kind": "text",
+      "group": "Headlines",
+      "value": "Instant Launchpad",
+      "section": "section.jk-home-grid",
+      "tag": "h2",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-9068d9b6",
+      "kind": "text",
+      "group": "Headlines",
+      "value": "Developer tools",
+      "section": "section",
+      "tag": "h3",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        },
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-20953a40",
+      "kind": "text",
+      "group": "Headlines",
+      "value": "Business tools",
+      "section": "section",
+      "tag": "h3",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        },
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-bfa58974",
+      "kind": "text",
+      "group": "Headlines",
+      "value": "Design tools",
+      "section": "section",
+      "tag": "h3",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        },
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-2a9d5201",
+      "kind": "text",
+      "group": "Headlines",
+      "value": "Image tools",
+      "section": "section",
+      "tag": "h3",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        },
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-fdfa57c8",
+      "kind": "text",
+      "group": "Headlines",
+      "value": "Media tools",
+      "section": "section",
+      "tag": "h3",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        },
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-fdfaed3e",
+      "kind": "text",
+      "group": "Headlines",
+      "value": "Data tools",
+      "section": "section",
+      "tag": "h3",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        },
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-c5d671c5",
+      "kind": "text",
+      "group": "Headlines",
+      "value": "Text tools",
+      "section": "section",
+      "tag": "h3",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        },
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-1887eb08",
+      "kind": "text",
+      "group": "Headlines",
+      "value": "File tools",
+      "section": "section",
+      "tag": "h3",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        },
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-b3379aee",
+      "kind": "text",
+      "group": "Headlines",
+      "value": "PDF tools",
+      "section": "section",
+      "tag": "h3",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        },
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-b6c06577",
+      "kind": "text",
+      "group": "Headlines",
+      "value": "Utilities",
+      "section": "section",
+      "tag": "h3",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        },
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-573e3e5b",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "AI Token Counter & Cost Estimator Estimate LLM token counts and API costs for GPT, Claude and Gemini prompts locally",
+      "section": "section.jk-home-grid",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-b3acebd8",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "PDF Editor Add text, images and signatures, fill forms, organize pages and redact PDFs",
+      "section": "section.jk-home-grid",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-2145708b",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "How is Garage Miii different from cloud suites like iLovePDF, Smallpdf or TinyPNG?",
+      "section": "section.jk-seo-block",
+      "tag": "summary",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": "How is Garage Miii different from cloud suites like iLovePDF, Smallpdf or TinyPNG?",
+      "status": "applied",
+      "appliedAt": "2026-12-24T17:05:44.678Z"
+    },
+    {
+      "id": "t-e46c0b2a",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Unlock PDF Remove a PDF’s password or printing/copying restrictions",
+      "section": "section.jk-home-grid",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-c30e50a1",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Image Compressor Make images smaller with a live quality preview",
+      "section": "section.jk-home-grid",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-c9405078",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "What is Garage Miii and how many free tools does it include?",
+      "section": "section.jk-seo-block",
+      "tag": "summary",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": "What is Garage Miii and how many free tools does it include?",
+      "status": "applied",
+      "appliedAt": "2026-12-24T17:05:44.705Z"
+    },
+    {
+      "id": "t-85f0f810",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Photo Editor Crop, adjust, filter, annotate and layer photos",
+      "section": "section.jk-home-grid",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-2e3ea18f",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "JSON Formatter Beautify or minify JSON with your indentation",
+      "section": "section.jk-home-grid",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-cbecc929",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "JSON to TypeScript Generate interfaces from a JSON sample",
+      "section": "section.jk-home-grid",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-322f4721",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Do my PDFs, images or code ever get uploaded to a server?",
+      "section": "section.jk-seo-block",
+      "tag": "summary",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-457448a9",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Image Converter Convert between PNG, JPEG, WebP and AVIF",
+      "section": "section.jk-home-grid",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-7b5d8182",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Split PDF Split by ranges, every page or every N pages",
+      "section": "section.jk-home-grid",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-43b33b25",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Regex Tester Live matching, capture groups and replace",
+      "section": "section.jk-home-grid",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-4816ff0f",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Does Garage Miii work offline and on mobile devices?",
+      "section": "section.jk-seo-block",
+      "tag": "summary",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": "Does Garage Miii work offline and on mobile devices?",
+      "status": "applied",
+      "appliedAt": "2026-12-24T17:05:44.715Z"
+    },
+    {
+      "id": "t-68472c80",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Merge PDF Combine multiple PDFs in any order",
+      "section": "section.jk-home-grid",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-4c2bfdf6",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Compress PDF Reduce PDF file size locally",
+      "section": "section.jk-home-grid",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [
+        "their words"
+      ],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-ad4f6233",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "AI Token Counter & Cost Estimator",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        },
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-89217556",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "X / Twitter Post Image (1600×900)",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-7d7747fc",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "complete 563-tool A-Z directory",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-5aa885e4",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Technical Privacy & SEO Guides",
+      "section": "footer.jk-footer",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-dab44deb",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "X / Twitter Header (1500×500)",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-f292912f",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Instagram Story (1080×1920)",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-ba191f31",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Quote / Estimate Generator",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-4b238e15",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Instagram Post (1080×1080)",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-0a53ac96",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "All 16 Cloud Alternatives",
+      "section": "footer.jk-footer",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-9782de61",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Profit Margin Calculator",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-0cd0f463",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Contact & Request a Tool",
+      "section": "footer.jk-footer",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-bbfc440d",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Contact & Tool Requests",
+      "section": "aside#jk-sidebar",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-a0f7553a",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Aspect Ratio Calculator",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-1e0e37aa",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Garage Miii vs Cloud Tools",
+      "section": "footer.jk-footer",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": "Garage Miii vs Cloud Tools",
+      "status": "applied",
+      "appliedAt": "2026-12-24T17:05:44.743Z"
+    },
+    {
+      "id": "t-a98d07d8",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "All 563 Tools Directory",
+      "section": "footer.jk-footer",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-98b4ceed",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Add to Google Favorites",
+      "section": "footer.jk-footer",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-33f3872d",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Search 563 tools... ⌘K",
+      "section": "aside#jk-sidebar",
+      "tag": "button",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-0639dbde",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Search 563 tools (⌘K)",
+      "section": "div#jk-universal-drop",
+      "tag": "button",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-861c14f6",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Batch Image Processor",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-b483eb74",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Duplicate File Finder",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-07a0f091",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Simple Bill Generator",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-16f5180d",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Video Frame Extractor",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-161640fd",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "CyberChef Alternative",
+      "section": "footer.jk-footer",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-4705cda9",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Privacy & SEO Guides",
+      "section": "nav.jk-sidebar-nav",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-27ad7c16",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Paste from clipboard",
+      "section": "div#jk-universal-drop",
+      "tag": "button",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-e8357dfd",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Social Image Resizer",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-279518d5",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Unlimited free usage",
+      "section": "section.jk-seo-block",
+      "tag": "td",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-32f71cd5",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Watermarks & sign-up",
+      "section": "section.jk-seo-block",
+      "tag": "td",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-26d3e221",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "iLovePDF Alternative",
+      "section": "footer.jk-footer",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-c89f2e19",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Smallpdf Alternative",
+      "section": "footer.jk-footer",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-dfd3d9de",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Redact PDF (secure)",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        },
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-f8ecc258",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Mock Data Generator",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-7f24c4eb",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Timestamp Converter",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        },
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-3862326c",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Cloud Upload Suites",
+      "section": "section.jk-seo-block",
+      "tag": "th",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-1ff67290",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Offline reliability",
+      "section": "section.jk-seo-block",
+      "tag": "td",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-d26085cd",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "TinyPNG Alternative",
+      "section": "footer.jk-footer",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-c5a6d38a",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Cloud Alternatives",
+      "section": "nav.jk-sidebar-nav",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-c9d40553",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "JSON to TypeScript",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        },
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-0fd3c1ac",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Gradient Generator",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-5b850009",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "File Type Detector",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-798e828a",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "File Size Analyzer",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-231c212b",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Social Image Maker",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-04d7b8f5",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Password Generator",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-31f8cad9",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Screenshot Studio",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-12c76614",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Character Counter",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-1c2f6a3d",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Palette Generator",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-8a5e3e3e",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "QR Code Generator",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        },
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        },
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-080483e6",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Compound Interest",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-df1a390d",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Invoice Generator",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-e49447fe",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Receipt Generator",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-dd434635",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Daily task limits",
+      "section": "section.jk-seo-block",
+      "tag": "td",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-ef529315",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Guides & Compare",
+      "section": "nav.jk-sidebar-nav",
+      "tag": "div",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-dc5876e2",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Browse all 563 →",
+      "section": "section.jk-home-grid",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-8a9ec7eb",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Image Compressor",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-988a07a0",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Markdown Preview",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-da30ded8",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Contrast Checker",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-a84cc338",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Shadow Generator",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-d753f51d",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Length Converter",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-7f7418b1",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Weight Converter",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-115f1c59",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Video Thumbnails",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-c7af44e6",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Skip to content",
+      "section": "page",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-f343f4cc",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "vs Cloud Suites",
+      "section": "nav.jk-sidebar-nav",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-801956ce",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Image Converter",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-1d4c5ffa",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Remove Metadata",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        },
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-7b80f17d",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Markdown Editor",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-6dedd5f4",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Audio Inspector",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-bd5f3cbc",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Waveform Viewer",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-eaad6816",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Developer Tools",
+      "section": "footer.jk-footer",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-0a27b0d6",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "About Garage Miii",
+      "section": "aside#jk-sidebar",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        },
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": "About Garage Miii",
+      "status": "applied",
+      "appliedAt": "2026-12-24T17:05:44.820Z"
+    },
+    {
+      "id": "t-b4a9db24",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Privacy Center",
+      "section": "aside#jk-sidebar",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        },
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-b3cb2771",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "JSON Formatter",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        },
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-e7fc7d6b",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "UUID Generator",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        },
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-2990bbba",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Base64 Encoder",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        },
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-bd0d3229",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Case Converter",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-f4b9941a",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "File Inspector",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-bad23f2f",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Unit Converter",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-0dc07457",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Unix Timestamp",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-50f23aeb",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Expense Report",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-dc012451",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Video Metadata",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-972150d1",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Developer 149",
+      "section": "nav.jk-sidebar-nav",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-659494af",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Choose a file",
+      "section": "div#jk-universal-drop",
+      "tag": "button",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-c12da8b0",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Image Resizer",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-49452dc0",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "PDF to Images",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        },
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-351f593e",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Images to PDF",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        },
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-8310c358",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Text Analyzer",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-93ad4c03",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Border Radius",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-147c206c",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "ZIP Extractor",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-300aa97d",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Audio Trimmer",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-7f8f753a",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Tool chaining",
+      "section": "section.jk-seo-block",
+      "tag": "td",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-4b9acc7f",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "llms-full.txt",
+      "section": "footer.jk-footer",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-ce372431",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "All Tools563",
+      "section": "nav.jk-sidebar-nav",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-0bfdd635",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Utilities 93",
+      "section": "nav.jk-sidebar-nav",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-f4837e1c",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Garage Miii",
+      "section": "header.jk-topbar",
+      "tag": "nav",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": "Garage Miii",
+      "status": "applied",
+      "appliedAt": "2026-12-24T17:05:44.841Z"
+    },
+    {
+      "id": "t-54e5314c",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Photo Editor",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-54c0256f",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Compress PDF",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-c22af87b",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "CSV Analyzer",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-a6e1b1db",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Regex Tester",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-3d835409",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Diff Checker",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-fe780c69",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Word Counter",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-c4add1ec",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Text Cleaner",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-13b1313a",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Color Picker",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-3efe5364",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Font Pairing",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-2075597f",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Batch Rename",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-8fa6d68e",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Packing Slip",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-d06b2ca7",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Video to GIF",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-ade4392b",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "File privacy",
+      "section": "section.jk-seo-block",
+      "tag": "td",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-f7c86026",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Terms of Use",
+      "section": "footer.jk-footer",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-407a2f10",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Business 36",
+      "section": "nav.jk-sidebar-nav",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-01936f2a",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Security 38",
+      "section": "nav.jk-sidebar-nav",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-ab502327",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "JSON Studio",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-91db93c1",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "CSV Cleaner",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-a47c190c",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "ZIP Creator",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-dd33140c",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "URL Cleaner",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        },
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-99f9261a",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "JWT Decoder",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-b70da1a1",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Image Tools",
+      "section": "footer.jk-footer",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-718b9b28",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Media Tools",
+      "section": "footer.jk-footer",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-f075e98d",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Categories",
+      "section": "nav.jk-sidebar-nav",
+      "tag": "div",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-c20b2320",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Images 100",
+      "section": "nav.jk-sidebar-nav",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-5bab9ae2",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "PDF Editor",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-99815f97",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Unlock PDF",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        },
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-1d22156b",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "CSV Studio",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-d657e5e0",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "CSV Charts",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-be4df897",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Type Scale",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-b7f02156",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Trim Video",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-a1c8bc47",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Capability",
+      "section": "section.jk-seo-block",
+      "tag": "th",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-718c309e",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Data Tools",
+      "section": "footer.jk-footer",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-97d0f465",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Text Tools",
+      "section": "footer.jk-footer",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-7c2c53ba",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Favorites",
+      "section": "nav.jk-sidebar-nav",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-515e89f6",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Design 49",
+      "section": "nav.jk-sidebar-nav",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-aa6b5dd1",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Social 34",
+      "section": "nav.jk-sidebar-nav",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-b9965015",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Merge PDF",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-24fc3061",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Split PDF",
+      "section": "section.jk-seo-block",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-87ae198e",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "PDF Tools",
+      "section": "footer.jk-footer",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-2b582a9d",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Garage Miii",
+      "section": "aside#jk-sidebar",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": "Garage Miii",
+      "status": "applied",
+      "appliedAt": "2026-12-24T17:05:44.850Z"
+    },
+    {
+      "id": "t-5d5eca31",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Files 18",
+      "section": "nav.jk-sidebar-nav",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-3b7e949f",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Media 42",
+      "section": "nav.jk-sidebar-nav",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-4b058728",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Settings",
+      "section": "aside#jk-sidebar",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-7f3275f7",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "llms.txt",
+      "section": "footer.jk-footer",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-88a20f60",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Data 41",
+      "section": "nav.jk-sidebar-nav",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-8f1b99bf",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Text 72",
+      "section": "nav.jk-sidebar-nav",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-50e888fe",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Recent",
+      "section": "nav.jk-sidebar-nav",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-d93877fe",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "PDF 61",
+      "section": "nav.jk-sidebar-nav",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-c646a2c9",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Search",
+      "section": "header.jk-topbar",
+      "tag": "button",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-4eaf7c92",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Theme",
+      "section": "header.jk-topbar",
+      "tag": "button",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-52f50eae",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Home",
+      "section": "nav.jk-sidebar-nav",
+      "tag": "a",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-00c6075a",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Menu",
+      "section": "header.jk-topbar",
+      "tag": "button",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-304ff7fb",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "None",
+      "section": "section.jk-seo-block",
+      "tag": "td",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "t-caa03a5e",
+      "kind": "text",
+      "group": "Buttons & menus",
+      "value": "Esc",
+      "section": "div#jk-cmd-modal",
+      "tag": "button",
+      "where": [
+        {
+          "file": "site/index.html",
+          "mode": "inner"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "i-1581f539",
+      "kind": "image",
+      "group": "Photos",
+      "value": "/og-image.png",
+      "files": [
+        "/og-image.png"
+      ],
+      "width": 1200,
+      "height": 630,
+      "alt": "",
+      "shown": false,
+      "section": "",
+      "source": "live",
+      "where": [],
+      "flags": [
+        "their photo"
+      ],
+      "swap": "/workspace/remakes/garage-miii/brand/og-image.png",
+      "status": "applied",
+      "appliedAt": "2026-12-24T17:05:45.176Z"
+    },
+    {
+      "id": "ff-d7ef6596",
+      "kind": "font",
+      "group": "Fonts",
+      "value": "Plus Jakarta Sans",
+      "weights": [
+        "400",
+        "500",
+        "600",
+        "700",
+        "800"
+      ],
+      "files": [
+        "/_ext/fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko70yyygA.woff2",
+        "/_ext/fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko50yyygA.woff2",
+        "/_ext/fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko40yyygA.woff2",
+        "/_ext/fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yw.woff2"
+      ],
+      "license": "free (open font license)",
+      "where": [],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "ff-63cd1b5c",
+      "kind": "font",
+      "group": "Fonts",
+      "value": "JetBrains Mono",
+      "weights": [
+        "500",
+        "700"
+      ],
+      "files": [
+        "/_ext/fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx3cwhsk.woff2",
+        "/_ext/fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxTcwhsk.woff2",
+        "/_ext/fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxPcwhsk.woff2",
+        "/_ext/fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx_cwhsk.woff2",
+        "/_ext/fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx7cwhsk.woff2",
+        "/_ext/fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwg.woff2"
+      ],
+      "license": "free (open font license)",
+      "where": [],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "c-caae40de",
+      "kind": "color",
+      "group": "Colours",
+      "value": "rgba(34,197,94,0.16)",
+      "uses": 2,
+      "where": [],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "c-58a5df5d",
+      "kind": "color",
+      "group": "Colours",
+      "value": "rgba(17,19,24,0.45)",
+      "uses": 2,
+      "where": [],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "c-7e6529f6",
+      "kind": "color",
+      "group": "Colours",
+      "value": "#ffffff",
+      "uses": 7,
+      "where": [],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "c-95e857b9",
+      "kind": "color",
+      "group": "Colours",
+      "value": "#111318",
+      "uses": 5,
+      "where": [],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "c-b34864a6",
+      "kind": "color",
+      "group": "Colours",
+      "value": "#3d4250",
+      "uses": 2,
+      "where": [],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "c-c4b372c3",
+      "kind": "color",
+      "group": "Colours",
+      "value": "#5b6273",
+      "uses": 2,
+      "where": [],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "c-d10a2c6f",
+      "kind": "color",
+      "group": "Colours",
+      "value": "#d8d5cc",
+      "uses": 2,
+      "where": [],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "c-c3b93e7f",
+      "kind": "color",
+      "group": "Colours",
+      "value": "#2563eb",
+      "uses": 2,
+      "where": [],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "c-7af6125a",
+      "kind": "color",
+      "group": "Colours",
+      "value": "#faf9f6",
+      "uses": 1,
+      "where": [],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "c-e475880e",
+      "kind": "color",
+      "group": "Colours",
+      "value": "#f2f0ea",
+      "uses": 1,
+      "where": [],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-3882e290",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Other links",
+      "value": "https://www.google.com/preferences/favorites?q=garage-miii.example",
+      "label": "Add to Google Favorites",
+      "section": "footer.jk-footer",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": "https://www.google.com/preferences/favorites?q=garage-miii.example",
+      "status": "applied",
+      "appliedAt": "2026-12-24T17:05:45.195Z"
+    },
+    {
+      "id": "l-151f15bf",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/compare/garage-miii-vs-cloud-tools/",
+      "label": "vs Cloud Suites",
+      "section": "nav.jk-sidebar-nav",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": "/compare/garage-miii-vs-cloud-tools/",
+      "status": "applied",
+      "appliedAt": "2026-12-24T17:05:45.206Z"
+    },
+    {
+      "id": "l-a16d6493",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/alternatives/cyberchef-alternative/",
+      "label": "Modern CyberChef AlternativeFast encoding, hashing, AES-256 encryption, JWT and ",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-9569367b",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/alternatives/ilovepdf-alternative/",
+      "label": "Free Local iLovePDF AlternativeMerge, split, compress, redact and convert PDFs w",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-ad21e48f",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/alternatives/smallpdf-alternative/",
+      "label": "Free Local Smallpdf AlternativeUnlimited daily PDF tasks with no 2-file restrict",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-b2b2025b",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/alternatives/tinypng-alternative/",
+      "label": "TinyPNG & Squoosh AlternativeBatch compress unlimited WebP, JPEG, PNG and AVIF i",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-f8addd61",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/alternatives/ezgif-alternative/",
+      "label": "Ad-Free Local Ezgif AlternativeCreate animated GIFs and extract video frames wit",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-3d6b5dad",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/guides/private-browser-tools/",
+      "label": "Local Browser Privacy ArchitectureHow client-side web APIs eliminate cloud uploa",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-ade916bf",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/instagram-story-image/",
+      "label": "Instagram Story (1080×1920)",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-ccc37c5f",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/social-image-resizer/",
+      "label": "Social Image Resizer",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-e276034c",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/instagram-post-image/",
+      "label": "Instagram Post (1080×1080)",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-0119dcc8",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/mock-data-generator/",
+      "label": "Mock Data Generator",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-03dea2f8",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/timestamp-converter/",
+      "label": "Timestamp Converter",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-0a1e92bb",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/json-to-typescript/",
+      "label": "JSON to TypeScript Generate interfaces from a JSON sample",
+      "section": "section.jk-home-grid",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-c5e7aea3",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/gradient-generator/",
+      "label": "Gradient Generator",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-70e26a31",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/file-type-detector/",
+      "label": "File Type Detector",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-f382958c",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/file-size-analyzer/",
+      "label": "File Size Analyzer",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-e2bac031",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/social-image-maker/",
+      "label": "Social Image Maker",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-04329194",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/password-generator/",
+      "label": "Password Generator",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-0ec0d3a8",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/screenshot-studio/",
+      "label": "Screenshot Studio",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-13511d71",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/character-counter/",
+      "label": "Character Counter",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-5c98879e",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/palette-generator/",
+      "label": "Palette Generator",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-68a13391",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/compound-interest/",
+      "label": "Compound Interest",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-7e19c99a",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/invoice-generator/",
+      "label": "Invoice Generator",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-af46443f",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/receipt-generator/",
+      "label": "Receipt Generator",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-e6df0146",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/ai-token-counter/",
+      "label": "AI Token Counter & Cost Estimator Estimate LLM token counts and API costs for GP",
+      "section": "section.jk-home-grid",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-60d0a4af",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/markdown-preview/",
+      "label": "Markdown Preview",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-97e62e2f",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/contrast-checker/",
+      "label": "Contrast Checker",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-6d8e7fbc",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/length-converter/",
+      "label": "Length Converter",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-12a2a7e8",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/weight-converter/",
+      "label": "Weight Converter",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-c3707552",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/video-thumbnails/",
+      "label": "Video Thumbnails",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-e2337659",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/remove-metadata/",
+      "label": "Remove Metadata",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-b7dfdf58",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/markdown-editor/",
+      "label": "Markdown Editor",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-53df636e",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/duplicate-files/",
+      "label": "Duplicate File Finder",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-783ddb1b",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/quote-generator/",
+      "label": "Quote / Estimate Generator",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-e7cd18a1",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/audio-inspector/",
+      "label": "Audio Inspector",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-5266817e",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/video-inspector/",
+      "label": "Video Metadata",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-53dbaef3",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/image-compress/",
+      "label": "Image Compressor Make images smaller with a live quality preview",
+      "section": "section.jk-home-grid",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-d0dda068",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/json-formatter/",
+      "label": "JSON Formatter Beautify or minify JSON with your indentation",
+      "section": "section.jk-home-grid",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-e33ba1be",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/uuid-generator/",
+      "label": "UUID Generator",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-1acef634",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/case-converter/",
+      "label": "Case Converter",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-f52c8f89",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/file-inspector/",
+      "label": "File Inspector",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-62c4ae72",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/unit-converter/",
+      "label": "Unit Converter",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-092e7626",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/unix-timestamp/",
+      "label": "Unix Timestamp",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-4b0d4798",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/bill-generator/",
+      "label": "Simple Bill Generator",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-58c2b844",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/expense-report/",
+      "label": "Expense Report",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-c540e0fd",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/x-header-image/",
+      "label": "X / Twitter Header (1500×500)",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-4807d8e9",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/audio-waveform/",
+      "label": "Waveform Viewer",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-6268ed7e",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/image-convert/",
+      "label": "Image Converter Convert between PNG, JPEG, WebP and AVIF",
+      "section": "section.jk-home-grid",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-b4fca9cc",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/pdf-to-images/",
+      "label": "PDF to Images",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-0db23e02",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/images-to-pdf/",
+      "label": "Images to PDF",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-53b7bb93",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/text-analyzer/",
+      "label": "Text Analyzer",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-c9785e9e",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/border-radius/",
+      "label": "Border Radius",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-51afb71a",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/profit-margin/",
+      "label": "Profit Margin Calculator",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-4320cff6",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/audio-trimmer/",
+      "label": "Audio Trimmer",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-3d78a20d",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/photo-editor/",
+      "label": "Photo Editor Crop, adjust, filter, annotate and layer photos",
+      "section": "section.jk-home-grid",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-336deb4c",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/pdf-compress/",
+      "label": "Compress PDF Reduce PDF file size locally",
+      "section": "section.jk-home-grid",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-45facdcc",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/regex-tester/",
+      "label": "Regex Tester Live matching, capture groups and replace",
+      "section": "section.jk-home-grid",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-b9a7518f",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/image-resize/",
+      "label": "Image Resizer",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-bce126f4",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/csv-analyzer/",
+      "label": "CSV Analyzer",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-17593b1c",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/diff-checker/",
+      "label": "Diff Checker",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-e32b34b8",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/word-counter/",
+      "label": "Word Counter",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-c6ad6db3",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/text-cleaner/",
+      "label": "Text Cleaner",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-d66e7503",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/font-pairing/",
+      "label": "Font Pairing",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-45032ce0",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/batch-images/",
+      "label": "Batch Image Processor",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-c391d2a0",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/batch-rename/",
+      "label": "Batch Rename",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-fc4ed1fa",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/qr-generator/",
+      "label": "QR Code Generator",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-b12e2899",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/aspect-ratio/",
+      "label": "Aspect Ratio Calculator",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-ab209493",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/packing-slip/",
+      "label": "Packing Slip",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-de83f8f0",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/x-post-image/",
+      "label": "X / Twitter Post Image (1600×900)",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-ba25270b",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/video-frames/",
+      "label": "Video Frame Extractor",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-0c17115b",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/video-to-gif/",
+      "label": "Video to GIF",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-36210d2a",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/json-studio/",
+      "label": "JSON Studio",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-2a6c2fb2",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/csv-cleaner/",
+      "label": "CSV Cleaner",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-96ef1f4c",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/color-tools/",
+      "label": "Color Picker",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-d5f28549",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/url-cleaner/",
+      "label": "URL Cleaner",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-e29bf45f",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/jwt-decoder/",
+      "label": "JWT Decoder",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-4e037a77",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/pdf-editor/",
+      "label": "PDF Editor Add text, images and signatures, fill forms, organize pages and redac",
+      "section": "section.jk-home-grid",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-b61e03b8",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/pdf-unlock/",
+      "label": "Unlock PDF Remove a PDF’s password or printing/copying restrictions",
+      "section": "section.jk-home-grid",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-4be9d887",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/pdf-redact/",
+      "label": "Redact PDF (secure)",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-beb00fe4",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/csv-studio/",
+      "label": "CSV Studio",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-3f063e2d",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/css-shadow/",
+      "label": "Shadow Generator",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-ac66520a",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/type-scale/",
+      "label": "Type Scale",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-644ed64d",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/zip-create/",
+      "label": "ZIP Creator",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-9883b19d",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/video-trim/",
+      "label": "Trim Video",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-184e32fe",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/pdf-merge/",
+      "label": "Merge PDF Combine multiple PDFs in any order",
+      "section": "section.jk-home-grid",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-20589b66",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/pdf-split/",
+      "label": "Split PDF Split by ranges, every page or every N pages",
+      "section": "section.jk-home-grid",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-373adb8c",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/csv-chart/",
+      "label": "CSV Charts",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-a4ca41e3",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/zip-tool/",
+      "label": "ZIP Extractor",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-8091096b",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/alternatives/",
+      "label": "Cloud Alternatives",
+      "section": "nav.jk-sidebar-nav",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-209fc93e",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/tools/base64/",
+      "label": "Base64 Encoder",
+      "section": "section.jk-seo-block",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-3404052c",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/all-tools/",
+      "label": "All Tools563",
+      "section": "nav.jk-sidebar-nav",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-a69588c4",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/favorites/",
+      "label": "Favorites",
+      "section": "nav.jk-sidebar-nav",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-f69ef38d",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/developer/",
+      "label": "Developer 149",
+      "section": "nav.jk-sidebar-nav",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-51c8a7ef",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/utilities/",
+      "label": "Utilities 93",
+      "section": "nav.jk-sidebar-nav",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-30a52649",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/business/",
+      "label": "Business 36",
+      "section": "nav.jk-sidebar-nav",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-236e4c8d",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/security/",
+      "label": "Security 38",
+      "section": "nav.jk-sidebar-nav",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-179eaa0c",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/settings/",
+      "label": "Settings",
+      "section": "aside#jk-sidebar",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-53e54553",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/contact/",
+      "label": "Contact & Tool Requests",
+      "section": "aside#jk-sidebar",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-7392882b",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/privacy/",
+      "label": "Privacy Center",
+      "section": "aside#jk-sidebar",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-74bbdc9e",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/recent/",
+      "label": "Recent",
+      "section": "nav.jk-sidebar-nav",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-51763ddd",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/images/",
+      "label": "Images 100",
+      "section": "nav.jk-sidebar-nav",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-a6dec91d",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/design/",
+      "label": "Design 49",
+      "section": "nav.jk-sidebar-nav",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-6889a25e",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/social/",
+      "label": "Social 34",
+      "section": "nav.jk-sidebar-nav",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-0786bc00",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/guides/",
+      "label": "Privacy & SEO Guides",
+      "section": "nav.jk-sidebar-nav",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-e58478ba",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/files/",
+      "label": "Files 18",
+      "section": "nav.jk-sidebar-nav",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-39c9e383",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/media/",
+      "label": "Media 42",
+      "section": "nav.jk-sidebar-nav",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-3c8c1b08",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/about/",
+      "label": "About Garage Miii",
+      "section": "aside#jk-sidebar",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-72e59366",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/terms/",
+      "label": "Terms of Use",
+      "section": "footer.jk-footer",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-3fc5f203",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/data/",
+      "label": "Data 41",
+      "section": "nav.jk-sidebar-nav",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-ce43d356",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/text/",
+      "label": "Text 72",
+      "section": "nav.jk-sidebar-nav",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "l-58fd06b1",
+      "kind": "link",
+      "group": "Links & contact",
+      "category": "Pages not remade",
+      "value": "/pdf/",
+      "label": "PDF 61",
+      "section": "nav.jk-sidebar-nav",
+      "where": [
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        },
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "a-ca46ba50",
+      "kind": "attr",
+      "group": "Image descriptions",
+      "attr": "placeholder",
+      "value": "Search 563 tools (e.g. compress image, merge pdf, jwt, cron)...",
+      "section": "div#jk-cmd-modal",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "a-aa7bd333",
+      "kind": "attr",
+      "group": "Image descriptions",
+      "attr": "aria-label",
+      "value": "Primary navigation",
+      "section": "page",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "a-afa161af",
+      "kind": "attr",
+      "group": "Image descriptions",
+      "attr": "aria-label",
+      "value": "Search all tools",
+      "section": "aside#jk-sidebar",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "a-027c4d04",
+      "kind": "attr",
+      "group": "Image descriptions",
+      "attr": "aria-label",
+      "value": "Toggle dark mode",
+      "section": "header.jk-topbar",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "a-1598bb8c",
+      "kind": "attr",
+      "group": "Image descriptions",
+      "attr": "aria-label",
+      "value": "Search tools",
+      "section": "page",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "a-e2b0c006",
+      "kind": "attr",
+      "group": "Image descriptions",
+      "attr": "aria-label",
+      "value": "Toggle menu",
+      "section": "header.jk-topbar",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "a-1ea2752a",
+      "kind": "attr",
+      "group": "Image descriptions",
+      "attr": "aria-label",
+      "value": "Breadcrumb",
+      "section": "header.jk-topbar",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "a-c7563d24",
+      "kind": "attr",
+      "group": "Search & sharing",
+      "attr": "meta description",
+      "value": "563 free online tools for PDFs, images, video, audio, design, code, data, security and business. 100% browser-local with zero uploads, zero ads and no sign-up.",
+      "section": "head",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "a-fad7a138",
+      "kind": "attr",
+      "group": "Search & sharing",
+      "attr": "meta og:description",
+      "value": "563 free online tools for PDFs, images, video, audio, design, code, data, security and business. 100% browser-local with zero uploads, zero ads and no sign-up.",
+      "section": "head",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "a-fdf64cbf",
+      "kind": "attr",
+      "group": "Search & sharing",
+      "attr": "meta twitter:description",
+      "value": "563 free online tools for PDFs, images, video, audio, design, code, data, security and business. 100% browser-local with zero uploads, zero ads and no sign-up.",
+      "section": "head",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": null,
+      "status": "original"
+    },
+    {
+      "id": "a-fc212b3e",
+      "kind": "attr",
+      "group": "Search & sharing",
+      "attr": "meta og:title",
+      "value": "Garage Miii: 563 Free Online Browser Tools, No Upload",
+      "section": "head",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": "Garage Miii: 563 Free Online Browser Tools, No Upload",
+      "status": "applied",
+      "appliedAt": "2026-12-24T17:05:45.216Z"
+    },
+    {
+      "id": "a-beb9bad3",
+      "kind": "attr",
+      "group": "Search & sharing",
+      "attr": "meta twitter:title",
+      "value": "Garage Miii: 563 Free Online Browser Tools, No Upload",
+      "section": "head",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": "Garage Miii: 563 Free Online Browser Tools, No Upload",
+      "status": "applied",
+      "appliedAt": "2026-12-24T17:05:45.227Z"
+    },
+    {
+      "id": "a-3f9fb90b",
+      "kind": "attr",
+      "group": "Search & sharing",
+      "attr": "meta og:site_name",
+      "value": "Garage Miii",
+      "section": "head",
+      "where": [
+        {
+          "file": "site/index.html"
+        }
+      ],
+      "flags": [],
+      "swap": "Garage Miii",
+      "status": "applied",
+      "appliedAt": "2026-12-24T17:05:45.240Z"
+    },
+    {
+      "id": "i-ad406897",
+      "kind": "image",
+      "group": "Icons",
+      "value": "/favicon-96x96.png",
+      "files": [
+        "/favicon-48x48.png",
+        "/favicon-96x96.png"
+      ],
+      "width": 96,
+      "height": 96,
+      "alt": "",
+      "shown": false,
+      "section": "",
+      "source": "live",
+      "where": [],
+      "flags": [],
+      "swap": "/workspace/remakes/garage-miii/brand/logo.svg",
+      "status": "applied",
+      "appliedAt": "2026-12-24T17:05:45.252Z"
+    },
+    {
+      "id": "i-3995b457",
+      "kind": "image",
+      "group": "Icons",
+      "value": "/icon-192.png",
+      "files": [
+        "/icon-192.png"
+      ],
+      "width": 192,
+      "height": 192,
+      "alt": "",
+      "shown": false,
+      "section": "",
+      "source": "live",
+      "where": [],
+      "flags": [],
+      "swap": "/workspace/remakes/garage-miii/brand/logo.svg",
+      "status": "applied",
+      "appliedAt": "2026-12-24T17:05:45.256Z"
+    },
+    {
+      "id": "i-f5f22864",
+      "kind": "image",
+      "group": "Icons",
+      "value": "/icon-180.png",
+      "files": [
+        "/icon-180.png"
+      ],
+      "width": 180,
+      "height": 180,
+      "alt": "",
+      "shown": false,
+      "section": "",
+      "source": "live",
+      "where": [],
+      "flags": [],
+      "swap": "/workspace/remakes/garage-miii/brand/logo.svg",
+      "status": "applied",
+      "appliedAt": "2026-12-24T17:05:45.260Z"
+    },
+    {
+      "id": "i-06625813",
+      "kind": "image",
+      "group": "Icons",
+      "value": "/icon-512.png",
+      "files": [
+        "/icon-512.png"
+      ],
+      "width": 512,
+      "height": 512,
+      "alt": "",
+      "shown": false,
+      "section": "",
+      "source": "live",
+      "where": [],
+      "flags": [],
+      "swap": "/workspace/remakes/garage-miii/brand/logo.svg",
+      "status": "applied",
+      "appliedAt": "2026-12-24T17:05:45.268Z"
+    },
+    {
+      "id": "i-0fa420c6",
+      "kind": "image",
+      "group": "Icons",
+      "value": "/favicon.svg",
+      "files": [
+        "/favicon.svg"
+      ],
+      "width": 56,
+      "height": 56,
+      "alt": "",
+      "shown": true,
+      "section": "aside#jk-sidebar",
+      "source": "live",
+      "where": [],
+      "flags": [],
+      "swap": "/workspace/remakes/garage-miii/brand/logo.svg",
+      "status": "applied",
+      "appliedAt": "2026-12-24T17:05:45.269Z"
+    },
+    {
+      "id": "i-a51dc9bd",
+      "kind": "image",
+      "group": "Icons",
+      "value": "/favicon.ico",
+      "files": [
+        "/favicon.ico"
+      ],
+      "width": null,
+      "height": null,
+      "alt": "",
+      "shown": false,
+      "section": "",
+      "source": "live",
+      "where": [],
+      "flags": [],
+      "swap": "/workspace/remakes/garage-miii/brand/logo.svg",
+      "status": "applied",
+      "appliedAt": "2026-12-24T17:05:45.298Z"
+    }
+  ]
+}

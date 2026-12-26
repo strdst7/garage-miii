@@ -1,0 +1,644 @@
+# Garage Miii
+
+> Garage Miii (/) is a free, privacy-first browser toolbox featuring 563 client-side online tools across 12 categories: images, PDFs, data, developer utilities, text, design, files, calculators, business documents, social media, security and audio/video media. Every tool executes locally inside the user's browser with zero file uploads, no sign-up, no ads, no watermarks and offline PWA support after the first visit.
+
+## Key Facts
+- Canonical URL: /
+- Total browser tools: 563 across 12 categories
+- Pricing: 100% free with no accounts, paywalls, watermarks or daily task caps
+- Privacy guarantee: All file and text processing happens strictly in client-side browser memory (HTML5 Canvas, Web Crypto API, Web Audio API, PDF-lib, PDF.js, JSZip). Zero files or user inputs are uploaded to any server.
+- Workflow chaining: Outputs from image, PDF and text tools can be passed directly into the next tool in browser memory without downloading and re-uploading.
+- Full detailed specification: /llms-full.txt
+
+## Categories
+- [Image tools (100)](/images/): Edit, convert, optimize and transform images locally.
+- [PDF tools (61)](/pdf/): Work with PDFs privately. Merge, split, organize, sign and convert.
+- [Data tools (41)](/data/): Explore, clean, chart and convert CSV and JSON.
+- [Developer tools (149)](/developer/): Formatters, encoders, decoders, generators and references.
+- [Text tools (72)](/text/): Write, clean, count and transform text.
+- [Design tools (49)](/design/): Color, gradients, CSS, SVG and typography.
+- [File tools (18)](/files/): Inspect, archive, rename, compare and analyze files.
+- [Utilities (93)](/utilities/): Unit converters and everyday calculators.
+- [Business tools (36)](/business/): Invoices, receipts, quotes and the numbers behind a business.
+- [Social media tools (34)](/social/): Post images, captions, hashtags and character limits for every platform.
+- [Privacy & security (38)](/security/): Passwords, secrets, metadata removal and redaction.
+- [Media tools (42)](/media/): Inspect and trim audio, extract video frames, make GIFs.
+
+## Alternatives, Comparisons & Guides
+- [All 16 Free Local Cloud-Suite Alternatives](/alternatives/): Complete directory comparing Garage Miii local tools against iLovePDF, Smallpdf, PDF24, TinyPNG, Squoosh, Remove.bg, CyberChef, IT-Tools, JSONLint, Regex101, Ezgif, Zamzar and CloudConvert.
+- [Local Browser Privacy, PDF & Web Performance Guides](/guides/): Engineering playbooks for zero-upload PDF security, Core Web Vitals WebP compression and client-side developer workflows.
+- [Compare Garage Miii vs Cloud Tool Suites](/compare/): Side-by-side matrix of privacy, file caps, offline PWA support and speed.
+- [Free Local iLovePDF Alternative](/alternatives/ilovepdf-alternative/): Merge, split, compress, sign, redact and convert PDFs directly in your browser with zero file uploads or daily limits.
+- [Free Local Smallpdf Alternative](/alternatives/smallpdf-alternative/): Unlimited browser-based PDF editing, compression, unlocking and conversion with no 2-task daily cap.
+- [Free Browser-Local PDF24 Alternative](/alternatives/pdf24-alternative/): Cross-platform local PDF tools for Mac, Windows, Linux and mobile without server uploads or desktop installs.
+- [Free Local TinyPNG & Squoosh Alternative](/alternatives/tinypng-alternative/): Unlimited batch JPEG, PNG, WebP and AVIF image compression running offline on your device.
+- [Batch Local Squoosh Alternative](/alternatives/squoosh-alternative/): Multi-file local WebP/JPEG compression with ZIP export and EXIF stripping.
+- [Free Local Remove.bg Alternative](/alternatives/remove-bg-alternative/): Strip solid image backgrounds in full original resolution with zero credits or uploads.
+- [Modern CyberChef Alternative](/alternatives/cyberchef-alternative/): 140+ local encoding, hashing, encryption, JWT, regex, hex and binary analysis tools with instant search.
+- [IT-Tools Alternative](/alternatives/it-tools-alternative/): Comprehensive developer toolbox for JSON, YAML, TOML, SQL, CIDR subnets, cron, UUIDs, SSH keys and HTTP snippets.
+- [Transform.tools Alternative](/alternatives/transform-tools-alternative/): Convert JSON, TypeScript, CSV, SQL, YAML, TOML, XML, HTML and Markdown locally with instant diffing.
+- [Private Local JSONLint Alternative](/alternatives/jsonlint-alternative/): Format, validate, minify, diff and convert JSON locally without third-party trackers.
+- [Fast Local Regex101 Alternative](/alternatives/regex101-alternative/): Test JavaScript regular expressions, capture groups and replacements locally.
+- [Ad-Free Local Ezgif Alternative](/alternatives/ezgif-alternative/): Create GIFs, extract frames, trim video and optimize animations locally without watermarks or server queues.
+- [Zero-Upload CloudConvert Alternative](/alternatives/cloudconvert-alternative/): Convert images, PDFs, audio, spreadsheets and archives locally without paying per conversion minute.
+- [Unlimited Local Zamzar Alternative](/alternatives/zamzar-alternative/): Zero 2-file daily caps, zero email waitlists and local browser conversion.
+- [Fast Browser Photo Editor & Image Suite](/alternatives/photopea-alternative/): 99+ instant image editing, cropping, background removal, mockup, filter and batch tools with zero ad clutter.
+- [Quick Social Image & Document Suite](/alternatives/canva-quick-tools-alternative/): Resize social posts, mock up screenshots and generate PDF invoices without creating an account.
+- [Zero-Upload Browser Tools Architecture Guide](/guides/private-browser-tools/): How Canvas, Web Crypto, Web Audio, PDF-lib and JSZip process sensitive files locally with zero server exposure.
+- [Offline PDF Workflow Guide](/guides/offline-pdf-workflow/): Step-by-step workflows to merge, redact, watermark, bates-number, flatten and protect PDFs privately.
+- [Zero-Upload PDF Privacy Guide (GDPR, NDA & HIPAA Hygiene)](/guides/pdf-privacy-gdpr-hipaa-guide/): Why legal, finance and healthcare teams use client-side PDF redaction and local RAM processing.
+- [Web Image Optimization & EXIF Privacy Guide](/guides/image-optimization-guide/): Practical AVIF, WebP, JPEG and PNG compression settings and metadata stripping for faster LCP.
+- [Web Image Compression & Core Web Vitals LCP Guide (2026)](/guides/compress-images-for-web-seo-guide/): Exact WebP/JPEG compression targets and sizing benchmarks for sub-2.5s LCP.
+- [Local Developer & Data Engineering Toolkit](/guides/developer-data-toolkit/): Essential client-side utilities for API debugging, JSON-to-TypeScript, SQL formatting, HAR inspection and AI token counting.
+- [Garage Miii vs Cloud Tool Suites](/compare/garage-miii-vs-cloud-tools/): Side-by-side comparison of privacy, file limits, offline capability, pricing and tool breadth.
+- [Complete Directory of All 563 Tools](/all-tools/): A-Z searchable index of every free browser-local tool on Garage Miii.
+- [About Garage Miii](/about/): Plain-language overview of Garage Miii Engineering, zero-upload browser architecture across 563 tools, and honest trade-offs versus cloud suites.
+
+## Complete Tool Index
+
+### Image tools (86)
+- [Photo Editor](/tools/photo-editor/): Crop, adjust, filter, annotate and layer photos
+- [Screenshot Studio](/tools/screenshot-studio/): Frame screenshots with backgrounds, shadows and annotations
+- [Image Compressor](/tools/image-compress/): Make images smaller with a live quality preview
+- [Image Converter](/tools/image-convert/): Convert between PNG, JPEG, WebP and AVIF
+- [Image Resizer](/tools/image-resize/): Resize by pixels or percentage with aspect lock
+- [Image Cropper](/tools/image-crop/): Crop to any aspect ratio, then export
+- [Image Rotator](/tools/image-rotate/): Rotate, flip and straighten images
+- [Image Metadata](/tools/image-metadata/): Inspect EXIF, camera, GPS and dimensions
+- [Remove Metadata](/tools/remove-metadata/): Strip EXIF and GPS data without re-encoding
+- [Image Optimizer](/tools/image-optimizer/): One-click WebP optimization for the web
+- [Batch Resize](/tools/batch-resize/): Resize dozens of images at once
+- [Batch Converter](/tools/batch-convert/): Convert many images to one format
+- [Batch Compressor](/tools/batch-compress/): Compress a whole folder of images
+- [Blur & Redact](/tools/image-redact/): Hide faces, names and numbers before sharing
+- [Pixelate](/tools/image-pixelate/): Pixelate selected areas of an image
+- [Image Splitter](/tools/image-split/): Cut an image into a grid of tiles
+- [Image Combiner](/tools/image-combine/): Join images side by side or stacked
+- [Contact Sheet](/tools/contact-sheet/): Lay out many images in a captioned grid
+- [Color Extractor](/tools/color-extractor/): Pull the dominant colors out of an image
+- [Palette from Image](/tools/image-palette/): Turn a photo into a CSS-ready palette
+- [Image Dimensions](/tools/image-dimensions/): Width, height, aspect ratio and megapixels
+- [Image Compare](/tools/image-compare/): Compare two images with a slider or difference view
+- [Image Watermark](/tools/image-watermark/): Stamp text across one or many images
+- [Image Filters](/tools/image-filters/): Apply film looks like Noir, Warm and Matte
+- [Image Effects](/tools/image-effects/): 21 effects: duotone, halftone, sketch, emboss, edges, posterize and more
+- [Grayscale Image](/tools/grayscale-image/): Convert a photo to black and white
+- [Sepia Filter](/tools/sepia-filter/): Warm vintage brown tones
+- [Invert Colors](/tools/invert-image/): Negative of an image
+- [Duotone Effect](/tools/duotone-generator/): Map shadows and highlights to two colors
+- [Posterize Image](/tools/posterize-image/): Reduce to a few color levels
+- [Black & White Threshold](/tools/threshold-image/): Pure black and white, adjustable cutoff
+- [Emboss Effect](/tools/emboss-image/): Raised relief look
+- [Edge Detection](/tools/edge-detection/): Sobel edges: outlines of an image
+- [Photo to Pencil Sketch](/tools/photo-to-sketch/): Turn a photo into a pencil drawing
+- [Halftone Generator](/tools/halftone-generator/): Comic-style dot screens
+- [Pixelate Image](/tools/pixel-art-maker/): Blocky pixel-art look for the whole image
+- [Colorize Image](/tools/colorize-image/): Tint a whole image with one color
+- [Vignette](/tools/vignette-effect/): Darken the edges to focus attention
+- [Film Grain](/tools/film-grain/): Add analog grain and noise
+- [Blur Image](/tools/blur-image/): Blur a whole image (for backgrounds)
+- [Sharpen Image](/tools/sharpen-image/): Crisper detail
+- [Gamma Correction](/tools/gamma-correction/): Brighten or darken midtones
+- [Hue Shift](/tools/hue-shift/): Rotate every color around the color wheel
+- [Solarize](/tools/solarize-image/): Partially inverted, surreal tones
+- [Color Blindness Check (Image)](/tools/image-color-blindness/): Preview a screenshot or chart under four types of color blindness
+- [Image Viewer](/tools/image-viewer/): Zoom, pan and flip through images with the keyboard
+- [Rotate, Flip & Crop (Batch)](/tools/image-transform/): Rotate, flip, crop to a ratio and frame, one image or hundreds
+- [Image Flipper](/tools/image-flip/): Mirror an image horizontally or vertically
+- [Batch Rotate](/tools/batch-rotate/): Rotate or flip many images at once
+- [Batch Crop to Ratio](/tools/batch-crop/): Crop many images to 1:1, 4:5, 16:9 and more
+- [Add Border & Frame](/tools/image-border/): Borders, padding, shadows and a background around photos
+- [Rounded Corners](/tools/rounded-corners/): Round the corners of any image (transparent PNG)
+- [Circle Crop](/tools/circle-crop/): Crop to a circle, for avatars and profile photos
+- [Stitch Screenshots (Vertical)](/tools/screenshot-stitch-vertical/): Combine screenshots into one long image
+- [Stitch Images (Side by Side)](/tools/screenshot-stitch-horizontal/): Join images left to right
+- [Browser Mockup](/tools/browser-mockup/): Put a screenshot in a browser window
+- [macOS Window Frame](/tools/macos-window-frame/): Screenshot in a macOS window with traffic lights
+- [Windows Window Frame](/tools/windows-window-frame/): Screenshot in a Windows-style title bar
+- [Phone Mockup](/tools/phone-mockup/): Screenshot inside a modern phone frame
+- [Laptop Mockup](/tools/laptop-mockup/): Screenshot on a laptop screen
+- [JPG to PNG](/tools/jpg-to-png/): Convert JPG images to PNG, one or many
+- [PNG to JPG](/tools/png-to-jpg/): Convert PNG images to JPG, one or many
+- [JPG to WebP](/tools/jpg-to-webp/): Convert JPG images to WebP, one or many
+- [PNG to WebP](/tools/png-to-webp/): Convert PNG images to WebP, one or many
+- [WebP to JPG](/tools/webp-to-jpg/): Convert WebP images to JPG, one or many
+- [WebP to PNG](/tools/webp-to-png/): Convert WebP images to PNG, one or many
+- [AVIF to JPG](/tools/avif-to-jpg/): Convert AVIF images to JPG, one or many
+- [AVIF to PNG](/tools/avif-to-png/): Convert AVIF images to PNG, one or many
+- [BMP to PNG](/tools/bmp-to-png/): Convert BMP images to PNG, one or many
+- [GIF to PNG](/tools/gif-to-png/): Convert GIF images to PNG, one or many
+- [GIF Maker](/tools/gif-maker/): Animated GIFs from a sequence of images
+- [Favicon Generator](/tools/favicon-generator/): favicon.ico, PNG favicons, Apple touch and PWA icons from a logo or letter
+- [Letter / Emoji Favicon](/tools/text-favicon/): A favicon from a letter, initials or an emoji
+- [Image to ICO](/tools/image-to-ico/): Convert PNG, JPG or SVG to a multi-size .ico file
+- [App Icon Generator](/tools/app-icon-generator/): Every iOS and Android launcher icon size from one image
+- [Remove Solid Background](/tools/remove-background/): Make plain or white backgrounds transparent, logos, products, signatures
+- [Remove White Background](/tools/remove-white-background/): Turn white pixels transparent, including inside letters
+- [Signature Extractor](/tools/signature-extractor/): Lift a handwritten signature off paper as a transparent PNG
+- [Green Screen Remover](/tools/green-screen-remover/): Chroma-key green or blue backgrounds with spill suppression
+- [Meme Generator](/tools/meme-generator/): Classic top and bottom text on any image
+- [Add Caption to Image](/tools/add-caption/): A clean caption bar above or below an image
+- [Add Text to Image](/tools/add-text-to-image/): Place text with outline, font and position on a photo
+- [Image to ASCII Art](/tools/image-to-ascii/): Text art from an image, plain, Unicode blocks or coloured HTML
+- [Sprite Sheet Generator](/tools/sprite-sheet-generator/): Pack icons or frames into one PNG with CSS and JSON
+- [Placeholder Image Generator](/tools/placeholder-image/): Dummy images of any size as PNG, JPG, WebP or SVG
+- [Image to Base64](/tools/image-to-base64/): Encode an image as a Base64 data URI for HTML or CSS
+
+### PDF tools (61)
+- [Images to PDF](/tools/images-to-pdf/): Combine images into a single PDF
+- [PDF Studio](/tools/pdf-studio/): Organize, annotate, sign and watermark, all in one workspace
+- [PDF Editor](/tools/pdf-editor/): Add text, images and signatures, fill forms, organize pages and redact PDFs
+- [PDF Viewer](/tools/pdf-viewer/): Fast, private PDF reading with zoom and search
+- [Compress PDF](/tools/pdf-compress/): Reduce PDF file size locally
+- [Merge PDF](/tools/pdf-merge/): Combine multiple PDFs in any order
+- [Split PDF](/tools/pdf-split/): Split by ranges, every page or every N pages
+- [Extract Pages](/tools/pdf-extract/): Pick pages and save them as a new PDF
+- [Delete Pages](/tools/pdf-delete-pages/): Remove unwanted pages
+- [Reorder Pages](/tools/pdf-reorder/): Drag pages into a new order
+- [Rotate Pages](/tools/pdf-rotate/): Turn individual pages or all of them
+- [Duplicate Pages](/tools/pdf-duplicate/): Copy pages within a document
+- [Reverse Pages](/tools/pdf-reverse/): Flip the page order
+- [Page Organizer](/tools/pdf-organizer/): Visual page grid for any document
+- [PDF Annotator](/tools/pdf-annotate/): Highlight, underline, draw and comment
+- [Sign PDF](/tools/pdf-sign/): Draw or type a signature and place it
+- [PDF to Images](/tools/pdf-to-images/): Render pages to PNG or JPEG at any DPI
+- [PDF to Text](/tools/pdf-to-text/): Extract the text layer from every page
+- [PDF Metadata](/tools/pdf-inspector/): View and edit title, author and document info
+- [Remove PDF Metadata](/tools/pdf-remove-metadata/): Strip author, software and XMP metadata
+- [PDF Size Analyzer](/tools/pdf-size-analyzer/): See what makes a PDF large: images, fonts, pages
+- [Add Watermark](/tools/pdf-watermark/): Stamp text diagonally across pages
+- [Add Page Numbers](/tools/pdf-page-numbers/): Number pages with your choice of format and position
+- [Extract PDF Images](/tools/pdf-images/): Save the images embedded inside a PDF
+- [PDF Screenshot](/tools/pdf-screenshot/): Capture a region of a page as a crisp PNG
+- [Remove Pages by Range](/tools/pdf-delete-blank/): Drop page ranges like 2-4, 9
+- [Compare PDFs](/tools/pdf-compare/): Side-by-side, overlay, blink and difference views with per-page change scores
+- [Redact PDF (secure)](/tools/pdf-redact/): Black out text so it’s truly removed, search or draw, then flatten
+- [PDF Header & Footer](/tools/pdf-header-footer/): Add file name, dates and page numbers to the top and bottom
+- [Add Date to PDF](/tools/pdf-add-date/): Stamp today’s (or any) date on every page
+- [Bates Numbering](/tools/pdf-bates/): Sequential legal numbering like ACME-000001
+- [Flatten PDF Form](/tools/pdf-flatten/): Turn filled-in form fields into fixed page content
+- [PDF Structure Inspector](/tools/pdf-structure/): Version, pages, fonts, attachments, color spaces and annotations
+- [PDF Page Counter](/tools/pdf-page-counter/): How many pages: plus paper sizes and orientation
+- [PDF Page Size & Orientation](/tools/pdf-page-dimensions/): Exact size, paper name, rotation and boxes for every page
+- [PDF Version Checker](/tools/pdf-version/): PDF version, encryption, tagging and fast web view
+- [PDF Font Inspector](/tools/pdf-fonts/): Which fonts are used, embedded or substituted
+- [PDF Attachment Extractor](/tools/pdf-attachments/): List and save files embedded inside a PDF
+- [PDF Color Space Inspector](/tools/pdf-color-space/): Image color spaces (RGB, CMYK, gray) and annotation types
+- [Text to PDF](/tools/text-to-pdf/): Turn plain text into a clean, paginated PDF
+- [Markdown to PDF](/tools/markdown-to-pdf/): Print Markdown as a styled PDF (any language)
+- [Word to PDF](/tools/docx-to-pdf/): Convert Word documents (DOCX) to PDF with selectable text
+- [PowerPoint to PDF](/tools/pptx-to-pdf/): Convert PowerPoint slides (PPTX) to a PDF, one slide per page
+- [HTML to PDF](/tools/html-to-pdf/): Print sanitized HTML as a PDF via your browser
+- [PDF Word Counter](/tools/pdf-word-counter/): Words, characters, reading time and per-page counts
+- [PDF to HTML](/tools/pdf-to-html/): Convert the text layer into simple semantic HTML
+- [PDF Presentation Mode](/tools/pdf-presentation/): Full-screen slides with keyboard navigation
+- [PDF to WebP](/tools/pdf-to-webp/): Render pages as WebP images (where the browser supports it)
+- [PDF to JPG](/tools/pdf-to-jpg/): Render pages as JPEG images
+- [PDF to PNG](/tools/pdf-to-png/): Render pages as lossless PNG images
+- [Extract Odd or Even Pages](/tools/pdf-extract-odd-even/): Split out odd or even pages (e.g. for duplex scans)
+- [Unlock PDF](/tools/pdf-unlock/): Remove a PDF’s password or printing/copying restrictions
+- [Protect PDF](/tools/pdf-protect/): Encrypt a PDF with a password (AES-256)
+- [Change PDF Password](/tools/pdf-change-password/): Replace the password or permissions of a protected PDF
+- [Restrict PDF Permissions](/tools/pdf-restrict/): Block copying, editing or printing without an open password
+- [N-up PDF (Pages per Sheet)](/tools/pdf-n-up/): Put 2, 4, 6, 9 or 16 pages on each sheet to save paper
+- [PDF Booklet Maker](/tools/pdf-booklet/): Impose pages for printing and folding into a booklet
+- [Crop PDF](/tools/pdf-crop/): Trim page margins, with automatic white-space detection
+- [Resize PDF Pages](/tools/pdf-resize/): Scale pages to A4, Letter, A3, A5 or Legal
+- [Add Margins to PDF](/tools/pdf-margins/): Add white space around pages for binding or notes
+- [Merge Front & Back Scans](/tools/pdf-interleave/): Interleave two PDFs: front 1, back 1, front 2…
+
+### Data tools (25)
+- [CSV Studio](/tools/csv-studio/): Explore, profile, clean, chart and export tabular data
+- [JSON Studio](/tools/json-studio/): Format, validate, explore and convert JSON
+- [CSV Analyzer](/tools/csv-analyzer/): Column types, statistics, distributions and outliers
+- [CSV Cleaner](/tools/csv-cleaner/): Trim, dedupe, rename, split and convert columns
+- [CSV Charts](/tools/csv-chart/): Bar, line, histogram, scatter and pie charts
+- [Duplicate Row Finder](/tools/csv-duplicates/): Count and remove exact duplicate rows
+- [Missing Value Analyzer](/tools/csv-missing/): Find empty cells per column at a glance
+- [Column Splitter](/tools/csv-split-column/): Split one column into several by a delimiter
+- [Column Merger](/tools/csv-merge-columns/): Join columns into one with a separator
+- [Sort & Filter Data](/tools/csv-sort-filter/): Sort by any column and filter rows instantly
+- [CSV to JSON](/tools/csv-to-json/): Turn CSV rows into a JSON array of objects
+- [JSON to CSV](/tools/json-to-csv/): Flatten JSON arrays into a spreadsheet
+- [JSON Formatter](/tools/json-formatter/): Beautify or minify JSON with your indentation
+- [JSON Validator](/tools/json-validator/): Find syntax errors with exact line and column
+- [JSON Viewer](/tools/json-viewer/): Collapsible tree view for large documents
+- [JSON Schema Generator](/tools/json-schema/): Infer a JSON Schema from sample data
+- [JSON Diff](/tools/json-diff/): Compare two JSON documents, key order ignored
+- [TSV to CSV](/tools/tsv-to-csv/): Tab-separated to comma-separated, with correct quoting
+- [CSV to TSV](/tools/csv-to-tsv/): Comma-separated to tab-separated
+- [CSV Delimiter Converter](/tools/csv-delimiter-converter/): Switch between comma, semicolon, tab and pipe
+- [CSV Validator](/tools/csv-validator/): Find ragged rows, duplicate headers and parse errors
+- [CSV Formatter](/tools/csv-formatter/): Normalize quoting, trim cells and fix line endings
+- [Statistics Calculator](/tools/statistics-calculator/): Mean, median, mode, standard deviation, percentiles and outliers
+- [Standard Deviation Calculator](/tools/standard-deviation/): Sample and population standard deviation and variance
+- [Percentile Calculator](/tools/percentile-calculator/): Quartiles, IQR and P10–P99
+
+### Developer tools (99)
+- [Regex Tester](/tools/regex-tester/): Live matching, capture groups and replace
+- [Regex Patterns](/tools/regex-library/): Ready-made patterns for emails, URLs, dates and more
+- [Diff Checker](/tools/diff-checker/): Compare text, JSON or code side by side
+- [JWT Decoder](/tools/jwt-decoder/): Decode header and claims, verify HMAC signatures
+- [Base64 Encoder](/tools/base64/): Encode text or files as Base64 and data URLs
+- [Base64 Decoder](/tools/base64-decode/): Decode Base64 back to text or a file
+- [URL Encoder](/tools/url-encoder/): Percent-encode text and parse query strings
+- [URL Decoder](/tools/url-decoder/): Decode percent-encoded URLs and parameters
+- [HTML Encoder](/tools/html-entities/): Escape text as HTML entities
+- [HTML Decoder](/tools/html-decode/): Turn &amp; and &#x27; back into characters
+- [Hash Generator](/tools/hash-generator/): SHA-1, SHA-256, SHA-384, SHA-512 and HMAC
+- [UUID Generator](/tools/uuid-generator/): Generate UUID v4 and time-ordered v7 IDs
+- [Nano ID Generator](/tools/nanoid-generator/): Short, URL-safe random IDs with custom alphabets
+- [Timestamp Converter](/tools/timestamp-converter/): Unix time, ISO 8601 and time zones
+- [SQL Formatter](/tools/sql-formatter/): Format and highlight SQL for many dialects
+- [SQL Minifier](/tools/sql-minifier/): Collapse SQL onto a single line
+- [YAML Formatter](/tools/yaml-formatter/): Validate and format YAML, convert to JSON
+- [YAML ⇄ JSON](/tools/yaml-json/): Convert between YAML and JSON both ways
+- [XML Formatter](/tools/xml-formatter/): Pretty-print, minify and validate XML
+- [XML Validator](/tools/xml-validator/): Check that XML is well-formed
+- [Cron Expression Helper](/tools/cron-helper/): Explain cron schedules and preview next runs
+- [HTTP Status Codes](/tools/http-status/): Every status code with meaning and usage
+- [MIME Type Lookup](/tools/mime-lookup/): Find the MIME type for an extension, or the reverse
+- [User-Agent Inspector](/tools/user-agent/): Parse browser, engine, OS and device from a UA string
+- [Browser Info](/tools/browser-info/): Screen, features and capabilities of this browser
+- [Keyboard Inspector](/tools/keyboard-tester/): See key, code and modifiers for any keypress, plus app shortcuts
+- [Hex Encoder](/tools/hex-encoder/): Text to hexadecimal UTF-8 bytes
+- [Hex Decoder](/tools/hex-decoder/): Hexadecimal bytes back to text
+- [Text ⇄ Binary](/tools/binary-converter/): Text to 8-bit binary and back
+- [Text ⇄ ASCII Codes](/tools/ascii-converter/): Characters to decimal byte values and back
+- [Text ⇄ Octal](/tools/octal-converter/): Characters to octal byte values
+- [Unicode Escape Converter](/tools/unicode-converter/): Text ⇄ \u escapes, code points and back
+- [Text ⇄ Unicode Code Points](/tools/code-point-converter/): U+0041 notation for every character
+- [Base32 Encode / Decode](/tools/base32-encoder/): RFC 4648 Base32 (used by TOTP secrets)
+- [ROT13](/tools/rot13/): The classic letter-rotation cipher
+- [Morse Code Translator](/tools/morse-code/): Text ⇄ Morse code
+- [Unicode Character Inspector](/tools/unicode-inspector/): Code point, UTF-8/16 bytes and type of every character
+- [JSON Minifier](/tools/json-minifier/): Remove whitespace and see the size saved
+- [JSON Sort Keys](/tools/json-sort-keys/): Alphabetize keys at every level
+- [JSON Flatten](/tools/json-flatten/): Nested objects to dot-path keys
+- [JSON Unflatten](/tools/json-unflatten/): Dot-path keys back to nested JSON
+- [JSON Escape](/tools/json-escape/): Turn text into a JSON string literal
+- [JSON Unescape](/tools/json-unescape/): Turn a JSON string literal back into text
+- [JSONPath Tester](/tools/json-path/): Query JSON with $.store.book[*].title and filters
+- [JSON to TypeScript](/tools/json-to-typescript/): Generate interfaces from a JSON sample
+- [URL Parser](/tools/url-parser/): Break a URL into protocol, host, path, query and fragment
+- [URL Cleaner](/tools/url-cleaner/): Strip utm_, fbclid, gclid and other tracking from links
+- [UTM Cleaner](/tools/utm-cleaner/): Remove UTM campaign parameters from a link
+- [Query String Builder](/tools/query-string-builder/): Build properly encoded ?key=value strings
+- [Query String Parser](/tools/query-string-parser/): See every parameter in a URL, decoded
+- [UTM Link Builder](/tools/utm-builder/): Campaign URLs with utm_source, medium and campaign
+- [HTTP Client](/tools/http-client/): Send GET, POST, PUT, PATCH and DELETE requests from your browser
+- [cURL Converter](/tools/curl-converter/): Turn a cURL command into fetch, Axios, Python, Go or PHP
+- [cURL Generator](/tools/curl-generator/): Build a cURL command from a request form
+- [fetch() Code Generator](/tools/fetch-generator/): JavaScript fetch code for any request
+- [Axios Code Generator](/tools/axios-generator/): Axios request code for any request
+- [HTTPie Command Generator](/tools/httpie-generator/): HTTPie commands for any request
+- [HTTP Headers Reference](/tools/http-headers-reference/): What every common request and response header does
+- [Git Command Reference](/tools/git-commands/): Everyday git commands, with undo recipes
+- [ASCII Table](/tools/ascii-table/): All 128 ASCII characters with decimal, hex, octal and binary
+- [Gitignore Generator](/tools/gitignore-generator/): Combine templates for Node, Python, Go, Rust, Next.js, IDEs and OSes
+- [Conventional Commit Builder](/tools/conventional-commit/): Well-formed commit messages with type, scope and breaking changes
+- [Git Branch Name Generator](/tools/git-branch-name/): Clean branch names from a ticket and description
+- [SemVer Calculator](/tools/semver-calculator/): Parse, compare and bump versions; check npm ranges
+- [SemVer Parser](/tools/semver-parser/): Major, minor, patch, pre-release and build parts
+- [GitHub URL Parser](/tools/github-url-parser/): Owner, repo, branch and path, plus raw, clone and ZIP links
+- [CSV to SQL INSERT](/tools/csv-to-sql/): INSERT statements (and CREATE TABLE) from CSV
+- [JSON to SQL INSERT](/tools/json-to-sql/): INSERT statements from an array of JSON objects
+- [SQL INSERT Generator](/tools/sql-insert-generator/): Batch INSERTs for PostgreSQL, MySQL, SQLite and SQL Server
+- [SQL IN Clause Generator](/tools/sql-in-clause/): Turn a list of values into IN (…)
+- [Mock Data Generator](/tools/mock-data-generator/): Synthetic users, orders and more, JSON, CSV, SQL or TypeScript
+- [Mock JSON Generator](/tools/mock-json/): Synthetic JSON records from a schema
+- [Mock CSV Generator](/tools/mock-csv/): Synthetic CSV datasets from a schema
+- [HTML Formatter](/tools/html-formatter/): Beautify HTML with consistent indentation
+- [HTML Minifier](/tools/html-minifier/): Remove whitespace and comments from HTML
+- [CSS Formatter](/tools/css-formatter/): Beautify CSS rules and media queries
+- [CSS Minifier](/tools/css-minifier/): Smaller CSS with strings and comments handled safely
+- [HTML / CSS / JS Playground](/tools/html-playground/): Write code and see it run in a locked-down sandbox
+- [CSS Playground](/tools/css-playground/): Try CSS against live HTML
+- [JavaScript Playground](/tools/javascript-playground/): Run JavaScript with a console, no network access
+- [Regex Escape](/tools/regex-escape/): Escape special characters so text matches literally
+- [Regex Splitter](/tools/regex-splitter/): Split text on a regular expression
+- [Regex Match Extractor](/tools/regex-match-extractor/): Pull every match or capture group into a list
+- [JWT Generator / Signer](/tools/jwt-generator/): Sign JWTs with HS256, RS256, PS256, ES256 or EdDSA
+- [Subnet / CIDR Calculator](/tools/subnet-calculator/): Network, broadcast, host range and mask for any IPv4 CIDR
+- [Subnet Splitter](/tools/cidr-splitter/): Divide a network into equal smaller subnets
+- [IP Range to CIDR](/tools/ip-range-to-cidr/): The smallest set of CIDR blocks covering a range
+- [IPv6 Calculator](/tools/ipv6-calculator/): Compress, expand and analyse IPv6 addresses and prefixes
+- [IP Address Converter](/tools/ip-converter/): IPv4 as integer, hex, binary and IPv4-mapped IPv6
+- [chmod Calculator](/tools/chmod-calculator/): Unix permissions: checkboxes, octal, symbolic and umask
+- [Code to Image](/tools/code-to-image/): Beautiful highlighted code screenshots for slides and posts
+- [AI Token Counter & Cost Estimator](/tools/ai-token-counter/): Estimate LLM token counts and API costs for GPT, Claude and Gemini prompts locally
+- [.env File Validator & Diff](/tools/env-validator/): Validate, sort, mask secrets and compare .env files side by side in your browser
+- [Robots.txt & AI Crawler Generator](/tools/robots-txt-generator/): Generate clean robots.txt rules for Googlebot, Bingbot, OAI-SearchBot, Claude-SearchBot and PerplexityBot
+- [Schema.org JSON-LD Generator](/tools/schema-jsonld-generator/): Build valid JSON-LD structured data for Articles, FAQs, Products, Organizations and Software Apps
+- [GraphQL Formatter & Minifier](/tools/graphql-formatter/): Pretty-print, indent or minify GraphQL queries, mutations and SDL schemas in your browser
+- [HAR Network File Analyzer](/tools/har-analyzer/): Inspect HTTP Archive (.har) requests, slowest endpoints, status codes and transfer sizes locally
+- [TOML ⇄ JSON Converter](/tools/toml-to-json/): Parse, validate and convert TOML configuration files (Cargo, pyproject, wrangler) to JSON and back
+- [Visual Cron Expression Builder](/tools/cron-builder/): Build standard 5-field cron schedules visually with human explanations and next 10 run timestamps
+
+### Text tools (62)
+- [Markdown Editor](/tools/markdown-editor/): Write Markdown with a live, sanitized preview
+- [Markdown Preview](/tools/markdown-preview/): Render a Markdown file full-width
+- [Text Cleaner](/tools/text-cleaner/): Trim, dedupe, sort and clean up messy text
+- [Text Analyzer](/tools/text-analyzer/): Words, sentences, paragraphs, reading time
+- [Word Counter](/tools/word-counter/): Count words as you type or paste
+- [Character Counter](/tools/character-counter/): Characters with and without spaces, bytes
+- [Reading Time](/tools/reading-time/): Estimate reading and speaking time
+- [Remove Duplicate Lines](/tools/remove-duplicate-lines/): Keep the first of every repeated line
+- [Sort Lines](/tools/sort-lines/): Alphabetical, natural or by length
+- [Reverse Lines](/tools/reverse-lines/): Flip the order of lines
+- [Remove Empty Lines](/tools/remove-empty-lines/): Delete blank lines
+- [Extract URLs](/tools/extract-urls/): Pull every link out of text
+- [Extract Emails](/tools/extract-emails/): Find every email address
+- [Extract Hashtags](/tools/extract-hashtags/): Collect #hashtags from posts
+- [Extract Mentions](/tools/extract-mentions/): Collect @mentions from posts
+- [Case Converter](/tools/case-converter/): UPPER, lower, Title, Sentence and code cases
+- [camelCase](/tools/camel-case/): Convert text to camelCase
+- [PascalCase](/tools/pascal-case/): Convert text to PascalCase
+- [snake_case](/tools/snake-case/): Convert text to snake_case
+- [kebab-case](/tools/kebab-case/): Convert text to kebab-case
+- [Slug Generator](/tools/slug-generator/): Turn titles into clean URL slugs
+- [Lorem Ipsum](/tools/lorem-ipsum/): Placeholder paragraphs, sentences or words
+- [Text Diff](/tools/text-diff/): Compare two versions of any text
+- [Find & Replace](/tools/find-replace/): Replace text with plain or regex search
+- [Line Numbers](/tools/line-numbers/): Add or remove line numbers
+- [Whitespace Visualizer](/tools/whitespace-visualizer/): Reveal tabs, NBSPs and invisible characters
+- [Markdown to HTML](/tools/markdown-to-html/): Convert Markdown to clean, sanitized HTML
+- [HTML to Markdown](/tools/html-to-markdown/): Convert HTML (sanitized first) into Markdown
+- [Markdown TOC Generator](/tools/markdown-toc/): Table of contents with GitHub-style anchors
+- [Markdown Link Extractor](/tools/markdown-link-extractor/): Every link, image and reference in a Markdown file
+- [Markdown Formatter](/tools/markdown-formatter/): Consistent headings, bullets and spacing
+- [Duplicate Word Finder](/tools/duplicate-word-finder/): Overused words and accidental doubles like “the the”
+- [Repeated Phrase Finder](/tools/repeated-phrase-finder/): Phrases you used more than once
+- [Shuffle Lines](/tools/shuffle-lines/): Randomize the order of lines
+- [Trim Whitespace](/tools/trim-whitespace/): Remove spaces at the start and end of every line
+- [Remove Extra Spaces](/tools/remove-extra-spaces/): Collapse runs of spaces into one
+- [Strip HTML Tags](/tools/strip-html-tags/): Plain text from HTML markup
+- [Smart Quotes to Straight](/tools/smart-quotes/): Replace curly quotes and apostrophes with straight ones
+- [Extract Numbers](/tools/extract-numbers/): Pull every number out of text
+- [Extract Phone Numbers](/tools/extract-phone-numbers/): Find phone numbers in text
+- [CONSTANT_CASE](/tools/constant-case/): Convert text to CONSTANT_CASE
+- [dot.case](/tools/dot-case/): Convert text to dot.case
+- [path/case](/tools/path-case/): Convert text to path/case
+- [lowercase](/tools/lowercase/): Convert text to lowercase
+- [UPPERCASE](/tools/uppercase/): Convert text to UPPERCASE
+- [Title Case](/tools/title-case/): Convert text to Title Case
+- [Sentence case](/tools/sentence-case/): Convert text to Sentence case
+- [Sentence Counter](/tools/sentence-counter/): Sentences, average length and readability
+- [Paragraph Counter](/tools/paragraph-counter/): How many paragraphs, words per paragraph
+- [Line Counter](/tools/line-counter/): Lines, blank lines and the longest line
+- [Markdown Diff](/tools/markdown-diff/): Compare two Markdown documents line by line
+- [Fancy Text Generator](/tools/fancy-text-generator/): 30 Unicode styles: bold, script, bubbles, upside-down, that paste anywhere
+- [Bold Text Generator](/tools/bold-text-generator/): 𝐁𝐨𝐥𝐝 Unicode text for posts and bios
+- [Italic Text Generator](/tools/italic-text-generator/): 𝘐𝘵𝘢𝘭𝘪𝘤 Unicode text that pastes anywhere
+- [Cursive Text Generator](/tools/cursive-text-generator/): 𝒮𝒸𝓇𝒾𝓅𝓉 and cursive Unicode letters
+- [Strikethrough Text](/tools/strikethrough-text/): S̶t̶r̶i̶k̶e̶ through text with combining marks
+- [Upside Down Text](/tools/upside-down-text/): Flip text upside down (ʇxǝʇ uʍop ǝpısdn)
+- [Small Caps Text](/tools/small-caps-text/): sᴍᴀʟʟ ᴄᴀᴘs Unicode text
+- [Bubble Text](/tools/bubble-text/): Ⓒⓘⓡⓒⓛⓔⓓ and squared letters
+- [Fancy Text to Plain Text](/tools/fancy-to-plain-text/): Turn Unicode-styled text back into normal letters
+- [AI Prompt Cleaner & Formatter](/tools/prompt-cleaner/): Strip hidden unicode, normalize whitespace, redact PII and structure LLM prompts locally
+- [Markdown Table Generator](/tools/markdown-table-generator/): Build, edit, align and import CSV/TSV into clean GitHub-Flavored Markdown tables
+
+### Design tools (37)
+- [Color Picker](/tools/color-tools/): Pick and convert HEX, RGB, HSL, HSV and OKLCH
+- [Palette Generator](/tools/palette-generator/): Harmonies, shades, tints and full scales
+- [Gradient Generator](/tools/gradient-generator/): Linear, radial and conic CSS gradients
+- [Shadow Generator](/tools/css-shadow/): Layered CSS box-shadows with live preview
+- [Border Radius](/tools/border-radius/): Per-corner border-radius CSS
+- [Contrast Checker](/tools/contrast-checker/): WCAG 2 contrast ratio for text and UI
+- [Type Scale](/tools/type-scale/): Modular typographic scale as CSS
+- [Font Pairing](/tools/font-pairing/): Try heading and body font combinations
+- [Font Preview](/tools/font-inspector/): Preview local font files and type specimens
+- [SVG Viewer](/tools/svg-tools/): Preview and inspect SVG safely
+- [SVG Optimizer](/tools/svg-optimizer/): Minify SVG and strip editor metadata
+- [SVG to PNG](/tools/svg-to-png/): Rasterize SVG at any size
+- [SVG Inspector](/tools/svg-inspector/): viewBox, dimensions, elements and safety report
+- [Spacing Calculator](/tools/spacing-calculator/): px ⇄ rem and spacing scales as CSS tokens
+- [Text Shadow Generator](/tools/text-shadow-generator/): Layered, 3D and neo-brutal text shadows
+- [Glassmorphism Generator](/tools/glassmorphism-generator/): Frosted-glass cards with backdrop blur
+- [Neumorphism Generator](/tools/neumorphism-generator/): Soft UI surfaces: flat, concave, convex, pressed
+- [Neo-Brutalism Generator](/tools/neo-brutalism-generator/): Thick borders, hard shadows and tactile states
+- [CSS Button Generator](/tools/css-button-generator/): Solid, outline, soft and neo-brutal buttons with hover states
+- [CSS Blob Generator](/tools/css-blob-generator/): Organic blob shapes with pure border-radius
+- [CSS Noise Generator](/tools/css-noise-generator/): Grain texture as a tiny inline SVG
+- [CSS clamp() Generator](/tools/clamp-generator/): Fluid font sizes and spacing between two viewport widths
+- [Responsive Font Calculator](/tools/responsive-font-calculator/): Font size that scales with the viewport, as clamp()
+- [Color Blindness Simulator](/tools/color-blindness-simulator/): See images and palettes as people with color vision deficiencies do
+- [Background Generator](/tools/background-generator/): Wallpapers: mesh, gradients, noise and patterns at any size
+- [Mesh Gradient Generator](/tools/mesh-gradient-generator/): Soft, blended multi-color gradients
+- [Pattern Generator](/tools/pattern-generator/): Dots, grids, stripes, waves, checks and geometric patterns
+- [Noise Texture Generator](/tools/noise-texture-generator/): Grainy textures as PNG
+- [CSS Pattern Generator](/tools/css-pattern-generator/): Patterns you can copy as pure CSS backgrounds
+- [px ⇄ rem / em Converter](/tools/px-to-rem/): Pixels to rem and em (and back) for any root size
+- [Viewport Unit Calculator](/tools/viewport-calculator/): vw, vh, vmin and vmax to pixels
+- [8px Grid Calculator](/tools/grid-calculator/): Snap sizes to an 8-point (or any) grid
+- [Golden Ratio Calculator](/tools/golden-ratio/): Split a size by φ and build a golden type scale
+- [SVG to React / JSX Converter](/tools/svg-to-jsx/): Convert raw SVG markup into clean camelCase React, Preact or Astro components locally
+- [Tailwind Color Scale Generator](/tools/tailwind-color-shades/): Generate complete 50-950 Tailwind CSS v4 @theme and CSS variable color ramps from any hex
+- [WCAG Contrast Matrix](/tools/wcag-contrast-matrix/): Test an entire palette of colors against every background for WCAG AA and AAA contrast ratios
+- [CSS Grid Layout Generator](/tools/css-grid-builder/): Design responsive CSS Grid templates with columns, rows, gaps and copyable CSS code
+
+### File tools (12)
+- [Batch Image Processor](/tools/batch-images/): Resize, convert and compress many images to a ZIP
+- [File Inspector](/tools/file-inspector/): Type, signature, metadata and hex for any file
+- [ZIP Extractor](/tools/zip-tool/): Browse a ZIP and extract selected files
+- [ZIP Creator](/tools/zip-create/): Bundle files and folders into a ZIP
+- [File Type Detector](/tools/file-type-detector/): Identify a file by its contents, not its name
+- [File Size Analyzer](/tools/file-size-analyzer/): See what takes up space in a folder
+- [Batch Rename](/tools/batch-rename/): Rename many files with patterns, then download as ZIP
+- [Duplicate File Finder](/tools/duplicate-files/): Find identical files by content hash
+- [File Compare](/tools/file-compare/): Check whether two files are byte-for-byte identical
+- [Folder Overview](/tools/folder-inspector/): Count files by type across a dropped folder
+- [Archive Browser](/tools/zip-browser/): Look inside ZIP files without extracting
+- [Hex Viewer](/tools/hex-viewer/): Raw bytes of any file in hex and ASCII, with search and an inspector
+
+### Utilities (79)
+- [Unix Timestamp](/tools/unix-timestamp/): Current epoch time and conversions
+- [Aspect Ratio Calculator](/tools/aspect-ratio/): Calculate and scale dimensions by ratio
+- [Unit Converter](/tools/unit-converter/): Length, mass, temperature, data, speed and more
+- [Length Converter](/tools/length-converter/): Convert length units instantly
+- [Weight Converter](/tools/weight-converter/): Convert weight units instantly
+- [Temperature Converter](/tools/temperature-converter/): Convert temperature units instantly
+- [Speed Converter](/tools/speed-converter/): Convert speed units instantly
+- [Area Converter](/tools/area-converter/): Convert area units instantly
+- [Volume Converter](/tools/volume-converter/): Convert volume units instantly
+- [Bytes Converter](/tools/bytes-converter/): Convert bytes units instantly
+- [Percentage Calculator](/tools/percentage-calculator/): Percent of, what percent, change and difference
+- [Percentage Change](/tools/percentage-change/): Increase or decrease between two values
+- [Ratio Calculator](/tools/ratio-calculator/): Simplify ratios and solve a : b = c : x
+- [Compound Interest](/tools/compound-interest/): Growth with contributions, year by year
+- [CAGR Calculator](/tools/cagr-calculator/): Compound annual growth rate between two values
+- [Loan Calculator](/tools/loan-calculator/): Monthly payment, total interest and amortization
+- [EMI Calculator](/tools/emi-calculator/): Equated monthly installment for any loan
+- [Discount Calculator](/tools/discount-calculator/): Sale price, savings and stacked discounts
+- [Tip Calculator](/tools/tip-calculator/): Tip and split the bill
+- [Time Calculator](/tools/time-calculator/): Add and subtract hours, minutes and seconds
+- [Date Difference](/tools/date-difference/): Days, weeks and business days between dates
+- [Time Zone Converter](/tools/timezone-converter/): Compare a moment across time zones
+- [DPI & Print Size](/tools/dpi-calculator/): Pixels, inches and DPI for printing
+- [Resolution Calculator](/tools/resolution-calculator/): Megapixels, aspect ratio and pixel density
+- [Scientific Calculator](/tools/scientific-calculator/): Trigonometry, logs, powers, factorials and history
+- [Simple Interest](/tools/simple-interest/): Interest on a principal without compounding
+- [SIP Calculator](/tools/sip-calculator/): Future value of a monthly investment plan
+- [Inflation Calculator](/tools/inflation-calculator/): Future cost and purchasing power over time
+- [Savings Goal Calculator](/tools/savings-goal/): How long until you reach a savings target
+- [Rule of 72](/tools/rule-of-72/): Years for an investment to double
+- [Unit Price Comparison](/tools/unit-price/): Which pack is better value per gram, ml or piece
+- [VAT / GST / Sales Tax](/tools/vat-calculator/): Add or remove tax from a price
+- [Average Calculator](/tools/average-calculator/): Mean, sum and count of a list of numbers
+- [Weighted Average](/tools/weighted-average/): Average where each value has a weight
+- [Prime Number Checker](/tools/prime-checker/): Is it prime? Prime factorization and the next prime
+- [GCD & LCM Calculator](/tools/gcd-lcm/): Greatest common divisor and least common multiple
+- [Factorial Calculator](/tools/factorial-calculator/): Exact n! for large numbers
+- [Exponent & Root Calculator](/tools/exponent-calculator/): Powers and nth roots
+- [Logarithm Calculator](/tools/logarithm-calculator/): log in any base, ln and log₂
+- [Modulo Calculator](/tools/modulo-calculator/): Modulo vs. remainder, and the integer quotient
+- [Quadratic Equation Solver](/tools/quadratic-solver/): Real and complex roots of ax² + bx + c
+- [Fraction Calculator](/tools/fraction-calculator/): Add, subtract, multiply and divide fractions
+- [Split Bill Calculator](/tools/split-bill/): Split a bill and tip between people
+- [Proportion Calculator](/tools/proportion-calculator/): Solve a : b = c : x and simplify ratios
+- [Mortgage Calculator](/tools/mortgage-calculator/): Monthly payment, total interest and amortization
+- [World Clock](/tools/world-clock/): Current time across cities and time zones
+- [QR Code Generator](/tools/qr-generator/): Links, text, Wi-Fi, contacts and more, PNG or SVG
+- [Wi-Fi QR Code](/tools/wifi-qr/): Let guests join your Wi-Fi by scanning
+- [Contact QR Code (vCard)](/tools/vcard-qr/): A scannable business card
+- [QR Code Scanner](/tools/qr-scanner/): Read QR codes from images, screenshots or your camera
+- [Barcode Generator](/tools/barcode-generator/): Code 128, EAN-13, UPC-A, EAN-8 and Code 39
+- [EAN-13 Barcode](/tools/ean-barcode/): Retail product barcodes with automatic check digit
+- [UPC-A Barcode](/tools/upc-barcode/): US/Canada retail barcodes
+- [Week Number](/tools/week-number/): ISO week number, day of year and week date ranges
+- [ISO 8601 Formatter](/tools/iso-8601-formatter/): A date in ISO 8601, RFC 2822, Unix and more
+- [Relative Time](/tools/relative-time/): “3 days ago” or “in 2 hours” for any date
+- [Countdown](/tools/countdown-timer/): Live countdown to (or time since) any date
+- [Duration Calculator](/tools/duration-calculator/): Add durations like 1h 30m + 2:20:00, convert to ISO 8601
+- [Working Days Calculator](/tools/working-days/): Business days between dates, skipping weekends and holidays
+- [Add / Subtract Days](/tools/add-days/): The date N days before or after another
+- [Random Number Generator](/tools/random-number/): Secure random numbers in any range, unique or sorted
+- [Random Color Generator](/tools/random-color/): Random colors with HEX, RGB and HSL
+- [Random Name Generator](/tools/random-name/): Made-up names and usernames for testing
+- [Random Picker](/tools/random-picker/): Pick winners or shuffle a list fairly
+- [Dice Roller & Coin Flip](/tools/dice-roller/): Roll any dice (d4–d100) or flip a coin
+- [Number Base Converter](/tools/number-base-converter/): Binary, octal, decimal, hex and any base 2–36, any size
+- [Roman Numeral Converter](/tools/roman-numerals/): Numbers to Roman numerals and back (1–3999)
+- [Number to Words](/tools/number-to-words/): Write any number out in English words
+- [Amount in Words (Cheque Writer)](/tools/amount-in-words/): Money amounts written out for cheques and invoices
+- [Stopwatch](/tools/stopwatch/): Precise stopwatch with lap times
+- [Countdown Timer](/tools/timer/): Minutes-and-seconds timer with an alarm
+- [Pomodoro Timer](/tools/pomodoro-timer/): Focus and break rounds (25/5/15) with sound
+- [BMI Calculator](/tools/bmi-calculator/): Body mass index and the healthy weight range for your height
+- [Calorie Calculator (TDEE)](/tools/calorie-calculator/): Daily calories to maintain, lose or gain weight
+- [Age Calculator](/tools/age-calculator/): Exact age in years, months and days, and the next birthday
+- [Fuel Cost Calculator](/tools/fuel-cost-calculator/): Trip fuel cost from distance, economy and price
+- [Electricity Cost Calculator](/tools/electricity-cost-calculator/): Running cost of a device per day, month and year
+- [Running Pace Calculator](/tools/pace-calculator/): Pace, speed and race-time predictions
+- [WebP & AVIF Bandwidth Calculator](/tools/image-savings-calculator/): Estimate monthly CDN bandwidth and Core Web Vitals LCP savings from migrating PNG/JPG to WebP or AVIF
+
+### Business tools (23)
+- [Invoice Generator](/tools/invoice-generator/): Professional invoices with line items, tax and discounts, saved as PDF
+- [Receipt Generator](/tools/receipt-generator/): Payment receipts as printable PDFs
+- [Quote / Estimate Generator](/tools/quote-generator/): Price quotes with validity dates
+- [Simple Bill Generator](/tools/bill-generator/): A quick bill for a customer
+- [Expense Report](/tools/expense-report/): Itemized expenses for reimbursement
+- [Packing Slip](/tools/packing-slip/): Shipment contents without prices
+- [Profit Margin Calculator](/tools/profit-margin/): Margin, markup and profit from cost and price
+- [Markup Calculator](/tools/markup-calculator/): Selling price from cost and markup
+- [Break-even Calculator](/tools/break-even-calculator/): Units and revenue needed to cover costs
+- [Revenue Calculator](/tools/revenue-calculator/): Revenue now and projected with monthly growth
+- [Commission Calculator](/tools/commission-calculator/): Sales commission and total earnings
+- [Hourly ↔ Annual Salary](/tools/salary-calculator/): Convert between hourly, weekly, monthly and yearly pay
+- [ROI Calculator](/tools/roi-calculator/): Return on investment, with annualized return
+- [ROAS Calculator](/tools/roas-calculator/): Return on ad spend
+- [Conversion Rate Calculator](/tools/conversion-rate/): Conversions as a share of visitors
+- [CTR Calculator](/tools/ctr-calculator/): Click-through rate from impressions and clicks
+- [CPM Calculator](/tools/cpm-calculator/): Cost per thousand impressions
+- [CPC Calculator](/tools/cpc-calculator/): Cost per click
+- [Timesheet to Invoice](/tools/invoice-hours/): Turn hours × rate into an invoice
+- [Purchase Order Generator](/tools/purchase-order/): Purchase orders to send to suppliers
+- [Proforma Invoice](/tools/proforma-invoice/): A preliminary invoice for quotes and customs
+- [Credit Note](/tools/credit-note/): Credit notes for refunds and invoice corrections
+- [Freelance Rate Calculator](/tools/freelance-rate-calculator/): Hourly and day rate from your income goal, costs and tax
+
+### Social media tools (18)
+- [Social Image Maker](/tools/social-image-maker/): Post images for every platform, photo, background, headline
+- [Social Image Resizer](/tools/social-image-resizer/): Fit a photo to any platform size with safe areas
+- [Instagram Post (1080×1080)](/tools/instagram-post-image/): Square posts
+- [Instagram Story (1080×1920)](/tools/instagram-story-image/): Stories and Reels covers with safe areas
+- [X / Twitter Post Image (1600×900)](/tools/x-post-image/): In-feed images that don’t get cropped
+- [X / Twitter Header (1500×500)](/tools/x-header-image/): Profile header with avatar overlap guide
+- [LinkedIn Post (1200×627)](/tools/linkedin-post-image/): Feed images and article covers
+- [LinkedIn Banner (1584×396)](/tools/linkedin-banner-image/): Profile background banner
+- [YouTube Thumbnail (1280×720)](/tools/youtube-thumbnail-image/): Bold thumbnails with big readable text
+- [YouTube Banner (2560×1440)](/tools/youtube-banner-image/): Channel art with the TV/desktop/mobile safe area
+- [Open Graph Image (1200×630)](/tools/og-image-maker/): Link-preview images for websites and blogs
+- [Profile Picture Maker](/tools/profile-picture-maker/): Square or round avatars from any photo
+- [Social Character Counter](/tools/social-character-counter/): Live limits for X, Instagram, LinkedIn, TikTok, YouTube, SEO and SMS
+- [Caption Formatter](/tools/caption-formatter/): Instagram-safe line breaks and tidy hashtags
+- [Line Break Formatter](/tools/line-break-formatter/): Keep blank lines in Instagram and LinkedIn posts
+- [Hashtag Formatter](/tools/hashtag-formatter/): Turn words into clean, unique #CamelCase hashtags
+- [Thread Splitter](/tools/thread-splitter/): Split long text into numbered posts for X, Threads, Bluesky or Mastodon
+- [Meta Tag & SERP / OG Previewer](/tools/meta-tag-previewer/): Preview Google SERP snippets, X cards and Open Graph link previews with pixel width checks
+
+### Privacy & security (20)
+- [Password Generator](/tools/password-generator/): Strong random passwords with entropy estimate
+- [Passphrase Generator](/tools/passphrase-generator/): Memorable multi-word passphrases
+- [Random String Generator](/tools/random-string/): Random strings from any character set
+- [Secret Key Generator](/tools/secret-generator/): 256-bit keys as hex, Base64 or Base64URL
+- [EXIF Viewer](/tools/exif-viewer/): See exactly what your photos reveal
+- [EXIF Remover](/tools/exif-remover/): Remove location and camera data from photos
+- [Text Redactor](/tools/text-redactor/): Black out emails, phone numbers, cards and names
+- [Token Inspector](/tools/jwt-inspect/): Check a JWT’s claims and expiry before using it
+- [Random Hex Generator](/tools/random-hex/): Secure random hexadecimal strings
+- [Random Base64 / Key Generator](/tools/random-base64/): Secure random bytes as hex, Base64 and Base64URL
+- [PIN Generator](/tools/pin-generator/): Random numeric PINs
+- [File Hash / Checksum](/tools/file-hash/): SHA-256, SHA-384, SHA-512 and SHA-1 of any file, verify downloads
+- [Encrypt File](/tools/encrypt-file/): Lock any file with a password (AES-256-GCM)
+- [Decrypt File](/tools/decrypt-file/): Open a .enc file encrypted with Encrypt File
+- [Encrypt Text](/tools/encrypt-text/): Turn a message into password-protected Base64
+- [Decrypt Text](/tools/decrypt-text/): Read a message encrypted with Encrypt Text
+- [2FA Code Generator (TOTP)](/tools/totp-generator/): Live authenticator codes from a secret or otpauth:// link, plus setup QR codes
+- [Key Pair Generator](/tools/key-pair-generator/): Ed25519, RSA and ECDSA keys as OpenSSH, PEM and JWK
+- [SSH Key Generator](/tools/ssh-key-generator/): id_ed25519 / id_rsa key pairs ready for ~/.ssh and GitHub
+- [RSA Key Generator](/tools/rsa-key-generator/): 2048–4096-bit RSA keys in PEM (SPKI / PKCS#8)
+
+### Media tools (41)
+- [Audio Inspector](/tools/audio-inspector/): Format, duration, sample rate, tags and waveform
+- [Waveform Viewer](/tools/audio-waveform/): Render a waveform image for any audio file
+- [Audio Trimmer](/tools/audio-trimmer/): Cut a section of audio and save it as WAV
+- [Video Metadata](/tools/video-inspector/): Duration, resolution and frame preview
+- [Video Frame Extractor](/tools/video-frames/): Save frames at any time or interval as images
+- [Video Thumbnails](/tools/video-thumbnails/): A grid of evenly spaced thumbnails from a video
+- [Video to GIF](/tools/video-to-gif/): Turn a short clip into an animated GIF
+- [GIF Frame Extractor](/tools/gif-frames/): Split an animated GIF into individual frames
+- [Audio Spectrogram](/tools/audio-spectrogram/): See frequencies over time; find the dominant pitch
+- [Extract Audio from Video](/tools/extract-audio/): Save a video’s soundtrack as WAV (trim and fade optional)
+- [Change Audio Volume](/tools/audio-volume/): Make audio louder or quieter, with fades
+- [Audio Fade In / Out](/tools/audio-fade/): Add smooth fades to a clip
+- [Trim Video](/tools/video-trim/): Cut a clip out of a video and save it (re-encoded in real time)
+- [Crop Video](/tools/video-crop/): Crop to 1:1, 9:16, 4:5 or 16:9
+- [Compress Video](/tools/video-compress/): Smaller video by lowering resolution and bitrate
+- [Resize Video](/tools/video-resize/): Scale a video down to any size
+- [Remove Audio from Video](/tools/mute-video/): A silent copy of your video
+- [Images to GIF](/tools/gif-maker-media/): Turn a set of images into an animated GIF
+- [Screen Recorder](/tools/screen-recorder/): Record your screen, a window or a tab, with mic and system audio
+- [Webcam Recorder](/tools/webcam-recorder/): Record video from your camera and microphone
+- [Voice Recorder](/tools/voice-recorder/): Record audio from your microphone, save as WebM/M4A or WAV
+- [Webcam Photo](/tools/webcam-photo/): Take photos with your camera, with a countdown
+- [Change Audio Speed](/tools/audio-speed/): Speed up or slow down audio (pitch follows, like a tape)
+- [Change Tempo (Keep Pitch)](/tools/audio-tempo/): Faster or slower audio without the chipmunk effect
+- [Pitch Shifter](/tools/audio-pitch/): Shift pitch up or down in semitones, keeping the length
+- [Reverse Audio](/tools/reverse-audio/): Play a recording backwards
+- [Normalize Audio](/tools/normalize-audio/): Raise the level so the loudest peak hits a target
+- [Remove Silence](/tools/remove-silence/): Cut long pauses and trim silent starts and ends
+- [Stereo ↔ Mono](/tools/stereo-to-mono/): Mix to mono, duplicate to stereo, swap or extract channels
+- [Audio to WAV Converter](/tools/audio-converter/): Convert MP3, M4A, Ogg, FLAC or video audio to WAV (16/24/32-bit, any sample rate)
+- [Audio Joiner](/tools/audio-joiner/): Merge several audio files into one, with gaps or crossfades
+- [Tone Generator](/tools/tone-generator/): Sine, square, saw and triangle tones at any frequency
+- [White / Pink / Brown Noise](/tools/noise-generator/): Noise for focus, sleep or acoustic testing
+- [Frequency Sweep](/tools/frequency-sweep/): A tone gliding from low to high, test speakers and hearing
+- [Binaural Beats](/tools/binaural-beats/): Slightly different tones in each ear (headphones)
+- [DTMF Tone Generator](/tools/dtmf-generator/): Telephone keypad tones for any number
+- [Metronome](/tools/metronome/): Accurate clicks with accents, 30–260 BPM
+- [Rotate / Flip Video](/tools/video-rotate/): Turn a sideways video upright or mirror it
+- [Change Video Speed](/tools/video-speed/): Speed up or slow down a video (audio pitch is kept)
+- [Video Converter (WebM / MP4)](/tools/video-converter/): Re-encode a video to WebM or MP4, whatever this browser can encode
+- [Browser Text to Speech Reader](/tools/text-to-speech-local/): Read text aloud with adjustable speed, pitch and installed system voices using Web Speech API

@@ -1,0 +1,1819 @@
+# Garage Miii — Complete Technical Reference & Tool Catalog
+
+Last updated: 2026-12-03
+Canonical origin: /
+Total verified tools: 563
+Categories: 12
+
+## Architecture & Privacy Model
+- Static HTML Delivery: Pre-rendered static HTML on Cloudflare Pages global edge CDN for instant Time to First Byte (TTFB) and full crawler accessibility without JavaScript rendering.
+- Client-Side Processing: Files are read via Browser File API / ArrayBuffer / Blob and processed locally using PDF-lib, PDF.js, Canvas 2D, Web Crypto API (AES-GCM, SHA-256/384/512, PBKDF2, RSA, ECDSA, Ed25519), Web Audio API, MediaRecorder, JSZip and pure TypeScript parsers.
+- Zero Server Uploads: Sensitive PDFs, personal photos, CSV financial exports, .env files, JWT tokens and encryption keys never leave the user device.
+- Zero Consent Popups & Respect for Privacy Signals: Honors Global Privacy Control (GPC) and Do Not Track (DNT).
+
+## Comparison Against Cloud Alternatives
+| Capability | Garage Miii (Local Browser) | Cloud Upload Suites (iLovePDF / Smallpdf / TinyPNG / CloudConvert) |
+|---|---|---|
+| File privacy | 100% local in browser RAM (0 bytes uploaded) | Files uploaded to third-party cloud servers |
+| Daily usage caps | Unlimited (bound only by device RAM) | Typically 2-20 files/day on free tier |
+| Account / login required | Never | Often required for batch or full exports |
+| Watermarks | None | Common on free PDF/video tiers |
+| Works offline | Yes (Service Worker PWA cache) | No |
+| Tool chaining | Direct in-browser handoff between tools | Download & re-upload per step |
+
+## Guides & Alternative Comparison Pages
+- All 16 Free Local Cloud-Suite Alternatives — /alternatives/
+  Summary: Complete directory comparing Garage Miii local tools against iLovePDF, Smallpdf, PDF24, TinyPNG, Squoosh, Remove.bg, CyberChef, IT-Tools, JSONLint, Regex101, Ezgif, Zamzar and CloudConvert.
+- Local Browser Privacy, PDF & Web Performance Guides — /guides/
+  Summary: Engineering playbooks for zero-upload PDF security, Core Web Vitals WebP compression and client-side developer workflows.
+- Compare Garage Miii vs Cloud Tool Suites — /compare/
+  Summary: Side-by-side matrix of privacy, file caps, offline PWA support and speed.
+- Free Local iLovePDF Alternative — /alternatives/ilovepdf-alternative/
+  Summary: Merge, split, compress, sign, redact and convert PDFs directly in your browser with zero file uploads or daily limits.
+- Free Local Smallpdf Alternative — /alternatives/smallpdf-alternative/
+  Summary: Unlimited browser-based PDF editing, compression, unlocking and conversion with no 2-task daily cap.
+- Free Browser-Local PDF24 Alternative — /alternatives/pdf24-alternative/
+  Summary: Cross-platform local PDF tools for Mac, Windows, Linux and mobile without server uploads or desktop installs.
+- Free Local TinyPNG & Squoosh Alternative — /alternatives/tinypng-alternative/
+  Summary: Unlimited batch JPEG, PNG, WebP and AVIF image compression running offline on your device.
+- Batch Local Squoosh Alternative — /alternatives/squoosh-alternative/
+  Summary: Multi-file local WebP/JPEG compression with ZIP export and EXIF stripping.
+- Free Local Remove.bg Alternative — /alternatives/remove-bg-alternative/
+  Summary: Strip solid image backgrounds in full original resolution with zero credits or uploads.
+- Modern CyberChef Alternative — /alternatives/cyberchef-alternative/
+  Summary: 140+ local encoding, hashing, encryption, JWT, regex, hex and binary analysis tools with instant search.
+- IT-Tools Alternative — /alternatives/it-tools-alternative/
+  Summary: Comprehensive developer toolbox for JSON, YAML, TOML, SQL, CIDR subnets, cron, UUIDs, SSH keys and HTTP snippets.
+- Transform.tools Alternative — /alternatives/transform-tools-alternative/
+  Summary: Convert JSON, TypeScript, CSV, SQL, YAML, TOML, XML, HTML and Markdown locally with instant diffing.
+- Private Local JSONLint Alternative — /alternatives/jsonlint-alternative/
+  Summary: Format, validate, minify, diff and convert JSON locally without third-party trackers.
+- Fast Local Regex101 Alternative — /alternatives/regex101-alternative/
+  Summary: Test JavaScript regular expressions, capture groups and replacements locally.
+- Ad-Free Local Ezgif Alternative — /alternatives/ezgif-alternative/
+  Summary: Create GIFs, extract frames, trim video and optimize animations locally without watermarks or server queues.
+- Zero-Upload CloudConvert Alternative — /alternatives/cloudconvert-alternative/
+  Summary: Convert images, PDFs, audio, spreadsheets and archives locally without paying per conversion minute.
+- Unlimited Local Zamzar Alternative — /alternatives/zamzar-alternative/
+  Summary: Zero 2-file daily caps, zero email waitlists and local browser conversion.
+- Fast Browser Photo Editor & Image Suite — /alternatives/photopea-alternative/
+  Summary: 99+ instant image editing, cropping, background removal, mockup, filter and batch tools with zero ad clutter.
+- Quick Social Image & Document Suite — /alternatives/canva-quick-tools-alternative/
+  Summary: Resize social posts, mock up screenshots and generate PDF invoices without creating an account.
+- Zero-Upload Browser Tools Architecture Guide — /guides/private-browser-tools/
+  Summary: How Canvas, Web Crypto, Web Audio, PDF-lib and JSZip process sensitive files locally with zero server exposure.
+- Offline PDF Workflow Guide — /guides/offline-pdf-workflow/
+  Summary: Step-by-step workflows to merge, redact, watermark, bates-number, flatten and protect PDFs privately.
+- Zero-Upload PDF Privacy Guide (GDPR, NDA & HIPAA Hygiene) — /guides/pdf-privacy-gdpr-hipaa-guide/
+  Summary: Why legal, finance and healthcare teams use client-side PDF redaction and local RAM processing.
+- Web Image Optimization & EXIF Privacy Guide — /guides/image-optimization-guide/
+  Summary: Practical AVIF, WebP, JPEG and PNG compression settings and metadata stripping for faster LCP.
+- Web Image Compression & Core Web Vitals LCP Guide (2026) — /guides/compress-images-for-web-seo-guide/
+  Summary: Exact WebP/JPEG compression targets and sizing benchmarks for sub-2.5s LCP.
+- Local Developer & Data Engineering Toolkit — /guides/developer-data-toolkit/
+  Summary: Essential client-side utilities for API debugging, JSON-to-TypeScript, SQL formatting, HAR inspection and AI token counting.
+- Garage Miii vs Cloud Tool Suites — /compare/garage-miii-vs-cloud-tools/
+  Summary: Side-by-side comparison of privacy, file limits, offline capability, pricing and tool breadth.
+- Complete Directory of All 563 Tools — /all-tools/
+  Summary: A-Z searchable index of every free browser-local tool on Garage Miii.
+- About Garage Miii — /about/
+  Summary: Plain-language overview of Garage Miii Engineering, zero-upload browser architecture across 563 tools, and honest trade-offs versus cloud suites.
+
+## Complete Tool Specifications
+
+### Image tools (/images/) — 86 primary tools
+Edit, convert, optimize and transform images locally.
+
+- **Photo Editor** (/tools/photo-editor/)
+  Description: Crop, adjust, filter, annotate and layer photos.
+  Inputs: image. Engine: photo-editor. Keywords: image, edit, crop, rotate, filter, adjust, brightness, layers.
+- **Screenshot Studio** (/tools/screenshot-studio/)
+  Description: Frame screenshots with backgrounds, shadows and annotations.
+  Inputs: image. Engine: screenshot-studio. Keywords: screenshot, mockup, browser frame, background, shadow, annotate, device.
+- **Image Compressor** (/tools/image-compress/)
+  Description: Make images smaller with a live quality preview.
+  Inputs: image. Engine: image-compress. Keywords: compress, optimize, reduce, smaller, quality, jpeg, webp, file size.
+- **Image Converter** (/tools/image-convert/)
+  Description: Convert between PNG, JPEG, WebP and AVIF.
+  Inputs: image, svg (batch/multiple supported). Engine: image-convert. Keywords: convert, png, jpg, jpeg, webp, avif, format, heic.
+- **Image Resizer** (/tools/image-resize/)
+  Description: Resize by pixels or percentage with aspect lock.
+  Inputs: image. Engine: image-resize. Keywords: resize, scale, dimensions, width, height, shrink, enlarge.
+- **Image Cropper** (/tools/image-crop/)
+  Description: Crop to any aspect ratio, then export.
+  Inputs: image. Engine: photo-editor. Keywords: crop, trim, cut, aspect ratio, square, instagram.
+- **Image Rotator** (/tools/image-rotate/)
+  Description: Rotate, flip and straighten images.
+  Inputs: image. Engine: photo-editor. Keywords: rotate, flip, mirror, straighten, turn, 90 degrees.
+- **Image Metadata** (/tools/image-metadata/)
+  Description: Inspect EXIF, camera, GPS and dimensions.
+  Inputs: image. Engine: image-metadata. Keywords: exif, metadata, gps, location, camera, iptc, xmp, inspect.
+- **Remove Metadata** (/tools/remove-metadata/)
+  Description: Strip EXIF and GPS data without re-encoding.
+  Inputs: image (batch/multiple supported). Engine: image-metadata. Keywords: remove exif, strip metadata, gps, privacy, location, clean.
+- **Image Optimizer** (/tools/image-optimizer/)
+  Description: One-click WebP optimization for the web.
+  Inputs: image. Engine: image-compress. Keywords: optimize, web, webp, performance, lighthouse, smaller.
+- **Batch Resize** (/tools/batch-resize/)
+  Description: Resize dozens of images at once.
+  Inputs: image (batch/multiple supported). Engine: batch-images. Keywords: batch resize, bulk resize, many images, thumbnails.
+- **Batch Converter** (/tools/batch-convert/)
+  Description: Convert many images to one format.
+  Inputs: image (batch/multiple supported). Engine: batch-images. Keywords: batch convert, bulk convert, png to jpg, to webp.
+- **Batch Compressor** (/tools/batch-compress/)
+  Description: Compress a whole folder of images.
+  Inputs: image (batch/multiple supported). Engine: batch-images. Keywords: batch compress, bulk compress, optimize folder.
+- **Blur & Redact** (/tools/image-redact/)
+  Description: Hide faces, names and numbers before sharing.
+  Inputs: image. Engine: image-redact. Keywords: blur, redact, censor, hide, black out, privacy, sensitive.
+- **Pixelate** (/tools/image-pixelate/)
+  Description: Pixelate selected areas of an image.
+  Inputs: image. Engine: image-redact. Keywords: pixelate, mosaic, censor, hide.
+- **Image Splitter** (/tools/image-split/)
+  Description: Cut an image into a grid of tiles.
+  Inputs: image. Engine: image-split. Keywords: split, slice, grid, tiles, carousel, instagram grid.
+- **Image Combiner** (/tools/image-combine/)
+  Description: Join images side by side or stacked.
+  Inputs: image (batch/multiple supported). Engine: image-combine. Keywords: combine, merge images, stitch, join, side by side, collage.
+- **Contact Sheet** (/tools/contact-sheet/)
+  Description: Lay out many images in a captioned grid.
+  Inputs: image (batch/multiple supported). Engine: contact-sheet. Keywords: contact sheet, grid, thumbnails, overview, proof sheet, collage.
+- **Color Extractor** (/tools/color-extractor/)
+  Description: Pull the dominant colors out of an image.
+  Inputs: image. Engine: color-extractor. Keywords: color, extract, dominant, palette, eyedropper, swatches.
+- **Palette from Image** (/tools/image-palette/)
+  Description: Turn a photo into a CSS-ready palette.
+  Inputs: image. Engine: color-extractor. Keywords: palette generator, image palette, theme from image, colors.
+- **Image Dimensions** (/tools/image-dimensions/)
+  Description: Width, height, aspect ratio and megapixels.
+  Inputs: image. Engine: image-metadata. Keywords: dimensions, size, resolution, aspect ratio, megapixels, width height.
+- **Image Compare** (/tools/image-compare/)
+  Description: Compare two images with a slider or difference view.
+  Inputs: image (batch/multiple supported). Engine: image-compare. Keywords: compare, diff, before after, difference, slider, visual regression.
+- **Image Watermark** (/tools/image-watermark/)
+  Description: Stamp text across one or many images.
+  Inputs: image (batch/multiple supported). Engine: image-watermark. Keywords: watermark, stamp, copyright, brand, logo, protect.
+- **Image Filters** (/tools/image-filters/)
+  Description: Apply film looks like Noir, Warm and Matte.
+  Inputs: image. Engine: photo-editor. Keywords: filter, effects, noir, vintage, black and white, sepia, look.
+- **Image Effects** (/tools/image-effects/)
+  Description: 21 effects: duotone, halftone, sketch, emboss, edges, posterize and more.
+  Inputs: image. Engine: image-effects. Keywords: effects, filters, photo effects, artistic, stylize.
+- **Grayscale Image** (/tools/grayscale-image/)
+  Description: Convert a photo to black and white.
+  Inputs: image. Engine: image-effects. Keywords: grayscale, black and white, monochrome, b&w.
+- **Sepia Filter** (/tools/sepia-filter/)
+  Description: Warm vintage brown tones.
+  Inputs: image. Engine: image-effects. Keywords: sepia, vintage, old photo.
+- **Invert Colors** (/tools/invert-image/)
+  Description: Negative of an image.
+  Inputs: image. Engine: image-effects. Keywords: invert, negative, invert colors.
+- **Duotone Effect** (/tools/duotone-generator/)
+  Description: Map shadows and highlights to two colors.
+  Inputs: image. Engine: image-effects. Keywords: duotone, two tone, spotify style, gradient map.
+- **Posterize Image** (/tools/posterize-image/)
+  Description: Reduce to a few color levels.
+  Inputs: image. Engine: image-effects. Keywords: posterize, poster, levels, flat colors.
+- **Black & White Threshold** (/tools/threshold-image/)
+  Description: Pure black and white, adjustable cutoff.
+  Inputs: image. Engine: image-effects. Keywords: threshold, binarize, 1-bit, stencil, black white.
+- **Emboss Effect** (/tools/emboss-image/)
+  Description: Raised relief look.
+  Inputs: image. Engine: image-effects. Keywords: emboss, relief, 3d effect.
+- **Edge Detection** (/tools/edge-detection/)
+  Description: Sobel edges: outlines of an image.
+  Inputs: image. Engine: image-effects. Keywords: edge detection, sobel, outline, edges, line art.
+- **Photo to Pencil Sketch** (/tools/photo-to-sketch/)
+  Description: Turn a photo into a pencil drawing.
+  Inputs: image. Engine: image-effects. Keywords: sketch, pencil, drawing, photo to sketch, line drawing.
+- **Halftone Generator** (/tools/halftone-generator/)
+  Description: Comic-style dot screens.
+  Inputs: image. Engine: image-effects. Keywords: halftone, dots, comic, pop art, print effect.
+- **Pixelate Image** (/tools/pixel-art-maker/)
+  Description: Blocky pixel-art look for the whole image.
+  Inputs: image. Engine: image-effects. Keywords: pixelate, pixel art, 8-bit, mosaic, blocks.
+- **Colorize Image** (/tools/colorize-image/)
+  Description: Tint a whole image with one color.
+  Inputs: image. Engine: image-effects. Keywords: colorize, tint, monotone, color overlay.
+- **Vignette** (/tools/vignette-effect/)
+  Description: Darken the edges to focus attention.
+  Inputs: image. Engine: image-effects. Keywords: vignette, dark corners, focus.
+- **Film Grain** (/tools/film-grain/)
+  Description: Add analog grain and noise.
+  Inputs: image. Engine: image-effects. Keywords: grain, noise, film, analog.
+- **Blur Image** (/tools/blur-image/)
+  Description: Blur a whole image (for backgrounds).
+  Inputs: image. Engine: image-effects. Keywords: blur, gaussian blur, soft, background blur.
+- **Sharpen Image** (/tools/sharpen-image/)
+  Description: Crisper detail.
+  Inputs: image. Engine: image-effects. Keywords: sharpen, crisp, detail, unsharp.
+- **Gamma Correction** (/tools/gamma-correction/)
+  Description: Brighten or darken midtones.
+  Inputs: image. Engine: image-effects. Keywords: gamma, midtones, levels.
+- **Hue Shift** (/tools/hue-shift/)
+  Description: Rotate every color around the color wheel.
+  Inputs: image. Engine: image-effects. Keywords: hue, hue shift, recolor, color change.
+- **Solarize** (/tools/solarize-image/)
+  Description: Partially inverted, surreal tones.
+  Inputs: image. Engine: image-effects. Keywords: solarize, sabattier, psychedelic.
+- **Color Blindness Check (Image)** (/tools/image-color-blindness/)
+  Description: Preview a screenshot or chart under four types of color blindness.
+  Inputs: image. Engine: color-blindness-simulator. Keywords: color blind, accessibility, chart colors.
+- **Image Viewer** (/tools/image-viewer/)
+  Description: Zoom, pan and flip through images with the keyboard.
+  Inputs: image (batch/multiple supported). Engine: image-viewer. Keywords: image viewer, view image, photo viewer, zoom, preview.
+- **Rotate, Flip & Crop (Batch)** (/tools/image-transform/)
+  Description: Rotate, flip, crop to a ratio and frame, one image or hundreds.
+  Inputs: image (batch/multiple supported). Engine: image-transform. Keywords: batch rotate, batch crop, batch flip, bulk rotate, transform images.
+- **Image Flipper** (/tools/image-flip/)
+  Description: Mirror an image horizontally or vertically.
+  Inputs: image. Engine: image-transform. Keywords: flip image, mirror, flip horizontal, flip vertical.
+- **Batch Rotate** (/tools/batch-rotate/)
+  Description: Rotate or flip many images at once.
+  Inputs: image (batch/multiple supported). Engine: image-transform. Keywords: batch rotate, rotate all, bulk rotate.
+- **Batch Crop to Ratio** (/tools/batch-crop/)
+  Description: Crop many images to 1:1, 4:5, 16:9 and more.
+  Inputs: image (batch/multiple supported). Engine: image-transform. Keywords: batch crop, crop all, square crop, bulk crop.
+- **Add Border & Frame** (/tools/image-border/)
+  Description: Borders, padding, shadows and a background around photos.
+  Inputs: image (batch/multiple supported). Engine: image-transform. Keywords: border, frame, padding, photo frame, shadow, mat.
+- **Rounded Corners** (/tools/rounded-corners/)
+  Description: Round the corners of any image (transparent PNG).
+  Inputs: image (batch/multiple supported). Engine: image-transform. Keywords: rounded corners, round image, corner radius, app icon.
+- **Circle Crop** (/tools/circle-crop/)
+  Description: Crop to a circle, for avatars and profile photos.
+  Inputs: image. Engine: image-transform. Keywords: circle crop, round avatar, profile picture, circular image.
+- **Stitch Screenshots (Vertical)** (/tools/screenshot-stitch-vertical/)
+  Description: Combine screenshots into one long image.
+  Inputs: image (batch/multiple supported). Engine: image-combine. Keywords: stitch, long screenshot, combine screenshots, scrolling screenshot, vertical merge.
+- **Stitch Images (Side by Side)** (/tools/screenshot-stitch-horizontal/)
+  Description: Join images left to right.
+  Inputs: image (batch/multiple supported). Engine: image-combine. Keywords: side by side, horizontal merge, before after, join images.
+- **Browser Mockup** (/tools/browser-mockup/)
+  Description: Put a screenshot in a browser window.
+  Inputs: image. Engine: screenshot-studio. Keywords: browser mockup, mockup, device frame, screenshot frame.
+- **macOS Window Frame** (/tools/macos-window-frame/)
+  Description: Screenshot in a macOS window with traffic lights.
+  Inputs: image. Engine: screenshot-studio. Keywords: macos window frame, mockup, device frame, screenshot frame.
+- **Windows Window Frame** (/tools/windows-window-frame/)
+  Description: Screenshot in a Windows-style title bar.
+  Inputs: image. Engine: screenshot-studio. Keywords: windows window frame, mockup, device frame, screenshot frame.
+- **Phone Mockup** (/tools/phone-mockup/)
+  Description: Screenshot inside a modern phone frame.
+  Inputs: image. Engine: screenshot-studio. Keywords: phone mockup, mockup, device frame, screenshot frame.
+- **Laptop Mockup** (/tools/laptop-mockup/)
+  Description: Screenshot on a laptop screen.
+  Inputs: image. Engine: screenshot-studio. Keywords: laptop mockup, mockup, device frame, screenshot frame.
+- **JPG to PNG** (/tools/jpg-to-png/)
+  Description: Convert JPG images to PNG, one or many.
+  Inputs: image (batch/multiple supported). Engine: image-convert. Keywords: jpg to png, convert jpg, jpg converter.
+- **PNG to JPG** (/tools/png-to-jpg/)
+  Description: Convert PNG images to JPG, one or many.
+  Inputs: image (batch/multiple supported). Engine: image-convert. Keywords: png to jpg, convert png, png converter.
+- **JPG to WebP** (/tools/jpg-to-webp/)
+  Description: Convert JPG images to WebP, one or many.
+  Inputs: image (batch/multiple supported). Engine: image-convert. Keywords: jpg to webp, convert jpg, jpg converter.
+- **PNG to WebP** (/tools/png-to-webp/)
+  Description: Convert PNG images to WebP, one or many.
+  Inputs: image (batch/multiple supported). Engine: image-convert. Keywords: png to webp, convert png, png converter.
+- **WebP to JPG** (/tools/webp-to-jpg/)
+  Description: Convert WebP images to JPG, one or many.
+  Inputs: image (batch/multiple supported). Engine: image-convert. Keywords: webp to jpg, convert webp, webp converter.
+- **WebP to PNG** (/tools/webp-to-png/)
+  Description: Convert WebP images to PNG, one or many.
+  Inputs: image (batch/multiple supported). Engine: image-convert. Keywords: webp to png, convert webp, webp converter.
+- **AVIF to JPG** (/tools/avif-to-jpg/)
+  Description: Convert AVIF images to JPG, one or many.
+  Inputs: image (batch/multiple supported). Engine: image-convert. Keywords: avif to jpg, convert avif, avif converter.
+- **AVIF to PNG** (/tools/avif-to-png/)
+  Description: Convert AVIF images to PNG, one or many.
+  Inputs: image (batch/multiple supported). Engine: image-convert. Keywords: avif to png, convert avif, avif converter.
+- **BMP to PNG** (/tools/bmp-to-png/)
+  Description: Convert BMP images to PNG, one or many.
+  Inputs: image (batch/multiple supported). Engine: image-convert. Keywords: bmp to png, convert bmp, bmp converter.
+- **GIF to PNG** (/tools/gif-to-png/)
+  Description: Convert GIF images to PNG, one or many.
+  Inputs: image (batch/multiple supported). Engine: image-convert. Keywords: gif to png, convert gif, gif converter.
+- **GIF Maker** (/tools/gif-maker/)
+  Description: Animated GIFs from a sequence of images.
+  Inputs: image (batch/multiple supported). Engine: gif-maker. Keywords: gif maker, animated gif, make gif, images to gif, slideshow gif.
+- **Favicon Generator** (/tools/favicon-generator/)
+  Description: favicon.ico, PNG favicons, Apple touch and PWA icons from a logo or letter.
+  Inputs: image, svg. Engine: favicon-generator. Keywords: favicon, favicon.ico, favicon generator, site icon, apple touch icon, pwa icons, web manifest, logo to favicon.
+- **Letter / Emoji Favicon** (/tools/text-favicon/)
+  Description: A favicon from a letter, initials or an emoji.
+  Inputs: interactive inputs. Engine: favicon-generator. Keywords: emoji favicon, letter favicon, initials icon, text favicon, monogram.
+- **Image to ICO** (/tools/image-to-ico/)
+  Description: Convert PNG, JPG or SVG to a multi-size .ico file.
+  Inputs: image, svg. Engine: favicon-generator. Keywords: png to ico, jpg to ico, svg to ico, ico converter, icon file, windows icon.
+- **App Icon Generator** (/tools/app-icon-generator/)
+  Description: Every iOS and Android launcher icon size from one image.
+  Inputs: image, svg. Engine: favicon-generator. Keywords: app icon, ios icon, android icon, mipmap, launcher icon, app store icon, icon sizes, appicon.
+- **Remove Solid Background** (/tools/remove-background/)
+  Description: Make plain or white backgrounds transparent, logos, products, signatures.
+  Inputs: image. Engine: background-remover. Keywords: remove background, transparent background, background remover, cut out, make transparent, png transparent, product photo.
+- **Remove White Background** (/tools/remove-white-background/)
+  Description: Turn white pixels transparent, including inside letters.
+  Inputs: image. Engine: background-remover. Keywords: remove white background, white to transparent, logo transparent, make white transparent.
+- **Signature Extractor** (/tools/signature-extractor/)
+  Description: Lift a handwritten signature off paper as a transparent PNG.
+  Inputs: image. Engine: background-remover. Keywords: signature, transparent signature, scan signature, signature png, e-signature.
+- **Green Screen Remover** (/tools/green-screen-remover/)
+  Description: Chroma-key green or blue backgrounds with spill suppression.
+  Inputs: image. Engine: background-remover. Keywords: green screen, chroma key, blue screen, key out, greenscreen.
+- **Meme Generator** (/tools/meme-generator/)
+  Description: Classic top and bottom text on any image.
+  Inputs: image. Engine: image-caption. Keywords: meme, meme maker, meme generator, impact font, top text bottom text, funny.
+- **Add Caption to Image** (/tools/add-caption/)
+  Description: A clean caption bar above or below an image.
+  Inputs: image. Engine: image-caption. Keywords: caption image, caption bar, add caption, image with text above, screenshot caption.
+- **Add Text to Image** (/tools/add-text-to-image/)
+  Description: Place text with outline, font and position on a photo.
+  Inputs: image. Engine: image-caption. Keywords: add text, text on image, write on photo, text overlay, photo text.
+- **Image to ASCII Art** (/tools/image-to-ascii/)
+  Description: Text art from an image, plain, Unicode blocks or coloured HTML.
+  Inputs: image. Engine: image-ascii. Keywords: ascii art, image to text, ascii, text art, unicode art, braille art.
+- **Sprite Sheet Generator** (/tools/sprite-sheet-generator/)
+  Description: Pack icons or frames into one PNG with CSS and JSON.
+  Inputs: image (batch/multiple supported). Engine: sprite-sheet. Keywords: sprite sheet, css sprites, texture atlas, spritesheet, game sprites, icon sprite.
+- **Placeholder Image Generator** (/tools/placeholder-image/)
+  Description: Dummy images of any size as PNG, JPG, WebP or SVG.
+  Inputs: interactive inputs. Engine: placeholder-image. Keywords: placeholder, dummy image, placeholder image, mockup image, image size, fake image.
+- **Image to Base64** (/tools/image-to-base64/)
+  Description: Encode an image as a Base64 data URI for HTML or CSS.
+  Inputs: image. Engine: base64. Keywords: image to base64, data uri, base64 image, inline image, img to base64, css background base64.
+
+### PDF tools (/pdf/) — 61 primary tools
+Work with PDFs privately. Merge, split, organize, sign and convert.
+
+- **Images to PDF** (/tools/images-to-pdf/)
+  Description: Combine images into a single PDF.
+  Inputs: image (batch/multiple supported). Engine: images-to-pdf. Keywords: jpg to pdf, png to pdf, images, convert, scan, photos to pdf.
+- **PDF Studio** (/tools/pdf-studio/)
+  Description: Organize, annotate, sign and watermark, all in one workspace.
+  Inputs: pdf (batch/multiple supported). Engine: pdf-studio. Keywords: pdf, editor, pages, reorder, rotate, delete, annotate, sign.
+- **PDF Editor** (/tools/pdf-editor/)
+  Description: Add text, images and signatures, fill forms, organize pages and redact PDFs.
+  Inputs: pdf (batch/multiple supported). Engine: pdf-editor. Keywords: edit pdf, pdf editor, edit pdf text, add text to pdf, sign pdf, fill pdf form, annotate pdf, redact pdf.
+- **PDF Viewer** (/tools/pdf-viewer/)
+  Description: Fast, private PDF reading with zoom and search.
+  Inputs: pdf. Engine: pdf-viewer. Keywords: view, read, open pdf, reader, viewer, search.
+- **Compress PDF** (/tools/pdf-compress/)
+  Description: Reduce PDF file size locally.
+  Inputs: pdf. Engine: pdf-compress. Keywords: compress, reduce, optimize, smaller, pdf size, shrink.
+- **Merge PDF** (/tools/pdf-merge/)
+  Description: Combine multiple PDFs in any order.
+  Inputs: pdf (batch/multiple supported). Engine: pdf-merge. Keywords: merge, combine, join, append, pdf.
+- **Split PDF** (/tools/pdf-split/)
+  Description: Split by ranges, every page or every N pages.
+  Inputs: pdf. Engine: pdf-split. Keywords: split, separate, pages, range, divide, burst.
+- **Extract Pages** (/tools/pdf-extract/)
+  Description: Pick pages and save them as a new PDF.
+  Inputs: pdf. Engine: pdf-split. Keywords: extract, pick pages, save pages, select pages, page extractor.
+- **Delete Pages** (/tools/pdf-delete-pages/)
+  Description: Remove unwanted pages.
+  Inputs: pdf (batch/multiple supported). Engine: pdf-studio. Keywords: delete pages, remove pages, drop pages.
+- **Reorder Pages** (/tools/pdf-reorder/)
+  Description: Drag pages into a new order.
+  Inputs: pdf (batch/multiple supported). Engine: pdf-studio. Keywords: reorder, rearrange, sort pages, move pages.
+- **Rotate Pages** (/tools/pdf-rotate/)
+  Description: Turn individual pages or all of them.
+  Inputs: pdf (batch/multiple supported). Engine: pdf-studio. Keywords: rotate pdf, turn pages, landscape, upside down.
+- **Duplicate Pages** (/tools/pdf-duplicate/)
+  Description: Copy pages within a document.
+  Inputs: pdf (batch/multiple supported). Engine: pdf-studio. Keywords: duplicate, copy pages, repeat.
+- **Reverse Pages** (/tools/pdf-reverse/)
+  Description: Flip the page order.
+  Inputs: pdf (batch/multiple supported). Engine: pdf-studio. Keywords: reverse, backwards, invert order.
+- **Page Organizer** (/tools/pdf-organizer/)
+  Description: Visual page grid for any document.
+  Inputs: pdf (batch/multiple supported). Engine: pdf-studio. Keywords: organize, page manager, thumbnails, arrange.
+- **PDF Annotator** (/tools/pdf-annotate/)
+  Description: Highlight, underline, draw and comment.
+  Inputs: pdf (batch/multiple supported). Engine: pdf-studio. Keywords: annotate, highlight, underline, strikethrough, draw, comment, markup.
+- **Sign PDF** (/tools/pdf-sign/)
+  Description: Draw or type a signature and place it.
+  Inputs: pdf (batch/multiple supported). Engine: pdf-studio. Keywords: sign, signature, e-sign, initials, fill.
+- **PDF to Images** (/tools/pdf-to-images/)
+  Description: Render pages to PNG or JPEG at any DPI.
+  Inputs: pdf. Engine: pdf-to-images. Keywords: pdf to png, pdf to jpg, render, rasterize, convert, export pages, pdf to image.
+- **PDF to Text** (/tools/pdf-to-text/)
+  Description: Extract the text layer from every page.
+  Inputs: pdf. Engine: pdf-to-text. Keywords: pdf to text, extract text, copy text, txt, ocr.
+- **PDF Metadata** (/tools/pdf-inspector/)
+  Description: View and edit title, author and document info.
+  Inputs: pdf. Engine: pdf-inspector. Keywords: metadata, properties, title, author, producer, info, pdf info.
+- **Remove PDF Metadata** (/tools/pdf-remove-metadata/)
+  Description: Strip author, software and XMP metadata.
+  Inputs: pdf. Engine: pdf-inspector. Keywords: remove metadata, strip, anonymize, privacy, clean pdf.
+- **PDF Size Analyzer** (/tools/pdf-size-analyzer/)
+  Description: See what makes a PDF large: images, fonts, pages.
+  Inputs: pdf. Engine: pdf-inspector. Keywords: size, analyze, why is my pdf large, images, fonts, breakdown.
+- **Add Watermark** (/tools/pdf-watermark/)
+  Description: Stamp text diagonally across pages.
+  Inputs: pdf. Engine: pdf-watermark. Keywords: watermark, stamp, confidential, draft, overlay.
+- **Add Page Numbers** (/tools/pdf-page-numbers/)
+  Description: Number pages with your choice of format and position.
+  Inputs: pdf. Engine: pdf-page-numbers. Keywords: page numbers, numbering, pagination, footer, bates.
+- **Extract PDF Images** (/tools/pdf-images/)
+  Description: Save the images embedded inside a PDF.
+  Inputs: pdf. Engine: pdf-images. Keywords: extract images, save images, embedded, photos from pdf, jpg.
+- **PDF Screenshot** (/tools/pdf-screenshot/)
+  Description: Capture a region of a page as a crisp PNG.
+  Inputs: pdf. Engine: pdf-viewer. Keywords: screenshot, capture, snip, region, clip, crop page.
+- **Remove Pages by Range** (/tools/pdf-delete-blank/)
+  Description: Drop page ranges like 2-4, 9.
+  Inputs: pdf. Engine: pdf-split. Keywords: remove range, delete range, cut pages.
+- **Compare PDFs** (/tools/pdf-compare/)
+  Description: Side-by-side, overlay, blink and difference views with per-page change scores.
+  Inputs: pdf (batch/multiple supported). Engine: pdf-compare. Keywords: compare pdf, pdf diff, difference, changes, redline, versions.
+- **Redact PDF (secure)** (/tools/pdf-redact/)
+  Description: Black out text so it’s truly removed, search or draw, then flatten.
+  Inputs: pdf. Engine: pdf-redact. Keywords: redact pdf, black out, censor, remove sensitive, secure redaction, privacy.
+- **PDF Header & Footer** (/tools/pdf-header-footer/)
+  Description: Add file name, dates and page numbers to the top and bottom.
+  Inputs: pdf. Engine: pdf-stamp. Keywords: header, footer, pdf header, pdf footer, running head.
+- **Add Date to PDF** (/tools/pdf-add-date/)
+  Description: Stamp today’s (or any) date on every page.
+  Inputs: pdf. Engine: pdf-stamp. Keywords: date stamp, add date, dated pdf.
+- **Bates Numbering** (/tools/pdf-bates/)
+  Description: Sequential legal numbering like ACME-000001.
+  Inputs: pdf. Engine: pdf-stamp. Keywords: bates, bates numbering, legal numbering, discovery, exhibit.
+- **Flatten PDF Form** (/tools/pdf-flatten/)
+  Description: Turn filled-in form fields into fixed page content.
+  Inputs: pdf. Engine: pdf-flatten. Keywords: flatten, flatten form, acroform, fillable, lock form.
+- **PDF Structure Inspector** (/tools/pdf-structure/)
+  Description: Version, pages, fonts, attachments, color spaces and annotations.
+  Inputs: pdf. Engine: pdf-structure. Keywords: pdf structure, pdf info, inspect pdf, pdf details.
+- **PDF Page Counter** (/tools/pdf-page-counter/)
+  Description: How many pages: plus paper sizes and orientation.
+  Inputs: pdf. Engine: pdf-structure. Keywords: page count, how many pages, count pages.
+- **PDF Page Size & Orientation** (/tools/pdf-page-dimensions/)
+  Description: Exact size, paper name, rotation and boxes for every page.
+  Inputs: pdf. Engine: pdf-structure. Keywords: page size, dimensions, orientation, a4 or letter, media box, landscape.
+- **PDF Version Checker** (/tools/pdf-version/)
+  Description: PDF version, encryption, tagging and fast web view.
+  Inputs: pdf. Engine: pdf-structure. Keywords: pdf version, pdf/a, encrypted, tagged pdf, linearized.
+- **PDF Font Inspector** (/tools/pdf-fonts/)
+  Description: Which fonts are used, embedded or substituted.
+  Inputs: pdf. Engine: pdf-structure. Keywords: pdf fonts, embedded fonts, font list, missing fonts.
+- **PDF Attachment Extractor** (/tools/pdf-attachments/)
+  Description: List and save files embedded inside a PDF.
+  Inputs: pdf. Engine: pdf-structure. Keywords: pdf attachments, embedded files, extract attachment, portfolio.
+- **PDF Color Space Inspector** (/tools/pdf-color-space/)
+  Description: Image color spaces (RGB, CMYK, gray) and annotation types.
+  Inputs: pdf. Engine: pdf-structure. Keywords: color space, cmyk, rgb, print ready.
+- **Text to PDF** (/tools/text-to-pdf/)
+  Description: Turn plain text into a clean, paginated PDF.
+  Inputs: text. Engine: text-to-pdf. Keywords: text to pdf, txt to pdf, notes to pdf, convert text.
+- **Markdown to PDF** (/tools/markdown-to-pdf/)
+  Description: Print Markdown as a styled PDF (any language).
+  Inputs: markdown. Engine: text-to-pdf. Keywords: markdown to pdf, md to pdf, readme to pdf.
+- **Word to PDF** (/tools/docx-to-pdf/)
+  Description: Convert Word documents (DOCX) to PDF with selectable text.
+  Inputs: interactive inputs. Engine: office-to-pdf. Keywords: word to pdf, docx to pdf, doc to pdf, convert word to pdf, word document to pdf, microsoft word to pdf.
+- **PowerPoint to PDF** (/tools/pptx-to-pdf/)
+  Description: Convert PowerPoint slides (PPTX) to a PDF, one slide per page.
+  Inputs: interactive inputs. Engine: office-to-pdf. Keywords: ppt to pdf, pptx to pdf, powerpoint to pdf, slides to pdf, presentation to pdf, convert ppt to pdf.
+- **HTML to PDF** (/tools/html-to-pdf/)
+  Description: Print sanitized HTML as a PDF via your browser.
+  Inputs: html. Engine: text-to-pdf. Keywords: html to pdf, webpage to pdf, print html.
+- **PDF Word Counter** (/tools/pdf-word-counter/)
+  Description: Words, characters, reading time and per-page counts.
+  Inputs: pdf. Engine: pdf-text-stats. Keywords: pdf word count, count words pdf, reading time, character count.
+- **PDF to HTML** (/tools/pdf-to-html/)
+  Description: Convert the text layer into simple semantic HTML.
+  Inputs: pdf. Engine: pdf-text-stats. Keywords: pdf to html, convert pdf, pdf to web.
+- **PDF Presentation Mode** (/tools/pdf-presentation/)
+  Description: Full-screen slides with keyboard navigation.
+  Inputs: pdf. Engine: pdf-present. Keywords: present, slides, presentation, fullscreen, slideshow, kiosk.
+- **PDF to WebP** (/tools/pdf-to-webp/)
+  Description: Render pages as WebP images (where the browser supports it).
+  Inputs: pdf. Engine: pdf-to-images. Keywords: pdf to webp, webp.
+- **PDF to JPG** (/tools/pdf-to-jpg/)
+  Description: Render pages as JPEG images.
+  Inputs: pdf. Engine: pdf-to-images. Keywords: pdf to jpg, pdf to jpeg, convert pdf to image.
+- **PDF to PNG** (/tools/pdf-to-png/)
+  Description: Render pages as lossless PNG images.
+  Inputs: pdf. Engine: pdf-to-images. Keywords: pdf to png, convert pdf.
+- **Extract Odd or Even Pages** (/tools/pdf-extract-odd-even/)
+  Description: Split out odd or even pages (e.g. for duplex scans).
+  Inputs: pdf. Engine: pdf-split. Keywords: odd pages, even pages, duplex, every other page.
+- **Unlock PDF** (/tools/pdf-unlock/)
+  Description: Remove a PDF’s password or printing/copying restrictions.
+  Inputs: pdf. Engine: pdf-password. Keywords: unlock pdf, remove pdf password, decrypt pdf, pdf password remover, unprotect pdf, remove restrictions, pdf security, open protected pdf.
+- **Protect PDF** (/tools/pdf-protect/)
+  Description: Encrypt a PDF with a password (AES-256).
+  Inputs: pdf. Engine: pdf-password. Keywords: protect pdf, password protect pdf, encrypt pdf, lock pdf, secure pdf, aes pdf, pdf password.
+- **Change PDF Password** (/tools/pdf-change-password/)
+  Description: Replace the password or permissions of a protected PDF.
+  Inputs: pdf. Engine: pdf-password. Keywords: change pdf password, new pdf password, reset pdf password, re-encrypt pdf.
+- **Restrict PDF Permissions** (/tools/pdf-restrict/)
+  Description: Block copying, editing or printing without an open password.
+  Inputs: pdf. Engine: pdf-password. Keywords: pdf permissions, disable copy pdf, prevent printing, no edit pdf, owner password, restrict pdf.
+- **N-up PDF (Pages per Sheet)** (/tools/pdf-n-up/)
+  Description: Put 2, 4, 6, 9 or 16 pages on each sheet to save paper.
+  Inputs: pdf. Engine: pdf-layout. Keywords: n-up, 2 up, 4 up, pages per sheet, multiple pages per page, handout, print multiple pages, imposition.
+- **PDF Booklet Maker** (/tools/pdf-booklet/)
+  Description: Impose pages for printing and folding into a booklet.
+  Inputs: pdf. Engine: pdf-layout. Keywords: booklet, saddle stitch, zine, imposition, fold, brochure, print booklet.
+- **Crop PDF** (/tools/pdf-crop/)
+  Description: Trim page margins, with automatic white-space detection.
+  Inputs: pdf. Engine: pdf-layout. Keywords: crop pdf, trim pdf, remove margins, cut pdf margins, crop box, white space.
+- **Resize PDF Pages** (/tools/pdf-resize/)
+  Description: Scale pages to A4, Letter, A3, A5 or Legal.
+  Inputs: pdf. Engine: pdf-layout. Keywords: resize pdf, a4 to letter, letter to a4, change page size, scale pdf, paper size, fit to page.
+- **Add Margins to PDF** (/tools/pdf-margins/)
+  Description: Add white space around pages for binding or notes.
+  Inputs: pdf. Engine: pdf-layout. Keywords: add margins, pdf margin, binding margin, white border, padding pdf, gutter.
+- **Merge Front & Back Scans** (/tools/pdf-interleave/)
+  Description: Interleave two PDFs: front 1, back 1, front 2….
+  Inputs: pdf (batch/multiple supported). Engine: pdf-layout. Keywords: interleave, alternate, duplex scan, front and back, collate, mix pages, double sided scan, merge alternating.
+
+### Data tools (/data/) — 25 primary tools
+Explore, clean, chart and convert CSV and JSON.
+
+- **CSV Studio** (/tools/csv-studio/)
+  Description: Explore, profile, clean, chart and export tabular data.
+  Inputs: csv. Engine: csv-studio. Keywords: csv, tsv, table, spreadsheet, data, excel, viewer, explorer.
+- **JSON Studio** (/tools/json-studio/)
+  Description: Format, validate, explore and convert JSON.
+  Inputs: json. Engine: json-studio. Keywords: json, format, beautify, minify, validate, tree, yaml, schema.
+- **CSV Analyzer** (/tools/csv-analyzer/)
+  Description: Column types, statistics, distributions and outliers.
+  Inputs: csv. Engine: csv-studio. Keywords: analyze, statistics, profile, mean, median, std dev, columns, dataset profiler.
+- **CSV Cleaner** (/tools/csv-cleaner/)
+  Description: Trim, dedupe, rename, split and convert columns.
+  Inputs: csv. Engine: csv-studio. Keywords: clean, trim, whitespace, dedupe, rename, case, find replace, convert types.
+- **CSV Charts** (/tools/csv-chart/)
+  Description: Bar, line, histogram, scatter and pie charts.
+  Inputs: csv. Engine: csv-studio. Keywords: chart, graph, visualize, plot, bar chart, line chart, histogram, scatter.
+- **Duplicate Row Finder** (/tools/csv-duplicates/)
+  Description: Count and remove exact duplicate rows.
+  Inputs: csv. Engine: csv-studio. Keywords: duplicates, dedupe, unique rows, duplicate finder.
+- **Missing Value Analyzer** (/tools/csv-missing/)
+  Description: Find empty cells per column at a glance.
+  Inputs: csv. Engine: csv-studio. Keywords: missing, empty, null, blank, completeness, data quality.
+- **Column Splitter** (/tools/csv-split-column/)
+  Description: Split one column into several by a delimiter.
+  Inputs: csv. Engine: csv-studio. Keywords: split column, separate, delimiter, first last name.
+- **Column Merger** (/tools/csv-merge-columns/)
+  Description: Join columns into one with a separator.
+  Inputs: csv. Engine: csv-studio. Keywords: merge columns, concatenate, join columns, combine.
+- **Sort & Filter Data** (/tools/csv-sort-filter/)
+  Description: Sort by any column and filter rows instantly.
+  Inputs: csv. Engine: csv-studio. Keywords: sort, filter, search rows, query, data sorter, data filter.
+- **CSV to JSON** (/tools/csv-to-json/)
+  Description: Turn CSV rows into a JSON array of objects.
+  Inputs: csv. Engine: json-csv. Keywords: csv to json, convert, array, objects.
+- **JSON to CSV** (/tools/json-to-csv/)
+  Description: Flatten JSON arrays into a spreadsheet.
+  Inputs: json. Engine: json-csv. Keywords: json to csv, flatten, spreadsheet, export, excel.
+- **JSON Formatter** (/tools/json-formatter/)
+  Description: Beautify or minify JSON with your indentation.
+  Inputs: json. Engine: json-studio. Keywords: json formatter, beautify, pretty print, minify, indent.
+- **JSON Validator** (/tools/json-validator/)
+  Description: Find syntax errors with exact line and column.
+  Inputs: json. Engine: json-studio. Keywords: json validator, lint, syntax error, validate, check json.
+- **JSON Viewer** (/tools/json-viewer/)
+  Description: Collapsible tree view for large documents.
+  Inputs: json. Engine: json-studio. Keywords: json viewer, tree, explore, collapse, navigate.
+- **JSON Schema Generator** (/tools/json-schema/)
+  Description: Infer a JSON Schema from sample data.
+  Inputs: json. Engine: json-studio. Keywords: json schema, infer, generate schema, types, draft 2020.
+- **JSON Diff** (/tools/json-diff/)
+  Description: Compare two JSON documents, key order ignored.
+  Inputs: json (batch/multiple supported). Engine: diff-checker. Keywords: json diff, compare json, difference, changes.
+- **TSV to CSV** (/tools/tsv-to-csv/)
+  Description: Tab-separated to comma-separated, with correct quoting.
+  Inputs: csv, text. Engine: csv-convert. Keywords: tsv to csv, tab to comma, convert tsv.
+- **CSV to TSV** (/tools/csv-to-tsv/)
+  Description: Comma-separated to tab-separated.
+  Inputs: csv. Engine: csv-convert. Keywords: csv to tsv, comma to tab, excel paste.
+- **CSV Delimiter Converter** (/tools/csv-delimiter-converter/)
+  Description: Switch between comma, semicolon, tab and pipe.
+  Inputs: csv. Engine: csv-convert. Keywords: delimiter, semicolon csv, pipe delimited, change separator.
+- **CSV Validator** (/tools/csv-validator/)
+  Description: Find ragged rows, duplicate headers and parse errors.
+  Inputs: csv. Engine: csv-convert. Keywords: csv validator, validate csv, csv lint, check csv.
+- **CSV Formatter** (/tools/csv-formatter/)
+  Description: Normalize quoting, trim cells and fix line endings.
+  Inputs: csv. Engine: csv-convert. Keywords: csv formatter, format csv, clean csv quoting.
+- **Statistics Calculator** (/tools/statistics-calculator/)
+  Description: Mean, median, mode, standard deviation, percentiles and outliers.
+  Inputs: text. Engine: statistics-calculator. Keywords: statistics, mean, median, mode, standard deviation, variance, percentile, quartile.
+- **Standard Deviation Calculator** (/tools/standard-deviation/)
+  Description: Sample and population standard deviation and variance.
+  Inputs: interactive inputs. Engine: statistics-calculator. Keywords: standard deviation, stdev, variance, sigma.
+- **Percentile Calculator** (/tools/percentile-calculator/)
+  Description: Quartiles, IQR and P10–P99.
+  Inputs: interactive inputs. Engine: statistics-calculator. Keywords: percentile, quartile, iqr, p90, p95.
+
+### Developer tools (/developer/) — 99 primary tools
+Formatters, encoders, decoders, generators and references.
+
+- **Regex Tester** (/tools/regex-tester/)
+  Description: Live matching, capture groups and replace.
+  Inputs: text. Engine: regex-tester. Keywords: regex, regexp, regular expression, match, replace, pattern, test.
+- **Regex Patterns** (/tools/regex-library/)
+  Description: Ready-made patterns for emails, URLs, dates and more.
+  Inputs: interactive inputs. Engine: regex-tester. Keywords: regex generator, common patterns, email regex, url regex, phone regex, cheatsheet.
+- **Diff Checker** (/tools/diff-checker/)
+  Description: Compare text, JSON or code side by side.
+  Inputs: text, json, markdown, sql, csv (batch/multiple supported). Engine: diff-checker. Keywords: diff, compare, difference, changes, code, merge.
+- **JWT Decoder** (/tools/jwt-decoder/)
+  Description: Decode header and claims, verify HMAC signatures.
+  Inputs: interactive inputs. Engine: jwt-decoder. Keywords: jwt, token, decode, json web token, bearer, claims, verify.
+- **Base64 Encoder** (/tools/base64/)
+  Description: Encode text or files as Base64 and data URLs.
+  Inputs: any. Engine: base64. Keywords: base64, encode, data url, btoa.
+- **Base64 Decoder** (/tools/base64-decode/)
+  Description: Decode Base64 back to text or a file.
+  Inputs: text. Engine: base64. Keywords: base64 decode, atob, decode, data url to file.
+- **URL Encoder** (/tools/url-encoder/)
+  Description: Percent-encode text and parse query strings.
+  Inputs: text. Engine: url-encoder. Keywords: url encode, percent encoding, encodeURIComponent, query string, uri.
+- **URL Decoder** (/tools/url-decoder/)
+  Description: Decode percent-encoded URLs and parameters.
+  Inputs: text. Engine: url-encoder. Keywords: url decode, decodeURIComponent, unescape, query params.
+- **HTML Encoder** (/tools/html-entities/)
+  Description: Escape text as HTML entities.
+  Inputs: text, html. Engine: html-entities. Keywords: html encode, escape, entities, &amp;, sanitize.
+- **HTML Decoder** (/tools/html-decode/)
+  Description: Turn &amp; and &#x27; back into characters.
+  Inputs: text, html. Engine: html-entities. Keywords: html decode, unescape, entities.
+- **Hash Generator** (/tools/hash-generator/)
+  Description: SHA-1, SHA-256, SHA-384, SHA-512 and HMAC.
+  Inputs: any. Engine: hash-generator. Keywords: hash, sha, sha256, sha512, checksum, digest, hmac, integrity.
+- **UUID Generator** (/tools/uuid-generator/)
+  Description: Generate UUID v4 and time-ordered v7 IDs.
+  Inputs: interactive inputs. Engine: uuid-generator. Keywords: uuid, guid, id, random, generate, v4, v7.
+- **Nano ID Generator** (/tools/nanoid-generator/)
+  Description: Short, URL-safe random IDs with custom alphabets.
+  Inputs: interactive inputs. Engine: uuid-generator. Keywords: nanoid, short id, random id, slug id, url safe.
+- **Timestamp Converter** (/tools/timestamp-converter/)
+  Description: Unix time, ISO 8601 and time zones.
+  Inputs: interactive inputs. Engine: timestamp-converter. Keywords: timestamp, unix, epoch, date, iso, time zone, utc, convert.
+- **SQL Formatter** (/tools/sql-formatter/)
+  Description: Format and highlight SQL for many dialects.
+  Inputs: sql. Engine: sql-formatter. Keywords: sql, format, beautify, query, postgres, mysql, sqlite.
+- **SQL Minifier** (/tools/sql-minifier/)
+  Description: Collapse SQL onto a single line.
+  Inputs: sql. Engine: sql-formatter. Keywords: sql minify, compress sql, one line.
+- **YAML Formatter** (/tools/yaml-formatter/)
+  Description: Validate and format YAML, convert to JSON.
+  Inputs: yaml. Engine: yaml-formatter. Keywords: yaml, yml, format, validate, lint, kubernetes, docker compose.
+- **YAML ⇄ JSON** (/tools/yaml-json/)
+  Description: Convert between YAML and JSON both ways.
+  Inputs: yaml, json. Engine: yaml-formatter. Keywords: yaml to json, json to yaml, convert.
+- **XML Formatter** (/tools/xml-formatter/)
+  Description: Pretty-print, minify and validate XML.
+  Inputs: xml. Engine: xml-formatter. Keywords: xml, format, pretty print, beautify, minify, sitemap, rss.
+- **XML Validator** (/tools/xml-validator/)
+  Description: Check that XML is well-formed.
+  Inputs: xml. Engine: xml-formatter. Keywords: xml validator, well-formed, lint, parse error.
+- **Cron Expression Helper** (/tools/cron-helper/)
+  Description: Explain cron schedules and preview next runs.
+  Inputs: interactive inputs. Engine: cron-helper. Keywords: cron, crontab, schedule, expression, next run, every minute.
+- **HTTP Status Codes** (/tools/http-status/)
+  Description: Every status code with meaning and usage.
+  Inputs: interactive inputs. Engine: http-status. Keywords: http status, 404, 500, status code, response, reference.
+- **MIME Type Lookup** (/tools/mime-lookup/)
+  Description: Find the MIME type for an extension, or the reverse.
+  Inputs: interactive inputs. Engine: mime-lookup. Keywords: mime, content type, media type, extension, application/json.
+- **User-Agent Inspector** (/tools/user-agent/)
+  Description: Parse browser, engine, OS and device from a UA string.
+  Inputs: interactive inputs. Engine: user-agent. Keywords: user agent, ua, browser, parse, device, os.
+- **Browser Info** (/tools/browser-info/)
+  Description: Screen, features and capabilities of this browser.
+  Inputs: interactive inputs. Engine: browser-info. Keywords: browser info, capabilities, screen size, device pixel ratio, webgl, features, what is my browser.
+- **Keyboard Inspector** (/tools/keyboard-tester/)
+  Description: See key, code and modifiers for any keypress, plus app shortcuts.
+  Inputs: interactive inputs. Engine: keyboard-tester. Keywords: keyboard, keycode, event.key, event.code, shortcuts, keyboard shortcut reference.
+- **Hex Encoder** (/tools/hex-encoder/)
+  Description: Text to hexadecimal UTF-8 bytes.
+  Inputs: text. Engine: encoding-converter. Keywords: hex, hexadecimal, encode, bytes, text to hex.
+- **Hex Decoder** (/tools/hex-decoder/)
+  Description: Hexadecimal bytes back to text.
+  Inputs: text. Engine: encoding-converter. Keywords: hex, decode, hex to text, 0x.
+- **Text ⇄ Binary** (/tools/binary-converter/)
+  Description: Text to 8-bit binary and back.
+  Inputs: text. Engine: encoding-converter. Keywords: binary, text to binary, bits, 01.
+- **Text ⇄ ASCII Codes** (/tools/ascii-converter/)
+  Description: Characters to decimal byte values and back.
+  Inputs: text. Engine: encoding-converter. Keywords: ascii, ascii codes, char codes, decimal, bytes.
+- **Text ⇄ Octal** (/tools/octal-converter/)
+  Description: Characters to octal byte values.
+  Inputs: text. Engine: encoding-converter. Keywords: octal, base 8.
+- **Unicode Escape Converter** (/tools/unicode-converter/)
+  Description: Text ⇄ \u escapes, code points and back.
+  Inputs: text. Engine: encoding-converter. Keywords: unicode, escape, \u, code point, utf-16, emoji.
+- **Text ⇄ Unicode Code Points** (/tools/code-point-converter/)
+  Description: U+0041 notation for every character.
+  Inputs: text. Engine: encoding-converter. Keywords: code point, U+, unicode.
+- **Base32 Encode / Decode** (/tools/base32-encoder/)
+  Description: RFC 4648 Base32 (used by TOTP secrets).
+  Inputs: text. Engine: encoding-converter. Keywords: base32, rfc4648, totp, 2fa secret.
+- **ROT13** (/tools/rot13/)
+  Description: The classic letter-rotation cipher.
+  Inputs: text. Engine: encoding-converter. Keywords: rot13, caesar, cipher, spoiler.
+- **Morse Code Translator** (/tools/morse-code/)
+  Description: Text ⇄ Morse code.
+  Inputs: text. Engine: encoding-converter. Keywords: morse, morse code, dots dashes, telegraph.
+- **Unicode Character Inspector** (/tools/unicode-inspector/)
+  Description: Code point, UTF-8/16 bytes and type of every character.
+  Inputs: text. Engine: encoding-converter. Keywords: unicode, character, inspect, invisible, utf-8 bytes, emoji, code point.
+- **JSON Minifier** (/tools/json-minifier/)
+  Description: Remove whitespace and see the size saved.
+  Inputs: json. Engine: json-transform. Keywords: json, minify, compress json, compact.
+- **JSON Sort Keys** (/tools/json-sort-keys/)
+  Description: Alphabetize keys at every level.
+  Inputs: json. Engine: json-transform. Keywords: json, sort keys, order, canonical.
+- **JSON Flatten** (/tools/json-flatten/)
+  Description: Nested objects to dot-path keys.
+  Inputs: json. Engine: json-transform. Keywords: json, flatten, dot notation, paths.
+- **JSON Unflatten** (/tools/json-unflatten/)
+  Description: Dot-path keys back to nested JSON.
+  Inputs: json. Engine: json-transform. Keywords: json, unflatten, nest, expand.
+- **JSON Escape** (/tools/json-escape/)
+  Description: Turn text into a JSON string literal.
+  Inputs: json. Engine: json-transform. Keywords: json, escape, string, quotes, stringify.
+- **JSON Unescape** (/tools/json-unescape/)
+  Description: Turn a JSON string literal back into text.
+  Inputs: json. Engine: json-transform. Keywords: json, unescape, parse string, \n.
+- **JSONPath Tester** (/tools/json-path/)
+  Description: Query JSON with $.store.book[*].title and filters.
+  Inputs: json. Engine: json-transform. Keywords: jsonpath, json path, query, filter, jq.
+- **JSON to TypeScript** (/tools/json-to-typescript/)
+  Description: Generate interfaces from a JSON sample.
+  Inputs: json. Engine: json-transform. Keywords: json to typescript, interface, types, ts, codegen.
+- **URL Parser** (/tools/url-parser/)
+  Description: Break a URL into protocol, host, path, query and fragment.
+  Inputs: text. Engine: url-tools. Keywords: url parser, parse url, query string, url components, host.
+- **URL Cleaner** (/tools/url-cleaner/)
+  Description: Strip utm_, fbclid, gclid and other tracking from links.
+  Inputs: interactive inputs. Engine: url-tools. Keywords: clean url, remove tracking, utm remover, fbclid, gclid, tracking parameters.
+- **UTM Cleaner** (/tools/utm-cleaner/)
+  Description: Remove UTM campaign parameters from a link.
+  Inputs: interactive inputs. Engine: url-tools. Keywords: utm cleaner, remove utm, strip utm.
+- **Query String Builder** (/tools/query-string-builder/)
+  Description: Build properly encoded ?key=value strings.
+  Inputs: interactive inputs. Engine: url-tools. Keywords: query string, build url, url params, search params, encode.
+- **Query String Parser** (/tools/query-string-parser/)
+  Description: See every parameter in a URL, decoded.
+  Inputs: interactive inputs. Engine: url-tools. Keywords: query string parser, parse query, url params.
+- **UTM Link Builder** (/tools/utm-builder/)
+  Description: Campaign URLs with utm_source, medium and campaign.
+  Inputs: interactive inputs. Engine: url-tools. Keywords: utm builder, campaign url, utm generator, google analytics, tracking link.
+- **HTTP Client** (/tools/http-client/)
+  Description: Send GET, POST, PUT, PATCH and DELETE requests from your browser.
+  Inputs: interactive inputs. Engine: http-client. Keywords: http client, api client, rest client, postman, request, fetch, curl.
+- **cURL Converter** (/tools/curl-converter/)
+  Description: Turn a cURL command into fetch, Axios, Python, Go or PHP.
+  Inputs: interactive inputs. Engine: http-client. Keywords: curl to fetch, curl converter, curl to python, convert curl, curl.
+- **cURL Generator** (/tools/curl-generator/)
+  Description: Build a cURL command from a request form.
+  Inputs: interactive inputs. Engine: http-client. Keywords: curl generator, curl command, build curl.
+- **fetch() Code Generator** (/tools/fetch-generator/)
+  Description: JavaScript fetch code for any request.
+  Inputs: interactive inputs. Engine: http-client. Keywords: fetch generator, javascript fetch, fetch code.
+- **Axios Code Generator** (/tools/axios-generator/)
+  Description: Axios request code for any request.
+  Inputs: interactive inputs. Engine: http-client. Keywords: axios, axios generator, axios code.
+- **HTTPie Command Generator** (/tools/httpie-generator/)
+  Description: HTTPie commands for any request.
+  Inputs: interactive inputs. Engine: http-client. Keywords: httpie, http command.
+- **HTTP Headers Reference** (/tools/http-headers-reference/)
+  Description: What every common request and response header does.
+  Inputs: interactive inputs. Engine: reference. Keywords: http headers, headers reference, cors headers, cache-control, security headers.
+- **Git Command Reference** (/tools/git-commands/)
+  Description: Everyday git commands, with undo recipes.
+  Inputs: interactive inputs. Engine: reference. Keywords: git commands, git cheatsheet, git reference, undo commit, git stash.
+- **ASCII Table** (/tools/ascii-table/)
+  Description: All 128 ASCII characters with decimal, hex, octal and binary.
+  Inputs: interactive inputs. Engine: reference. Keywords: ascii table, ascii codes, character codes, control characters.
+- **Gitignore Generator** (/tools/gitignore-generator/)
+  Description: Combine templates for Node, Python, Go, Rust, Next.js, IDEs and OSes.
+  Inputs: interactive inputs. Engine: git-tools. Keywords: .gitignore, gitignore generator, gitignore template, ignore files.
+- **Conventional Commit Builder** (/tools/conventional-commit/)
+  Description: Well-formed commit messages with type, scope and breaking changes.
+  Inputs: interactive inputs. Engine: git-tools. Keywords: conventional commits, commit message, git commit, changelog, semantic commit.
+- **Git Branch Name Generator** (/tools/git-branch-name/)
+  Description: Clean branch names from a ticket and description.
+  Inputs: interactive inputs. Engine: git-tools. Keywords: branch name, git branch, feature branch.
+- **SemVer Calculator** (/tools/semver-calculator/)
+  Description: Parse, compare and bump versions; check npm ranges.
+  Inputs: interactive inputs. Engine: git-tools. Keywords: semver, semantic version, version bump, npm range, caret, tilde.
+- **SemVer Parser** (/tools/semver-parser/)
+  Description: Major, minor, patch, pre-release and build parts.
+  Inputs: interactive inputs. Engine: git-tools. Keywords: semver parser, parse version.
+- **GitHub URL Parser** (/tools/github-url-parser/)
+  Description: Owner, repo, branch and path, plus raw, clone and ZIP links.
+  Inputs: interactive inputs. Engine: git-tools. Keywords: github url, raw github, clone url, github link.
+- **CSV to SQL INSERT** (/tools/csv-to-sql/)
+  Description: INSERT statements (and CREATE TABLE) from CSV.
+  Inputs: csv. Engine: sql-tools. Keywords: csv to sql, sql insert, insert statements, import csv.
+- **JSON to SQL INSERT** (/tools/json-to-sql/)
+  Description: INSERT statements from an array of JSON objects.
+  Inputs: json. Engine: sql-tools. Keywords: json to sql, sql insert from json.
+- **SQL INSERT Generator** (/tools/sql-insert-generator/)
+  Description: Batch INSERTs for PostgreSQL, MySQL, SQLite and SQL Server.
+  Inputs: interactive inputs. Engine: sql-tools. Keywords: sql insert, insert generator, bulk insert.
+- **SQL IN Clause Generator** (/tools/sql-in-clause/)
+  Description: Turn a list of values into IN (…).
+  Inputs: interactive inputs. Engine: sql-tools. Keywords: sql in, in clause, where in, list to sql.
+- **Mock Data Generator** (/tools/mock-data-generator/)
+  Description: Synthetic users, orders and more, JSON, CSV, SQL or TypeScript.
+  Inputs: interactive inputs. Engine: mock-data. Keywords: mock data, fake data, test data, dummy data, seed data, faker.
+- **Mock JSON Generator** (/tools/mock-json/)
+  Description: Synthetic JSON records from a schema.
+  Inputs: interactive inputs. Engine: mock-data. Keywords: mock json, fake json, json generator.
+- **Mock CSV Generator** (/tools/mock-csv/)
+  Description: Synthetic CSV datasets from a schema.
+  Inputs: interactive inputs. Engine: mock-data. Keywords: mock csv, fake csv, sample csv.
+- **HTML Formatter** (/tools/html-formatter/)
+  Description: Beautify HTML with consistent indentation.
+  Inputs: html. Engine: code-format. Keywords: html formatter, beautify html, html prettify, indent html.
+- **HTML Minifier** (/tools/html-minifier/)
+  Description: Remove whitespace and comments from HTML.
+  Inputs: html. Engine: code-format. Keywords: html minifier, minify html, compress html.
+- **CSS Formatter** (/tools/css-formatter/)
+  Description: Beautify CSS rules and media queries.
+  Inputs: interactive inputs. Engine: code-format. Keywords: css formatter, beautify css, css prettify.
+- **CSS Minifier** (/tools/css-minifier/)
+  Description: Smaller CSS with strings and comments handled safely.
+  Inputs: interactive inputs. Engine: code-format. Keywords: css minifier, minify css, compress css.
+- **HTML / CSS / JS Playground** (/tools/html-playground/)
+  Description: Write code and see it run in a locked-down sandbox.
+  Inputs: interactive inputs. Engine: code-playground. Keywords: playground, html playground, codepen, jsfiddle, sandbox, live preview.
+- **CSS Playground** (/tools/css-playground/)
+  Description: Try CSS against live HTML.
+  Inputs: interactive inputs. Engine: code-playground. Keywords: css playground, css sandbox.
+- **JavaScript Playground** (/tools/javascript-playground/)
+  Description: Run JavaScript with a console, no network access.
+  Inputs: interactive inputs. Engine: code-playground. Keywords: javascript playground, js console, run javascript.
+- **Regex Escape** (/tools/regex-escape/)
+  Description: Escape special characters so text matches literally.
+  Inputs: interactive inputs. Engine: regex-tools. Keywords: regex escape, escape regex, literal regex.
+- **Regex Splitter** (/tools/regex-splitter/)
+  Description: Split text on a regular expression.
+  Inputs: interactive inputs. Engine: regex-tools. Keywords: regex split, split text, split by regex.
+- **Regex Match Extractor** (/tools/regex-match-extractor/)
+  Description: Pull every match or capture group into a list.
+  Inputs: interactive inputs. Engine: regex-tools. Keywords: regex extract, match extractor, capture groups, extract matches.
+- **JWT Generator / Signer** (/tools/jwt-generator/)
+  Description: Sign JWTs with HS256, RS256, PS256, ES256 or EdDSA.
+  Inputs: interactive inputs. Engine: jwt-generator. Keywords: jwt generator, sign jwt, create jwt, jwt encoder, hs256, rs256, jws, token generator.
+- **Subnet / CIDR Calculator** (/tools/subnet-calculator/)
+  Description: Network, broadcast, host range and mask for any IPv4 CIDR.
+  Inputs: interactive inputs. Engine: network-tools. Keywords: subnet calculator, cidr, netmask, ip range, broadcast address, subnetting, ipv4, wildcard mask.
+- **Subnet Splitter** (/tools/cidr-splitter/)
+  Description: Divide a network into equal smaller subnets.
+  Inputs: interactive inputs. Engine: network-tools. Keywords: split subnet, vlsm, divide network, subnetting, cidr split.
+- **IP Range to CIDR** (/tools/ip-range-to-cidr/)
+  Description: The smallest set of CIDR blocks covering a range.
+  Inputs: interactive inputs. Engine: network-tools. Keywords: ip range to cidr, range to subnet, cidr list, firewall rules.
+- **IPv6 Calculator** (/tools/ipv6-calculator/)
+  Description: Compress, expand and analyse IPv6 addresses and prefixes.
+  Inputs: interactive inputs. Engine: network-tools. Keywords: ipv6, ipv6 compress, expand ipv6, ipv6 subnet, ip6.arpa, link local.
+- **IP Address Converter** (/tools/ip-converter/)
+  Description: IPv4 as integer, hex, binary and IPv4-mapped IPv6.
+  Inputs: interactive inputs. Engine: network-tools. Keywords: ip to decimal, ip to integer, ip to hex, ip to binary, int to ip.
+- **chmod Calculator** (/tools/chmod-calculator/)
+  Description: Unix permissions: checkboxes, octal, symbolic and umask.
+  Inputs: interactive inputs. Engine: chmod-calculator. Keywords: chmod, file permissions, 755, 644, rwx, unix permissions, umask, linux permissions.
+- **Code to Image** (/tools/code-to-image/)
+  Description: Beautiful highlighted code screenshots for slides and posts.
+  Inputs: text. Engine: code-to-image. Keywords: code screenshot, code to image, carbon, code snippet image, ray.so, share code, syntax highlight image.
+- **AI Token Counter & Cost Estimator** (/tools/ai-token-counter/)
+  Description: Estimate LLM token counts and API costs for GPT, Claude and Gemini prompts locally.
+  Inputs: text. Engine: ai-token-counter. Keywords: ai token counter, llm token counter, gpt token counter, claude token estimator, prompt length, api cost calculator, context window.
+- **.env File Validator & Diff** (/tools/env-validator/)
+  Description: Validate, sort, mask secrets and compare .env files side by side in your browser.
+  Inputs: text. Engine: env-validator. Keywords: env validator, dotenv checker, env diff, mask env secrets, dotenv formatter, env example generator.
+- **Robots.txt & AI Crawler Generator** (/tools/robots-txt-generator/)
+  Description: Generate clean robots.txt rules for Googlebot, Bingbot, OAI-SearchBot, Claude-SearchBot and PerplexityBot.
+  Inputs: text. Engine: robots-txt-generator. Keywords: robots.txt generator, ai crawler robots.txt, gptbot robots, oai-searchbot, seo robots generator, perplexitybot.
+- **Schema.org JSON-LD Generator** (/tools/schema-jsonld-generator/)
+  Description: Build valid JSON-LD structured data for Articles, FAQs, Products, Organizations and Software Apps.
+  Inputs: text. Engine: schema-jsonld-generator. Keywords: schema generator, json-ld generator, faq schema, structured data builder, seo schema markup, rich snippets.
+- **GraphQL Formatter & Minifier** (/tools/graphql-formatter/)
+  Description: Pretty-print, indent or minify GraphQL queries, mutations and SDL schemas in your browser.
+  Inputs: text. Engine: code-format. Keywords: graphql formatter, graphql beautifier, graphql minifier, gql pretty print.
+- **HAR Network File Analyzer** (/tools/har-analyzer/)
+  Description: Inspect HTTP Archive (.har) requests, slowest endpoints, status codes and transfer sizes locally.
+  Inputs: json, any. Engine: har-analyzer. Keywords: har viewer, har analyzer, http archive inspector, network waterfall local, devtools har.
+- **TOML ⇄ JSON Converter** (/tools/toml-to-json/)
+  Description: Parse, validate and convert TOML configuration files (Cargo, pyproject, wrangler) to JSON and back.
+  Inputs: text, json. Engine: toml-converter. Keywords: toml to json, json to toml, toml parser, toml validator, wrangler toml converter.
+- **Visual Cron Expression Builder** (/tools/cron-builder/)
+  Description: Build standard 5-field cron schedules visually with human explanations and next 10 run timestamps.
+  Inputs: text. Engine: cron-helper. Keywords: cron builder, cron expression generator, crontab maker, schedule generator, cloudflare cron.
+
+### Text tools (/text/) — 62 primary tools
+Write, clean, count and transform text.
+
+- **Markdown Editor** (/tools/markdown-editor/)
+  Description: Write Markdown with a live, sanitized preview.
+  Inputs: markdown, text. Engine: markdown-editor. Keywords: markdown, md, editor, readme, write, notes.
+- **Markdown Preview** (/tools/markdown-preview/)
+  Description: Render a Markdown file full-width.
+  Inputs: markdown. Engine: markdown-editor. Keywords: markdown preview, render, view md, readme viewer.
+- **Text Cleaner** (/tools/text-cleaner/)
+  Description: Trim, dedupe, sort and clean up messy text.
+  Inputs: text, csv, markdown. Engine: text-cleaner. Keywords: clean, trim, whitespace, dedupe, sort, strip html, smart quotes.
+- **Text Analyzer** (/tools/text-analyzer/)
+  Description: Words, sentences, paragraphs, reading time.
+  Inputs: text, markdown. Engine: text-analyzer. Keywords: analyze, statistics, readability, sentences, paragraphs.
+- **Word Counter** (/tools/word-counter/)
+  Description: Count words as you type or paste.
+  Inputs: text. Engine: text-analyzer. Keywords: word count, count words, essay, length.
+- **Character Counter** (/tools/character-counter/)
+  Description: Characters with and without spaces, bytes.
+  Inputs: text. Engine: text-analyzer. Keywords: character count, letters, tweet length, chars, bytes.
+- **Reading Time** (/tools/reading-time/)
+  Description: Estimate reading and speaking time.
+  Inputs: text. Engine: text-analyzer. Keywords: reading time, speaking time, minutes to read, wpm.
+- **Remove Duplicate Lines** (/tools/remove-duplicate-lines/)
+  Description: Keep the first of every repeated line.
+  Inputs: text. Engine: text-cleaner. Keywords: duplicate lines, unique lines, dedupe.
+- **Sort Lines** (/tools/sort-lines/)
+  Description: Alphabetical, natural or by length.
+  Inputs: text. Engine: text-cleaner. Keywords: sort lines, alphabetize, order.
+- **Reverse Lines** (/tools/reverse-lines/)
+  Description: Flip the order of lines.
+  Inputs: text. Engine: text-cleaner. Keywords: reverse lines, flip, invert order.
+- **Remove Empty Lines** (/tools/remove-empty-lines/)
+  Description: Delete blank lines.
+  Inputs: text. Engine: text-cleaner. Keywords: empty lines, blank lines, remove gaps.
+- **Extract URLs** (/tools/extract-urls/)
+  Description: Pull every link out of text.
+  Inputs: text. Engine: text-cleaner. Keywords: extract urls, links, find links.
+- **Extract Emails** (/tools/extract-emails/)
+  Description: Find every email address.
+  Inputs: text. Engine: text-cleaner. Keywords: extract emails, email addresses, harvest.
+- **Extract Hashtags** (/tools/extract-hashtags/)
+  Description: Collect #hashtags from posts.
+  Inputs: text. Engine: text-cleaner. Keywords: hashtags, tags, social.
+- **Extract Mentions** (/tools/extract-mentions/)
+  Description: Collect @mentions from posts.
+  Inputs: text. Engine: text-cleaner. Keywords: mentions, handles, usernames, social.
+- **Case Converter** (/tools/case-converter/)
+  Description: UPPER, lower, Title, Sentence and code cases.
+  Inputs: text. Engine: case-converter. Keywords: case, uppercase, lowercase, title case, sentence case.
+- **camelCase** (/tools/camel-case/)
+  Description: Convert text to camelCase.
+  Inputs: text. Engine: case-converter. Keywords: camelcase, case, convert, variable name, camel.
+- **PascalCase** (/tools/pascal-case/)
+  Description: Convert text to PascalCase.
+  Inputs: text. Engine: case-converter. Keywords: pascalcase, case, convert, variable name, pascal.
+- **snake_case** (/tools/snake-case/)
+  Description: Convert text to snake_case.
+  Inputs: text. Engine: case-converter. Keywords: snake_case, case, convert, variable name, snake.
+- **kebab-case** (/tools/kebab-case/)
+  Description: Convert text to kebab-case.
+  Inputs: text. Engine: case-converter. Keywords: kebab-case, case, convert, variable name, kebab.
+- **Slug Generator** (/tools/slug-generator/)
+  Description: Turn titles into clean URL slugs.
+  Inputs: text. Engine: slug-generator. Keywords: slug, url, permalink, seo, slugify.
+- **Lorem Ipsum** (/tools/lorem-ipsum/)
+  Description: Placeholder paragraphs, sentences or words.
+  Inputs: interactive inputs. Engine: lorem-ipsum. Keywords: lorem ipsum, placeholder, dummy text, filler.
+- **Text Diff** (/tools/text-diff/)
+  Description: Compare two versions of any text.
+  Inputs: text (batch/multiple supported). Engine: diff-checker. Keywords: text diff, compare text, changes, track changes.
+- **Find & Replace** (/tools/find-replace/)
+  Description: Replace text with plain or regex search.
+  Inputs: text. Engine: find-replace. Keywords: find and replace, search replace, substitute, bulk replace.
+- **Line Numbers** (/tools/line-numbers/)
+  Description: Add or remove line numbers.
+  Inputs: text. Engine: line-numbers. Keywords: line numbers, number lines, prefix, remove numbering.
+- **Whitespace Visualizer** (/tools/whitespace-visualizer/)
+  Description: Reveal tabs, NBSPs and invisible characters.
+  Inputs: text. Engine: whitespace-visualizer. Keywords: whitespace, invisible characters, zero width, nbsp, tabs, hidden characters.
+- **Markdown to HTML** (/tools/markdown-to-html/)
+  Description: Convert Markdown to clean, sanitized HTML.
+  Inputs: markdown. Engine: markdown-tools. Keywords: markdown to html, md to html, convert markdown.
+- **HTML to Markdown** (/tools/html-to-markdown/)
+  Description: Convert HTML (sanitized first) into Markdown.
+  Inputs: html. Engine: markdown-tools. Keywords: html to markdown, html to md, convert html.
+- **Markdown TOC Generator** (/tools/markdown-toc/)
+  Description: Table of contents with GitHub-style anchors.
+  Inputs: markdown. Engine: markdown-tools. Keywords: markdown toc, table of contents, readme toc, anchors.
+- **Markdown Link Extractor** (/tools/markdown-link-extractor/)
+  Description: Every link, image and reference in a Markdown file.
+  Inputs: markdown. Engine: markdown-tools. Keywords: markdown links, extract links, link checker.
+- **Markdown Formatter** (/tools/markdown-formatter/)
+  Description: Consistent headings, bullets and spacing.
+  Inputs: markdown. Engine: markdown-tools. Keywords: markdown formatter, format markdown, prettify markdown, lint markdown.
+- **Duplicate Word Finder** (/tools/duplicate-word-finder/)
+  Description: Overused words and accidental doubles like “the the”.
+  Inputs: text. Engine: text-repeats. Keywords: duplicate words, repeated words, overused words, word frequency.
+- **Repeated Phrase Finder** (/tools/repeated-phrase-finder/)
+  Description: Phrases you used more than once.
+  Inputs: text. Engine: text-repeats. Keywords: repeated phrases, n-grams, duplicate sentences, phrase frequency.
+- **Shuffle Lines** (/tools/shuffle-lines/)
+  Description: Randomize the order of lines.
+  Inputs: text. Engine: text-cleaner. Keywords: shuffle lines, randomize, random order.
+- **Trim Whitespace** (/tools/trim-whitespace/)
+  Description: Remove spaces at the start and end of every line.
+  Inputs: text. Engine: text-cleaner. Keywords: trim, whitespace, leading spaces, trailing spaces.
+- **Remove Extra Spaces** (/tools/remove-extra-spaces/)
+  Description: Collapse runs of spaces into one.
+  Inputs: text. Engine: text-cleaner. Keywords: extra spaces, double spaces, collapse spaces.
+- **Strip HTML Tags** (/tools/strip-html-tags/)
+  Description: Plain text from HTML markup.
+  Inputs: text. Engine: text-cleaner. Keywords: strip html, remove tags, html to text.
+- **Smart Quotes to Straight** (/tools/smart-quotes/)
+  Description: Replace curly quotes and apostrophes with straight ones.
+  Inputs: text. Engine: text-cleaner. Keywords: smart quotes, curly quotes, straight quotes.
+- **Extract Numbers** (/tools/extract-numbers/)
+  Description: Pull every number out of text.
+  Inputs: text. Engine: text-cleaner. Keywords: extract numbers, find numbers, digits.
+- **Extract Phone Numbers** (/tools/extract-phone-numbers/)
+  Description: Find phone numbers in text.
+  Inputs: text. Engine: text-cleaner. Keywords: extract phone, phone numbers, find phones.
+- **CONSTANT_CASE** (/tools/constant-case/)
+  Description: Convert text to CONSTANT_CASE.
+  Inputs: text. Engine: case-converter. Keywords: constant_case, case, convert, variable name, screamingSnake.
+- **dot.case** (/tools/dot-case/)
+  Description: Convert text to dot.case.
+  Inputs: text. Engine: case-converter. Keywords: dot.case, case, convert, variable name, dot.
+- **path/case** (/tools/path-case/)
+  Description: Convert text to path/case.
+  Inputs: text. Engine: case-converter. Keywords: path/case, case, convert, variable name, path.
+- **lowercase** (/tools/lowercase/)
+  Description: Convert text to lowercase.
+  Inputs: text. Engine: case-converter. Keywords: lowercase, case, convert, variable name, lower.
+- **UPPERCASE** (/tools/uppercase/)
+  Description: Convert text to UPPERCASE.
+  Inputs: text. Engine: case-converter. Keywords: uppercase, case, convert, variable name, upper.
+- **Title Case** (/tools/title-case/)
+  Description: Convert text to Title Case.
+  Inputs: text. Engine: case-converter. Keywords: title case, case, convert, variable name, title.
+- **Sentence case** (/tools/sentence-case/)
+  Description: Convert text to Sentence case.
+  Inputs: text. Engine: case-converter. Keywords: sentence case, case, convert, variable name, sentence.
+- **Sentence Counter** (/tools/sentence-counter/)
+  Description: Sentences, average length and readability.
+  Inputs: text. Engine: text-analyzer. Keywords: sentence count, count sentences, sentences.
+- **Paragraph Counter** (/tools/paragraph-counter/)
+  Description: How many paragraphs, words per paragraph.
+  Inputs: text. Engine: text-analyzer. Keywords: paragraph count, count paragraphs.
+- **Line Counter** (/tools/line-counter/)
+  Description: Lines, blank lines and the longest line.
+  Inputs: text. Engine: text-analyzer. Keywords: line count, count lines, number of lines.
+- **Markdown Diff** (/tools/markdown-diff/)
+  Description: Compare two Markdown documents line by line.
+  Inputs: markdown, text. Engine: diff-checker. Keywords: markdown diff, compare markdown, readme diff.
+- **Fancy Text Generator** (/tools/fancy-text-generator/)
+  Description: 30 Unicode styles: bold, script, bubbles, upside-down, that paste anywhere.
+  Inputs: text. Engine: fancy-text. Keywords: fancy text, font generator, instagram fonts, cool text, unicode text, stylish text, bio fonts.
+- **Bold Text Generator** (/tools/bold-text-generator/)
+  Description: 𝐁𝐨𝐥𝐝 Unicode text for posts and bios.
+  Inputs: interactive inputs. Engine: fancy-text. Keywords: bold text, bold font, bold letters, bold unicode.
+- **Italic Text Generator** (/tools/italic-text-generator/)
+  Description: 𝘐𝘵𝘢𝘭𝘪𝘤 Unicode text that pastes anywhere.
+  Inputs: interactive inputs. Engine: fancy-text. Keywords: italic text, italic font, slanted text.
+- **Cursive Text Generator** (/tools/cursive-text-generator/)
+  Description: 𝒮𝒸𝓇𝒾𝓅𝓉 and cursive Unicode letters.
+  Inputs: interactive inputs. Engine: fancy-text. Keywords: cursive text, script font, calligraphy text, handwriting font.
+- **Strikethrough Text** (/tools/strikethrough-text/)
+  Description: S̶t̶r̶i̶k̶e̶ through text with combining marks.
+  Inputs: interactive inputs. Engine: fancy-text. Keywords: strikethrough, cross out text, strike text, underline text.
+- **Upside Down Text** (/tools/upside-down-text/)
+  Description: Flip text upside down (ʇxǝʇ uʍop ǝpısdn).
+  Inputs: interactive inputs. Engine: fancy-text. Keywords: upside down text, flip text, reverse text, australian text.
+- **Small Caps Text** (/tools/small-caps-text/)
+  Description: sᴍᴀʟʟ ᴄᴀᴘs Unicode text.
+  Inputs: interactive inputs. Engine: fancy-text. Keywords: small caps, tiny text, small capitals.
+- **Bubble Text** (/tools/bubble-text/)
+  Description: Ⓒⓘⓡⓒⓛⓔⓓ and squared letters.
+  Inputs: interactive inputs. Engine: fancy-text. Keywords: bubble text, circle letters, bubble letters, squared text.
+- **Fancy Text to Plain Text** (/tools/fancy-to-plain-text/)
+  Description: Turn Unicode-styled text back into normal letters.
+  Inputs: text. Engine: fancy-text. Keywords: remove fancy font, normalize unicode, plain text, unstyle text, nfkc.
+- **AI Prompt Cleaner & Formatter** (/tools/prompt-cleaner/)
+  Description: Strip hidden unicode, normalize whitespace, redact PII and structure LLM prompts locally.
+  Inputs: text. Engine: text-cleaner. Keywords: prompt cleaner, llm prompt formatter, clean prompt text, remove invisible characters, ai prompt tool.
+- **Markdown Table Generator** (/tools/markdown-table-generator/)
+  Description: Build, edit, align and import CSV/TSV into clean GitHub-Flavored Markdown tables.
+  Inputs: text, csv. Engine: markdown-tools. Keywords: markdown table generator, csv to markdown table, gfm table editor, format markdown table.
+
+### Design tools (/design/) — 37 primary tools
+Color, gradients, CSS, SVG and typography.
+
+- **Color Picker** (/tools/color-tools/)
+  Description: Pick and convert HEX, RGB, HSL, HSV and OKLCH.
+  Inputs: interactive inputs. Engine: color-tools. Keywords: color, picker, hex, rgb, hsl, hsv, converter, color converter.
+- **Palette Generator** (/tools/palette-generator/)
+  Description: Harmonies, shades, tints and full scales.
+  Inputs: interactive inputs. Engine: color-tools. Keywords: palette, complementary, analogous, triadic, shades, tints, scheme.
+- **Gradient Generator** (/tools/gradient-generator/)
+  Description: Linear, radial and conic CSS gradients.
+  Inputs: interactive inputs. Engine: gradient-generator. Keywords: gradient, css gradient, linear, radial, conic, background.
+- **Shadow Generator** (/tools/css-shadow/)
+  Description: Layered CSS box-shadows with live preview.
+  Inputs: interactive inputs. Engine: css-shadow. Keywords: shadow, box-shadow, css, elevation, drop shadow.
+- **Border Radius** (/tools/border-radius/)
+  Description: Per-corner border-radius CSS.
+  Inputs: interactive inputs. Engine: css-shadow. Keywords: border radius, rounded corners, css, blob.
+- **Contrast Checker** (/tools/contrast-checker/)
+  Description: WCAG 2 contrast ratio for text and UI.
+  Inputs: interactive inputs. Engine: contrast-checker. Keywords: contrast, wcag, accessibility, a11y, aa, aaa, wcag checker.
+- **Type Scale** (/tools/type-scale/)
+  Description: Modular typographic scale as CSS.
+  Inputs: interactive inputs. Engine: type-scale. Keywords: typography, type scale, font size, modular scale, css, rem.
+- **Font Pairing** (/tools/font-pairing/)
+  Description: Try heading and body font combinations.
+  Inputs: interactive inputs. Engine: font-pairing. Keywords: font pairing, typography, heading font, body font, specimen, playground.
+- **Font Preview** (/tools/font-inspector/)
+  Description: Preview local font files and type specimens.
+  Inputs: font. Engine: font-inspector. Keywords: font, ttf, otf, woff, preview, specimen.
+- **SVG Viewer** (/tools/svg-tools/)
+  Description: Preview and inspect SVG safely.
+  Inputs: svg. Engine: svg-tools. Keywords: svg, viewer, vector, icon, preview.
+- **SVG Optimizer** (/tools/svg-optimizer/)
+  Description: Minify SVG and strip editor metadata.
+  Inputs: svg. Engine: svg-tools. Keywords: svg optimize, minify svg, svgo, smaller.
+- **SVG to PNG** (/tools/svg-to-png/)
+  Description: Rasterize SVG at any size.
+  Inputs: svg. Engine: svg-tools. Keywords: svg to png, rasterize, export png, icon png.
+- **SVG Inspector** (/tools/svg-inspector/)
+  Description: viewBox, dimensions, elements and safety report.
+  Inputs: svg. Engine: svg-tools. Keywords: svg inspector, viewbox, elements, dimensions, sanitize.
+- **Spacing Calculator** (/tools/spacing-calculator/)
+  Description: px ⇄ rem and spacing scales as CSS tokens.
+  Inputs: interactive inputs. Engine: spacing-calculator. Keywords: spacing, px to rem, rem to px, scale, design tokens, 4pt grid, 8pt grid.
+- **Text Shadow Generator** (/tools/text-shadow-generator/)
+  Description: Layered, 3D and neo-brutal text shadows.
+  Inputs: interactive inputs. Engine: css-generator. Keywords: text shadow, css text shadow, 3d text, long shadow.
+- **Glassmorphism Generator** (/tools/glassmorphism-generator/)
+  Description: Frosted-glass cards with backdrop blur.
+  Inputs: interactive inputs. Engine: css-generator. Keywords: glassmorphism, glass, frosted, backdrop filter, blur card.
+- **Neumorphism Generator** (/tools/neumorphism-generator/)
+  Description: Soft UI surfaces: flat, concave, convex, pressed.
+  Inputs: interactive inputs. Engine: css-generator. Keywords: neumorphism, soft ui, neumorphic, inset shadow.
+- **Neo-Brutalism Generator** (/tools/neo-brutalism-generator/)
+  Description: Thick borders, hard shadows and tactile states.
+  Inputs: interactive inputs. Engine: css-generator. Keywords: neo brutalism, brutalist, hard shadow, offset shadow, border.
+- **CSS Button Generator** (/tools/css-button-generator/)
+  Description: Solid, outline, soft and neo-brutal buttons with hover states.
+  Inputs: interactive inputs. Engine: css-generator. Keywords: css button, button generator, button style, hover.
+- **CSS Blob Generator** (/tools/css-blob-generator/)
+  Description: Organic blob shapes with pure border-radius.
+  Inputs: interactive inputs. Engine: css-generator. Keywords: blob, organic shape, css blob, fancy border radius.
+- **CSS Noise Generator** (/tools/css-noise-generator/)
+  Description: Grain texture as a tiny inline SVG.
+  Inputs: interactive inputs. Engine: css-generator. Keywords: noise, grain, texture, css noise, film grain.
+- **CSS clamp() Generator** (/tools/clamp-generator/)
+  Description: Fluid font sizes and spacing between two viewport widths.
+  Inputs: interactive inputs. Engine: clamp-generator. Keywords: clamp, fluid typography, responsive font, vw, fluid type, css clamp.
+- **Responsive Font Calculator** (/tools/responsive-font-calculator/)
+  Description: Font size that scales with the viewport, as clamp().
+  Inputs: interactive inputs. Engine: clamp-generator. Keywords: responsive font, font size, viewport, scale.
+- **Color Blindness Simulator** (/tools/color-blindness-simulator/)
+  Description: See images and palettes as people with color vision deficiencies do.
+  Inputs: image. Engine: color-blindness-simulator. Keywords: color blindness, colorblind, deuteranopia, protanopia, tritanopia, achromatopsia, accessibility, cvd.
+- **Background Generator** (/tools/background-generator/)
+  Description: Wallpapers: mesh, gradients, noise and patterns at any size.
+  Inputs: interactive inputs. Engine: pattern-generator. Keywords: background, wallpaper, mesh gradient, generator, desktop background.
+- **Mesh Gradient Generator** (/tools/mesh-gradient-generator/)
+  Description: Soft, blended multi-color gradients.
+  Inputs: interactive inputs. Engine: pattern-generator. Keywords: mesh gradient, aurora, blurred gradient, gradient background.
+- **Pattern Generator** (/tools/pattern-generator/)
+  Description: Dots, grids, stripes, waves, checks and geometric patterns.
+  Inputs: interactive inputs. Engine: pattern-generator. Keywords: pattern, seamless, dots, grid, stripes, geometric, css pattern.
+- **Noise Texture Generator** (/tools/noise-texture-generator/)
+  Description: Grainy textures as PNG.
+  Inputs: interactive inputs. Engine: pattern-generator. Keywords: noise texture, grain, texture png.
+- **CSS Pattern Generator** (/tools/css-pattern-generator/)
+  Description: Patterns you can copy as pure CSS backgrounds.
+  Inputs: interactive inputs. Engine: pattern-generator. Keywords: css pattern, css background, repeating gradient, stripes css.
+- **px ⇄ rem / em Converter** (/tools/px-to-rem/)
+  Description: Pixels to rem and em (and back) for any root size.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: px to rem, rem to px, px to em, css units.
+- **Viewport Unit Calculator** (/tools/viewport-calculator/)
+  Description: vw, vh, vmin and vmax to pixels.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: vw to px, vh, viewport units, vw calculator.
+- **8px Grid Calculator** (/tools/grid-calculator/)
+  Description: Snap sizes to an 8-point (or any) grid.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: 8px grid, 8pt grid, spacing grid, baseline grid.
+- **Golden Ratio Calculator** (/tools/golden-ratio/)
+  Description: Split a size by φ and build a golden type scale.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: golden ratio, phi, 1.618, proportion.
+- **SVG to React / JSX Converter** (/tools/svg-to-jsx/)
+  Description: Convert raw SVG markup into clean camelCase React, Preact or Astro components locally.
+  Inputs: svg, text. Engine: svg-tools. Keywords: svg to jsx, svg to react, svg component converter, svgr online, clean svg react.
+- **Tailwind Color Scale Generator** (/tools/tailwind-color-shades/)
+  Description: Generate complete 50-950 Tailwind CSS v4 @theme and CSS variable color ramps from any hex.
+  Inputs: text. Engine: color-tools. Keywords: tailwind color generator, tailwind 50 950 shades, css color scale, oklch palette, brand color ramp.
+- **WCAG Contrast Matrix** (/tools/wcag-contrast-matrix/)
+  Description: Test an entire palette of colors against every background for WCAG AA and AAA contrast ratios.
+  Inputs: text. Engine: contrast-checker. Keywords: wcag contrast matrix, color palette accessibility, aa aaa grid, contrast grid checker.
+- **CSS Grid Layout Generator** (/tools/css-grid-builder/)
+  Description: Design responsive CSS Grid templates with columns, rows, gaps and copyable CSS code.
+  Inputs: interactive inputs. Engine: css-generator. Keywords: css grid generator, grid layout builder, responsive css grid, grid template columns.
+
+### File tools (/files/) — 12 primary tools
+Inspect, archive, rename, compare and analyze files.
+
+- **Batch Image Processor** (/tools/batch-images/)
+  Description: Resize, convert and compress many images to a ZIP.
+  Inputs: image (batch/multiple supported). Engine: batch-images. Keywords: batch, bulk, multiple, images, resize, convert, compress, zip.
+- **File Inspector** (/tools/file-inspector/)
+  Description: Type, signature, metadata and hex for any file.
+  Inputs: any. Engine: file-inspector. Keywords: file, metadata, mime, inspect, info, hex, magic number, metadata inspector.
+- **ZIP Extractor** (/tools/zip-tool/)
+  Description: Browse a ZIP and extract selected files.
+  Inputs: zip (batch/multiple supported). Engine: zip-tool. Keywords: zip, unzip, extract, archive, open zip.
+- **ZIP Creator** (/tools/zip-create/)
+  Description: Bundle files and folders into a ZIP.
+  Inputs: any (batch/multiple supported). Engine: zip-tool. Keywords: zip, compress, archive, bundle, create zip, download as zip.
+- **File Type Detector** (/tools/file-type-detector/)
+  Description: Identify a file by its contents, not its name.
+  Inputs: any. Engine: file-inspector. Keywords: file type, what is this file, magic bytes, signature, extension mismatch, mime inspector.
+- **File Size Analyzer** (/tools/file-size-analyzer/)
+  Description: See what takes up space in a folder.
+  Inputs: any (batch/multiple supported). Engine: file-size-analyzer. Keywords: file size, disk usage, folder size, largest files, space, breakdown.
+- **Batch Rename** (/tools/batch-rename/)
+  Description: Rename many files with patterns, then download as ZIP.
+  Inputs: any (batch/multiple supported). Engine: batch-rename. Keywords: rename, batch rename, bulk rename, numbering, pattern, find replace filenames.
+- **Duplicate File Finder** (/tools/duplicate-files/)
+  Description: Find identical files by content hash.
+  Inputs: any (batch/multiple supported). Engine: duplicate-files. Keywords: duplicate files, identical, same file, dedupe, hash, cleanup.
+- **File Compare** (/tools/file-compare/)
+  Description: Check whether two files are byte-for-byte identical.
+  Inputs: any (batch/multiple supported). Engine: file-compare. Keywords: compare files, identical, checksum, binary diff, byte.
+- **Folder Overview** (/tools/folder-inspector/)
+  Description: Count files by type across a dropped folder.
+  Inputs: any (batch/multiple supported). Engine: file-size-analyzer. Keywords: folder, file types, count, overview, directory.
+- **Archive Browser** (/tools/zip-browser/)
+  Description: Look inside ZIP files without extracting.
+  Inputs: zip. Engine: zip-tool. Keywords: browse zip, list contents, preview archive.
+- **Hex Viewer** (/tools/hex-viewer/)
+  Description: Raw bytes of any file in hex and ASCII, with search and an inspector.
+  Inputs: any. Engine: hex-viewer. Keywords: hex viewer, hex editor, hexdump, xxd, binary viewer, bytes, file header, magic bytes.
+
+### Utilities (/utilities/) — 79 primary tools
+Unit converters and everyday calculators.
+
+- **Unix Timestamp** (/tools/unix-timestamp/)
+  Description: Current epoch time and conversions.
+  Inputs: interactive inputs. Engine: timestamp-converter. Keywords: unix timestamp, epoch now, current time, seconds since 1970.
+- **Aspect Ratio Calculator** (/tools/aspect-ratio/)
+  Description: Calculate and scale dimensions by ratio.
+  Inputs: interactive inputs. Engine: aspect-ratio. Keywords: aspect ratio, 16:9, dimensions, resolution, scale.
+- **Unit Converter** (/tools/unit-converter/)
+  Description: Length, mass, temperature, data, speed and more.
+  Inputs: interactive inputs. Engine: unit-converter. Keywords: unit, convert, metric, imperial, conversion.
+- **Length Converter** (/tools/length-converter/)
+  Description: Convert length units instantly.
+  Inputs: interactive inputs. Engine: unit-converter. Keywords: length, meters, feet, inches, miles, km, convert, units.
+- **Weight Converter** (/tools/weight-converter/)
+  Description: Convert weight units instantly.
+  Inputs: interactive inputs. Engine: unit-converter. Keywords: weight, mass, kg, pounds, ounces, grams, convert, units.
+- **Temperature Converter** (/tools/temperature-converter/)
+  Description: Convert temperature units instantly.
+  Inputs: interactive inputs. Engine: unit-converter. Keywords: temperature, celsius, fahrenheit, kelvin, convert, units.
+- **Speed Converter** (/tools/speed-converter/)
+  Description: Convert speed units instantly.
+  Inputs: interactive inputs. Engine: unit-converter. Keywords: speed, mph, km/h, knots, m/s, convert, units.
+- **Area Converter** (/tools/area-converter/)
+  Description: Convert area units instantly.
+  Inputs: interactive inputs. Engine: unit-converter. Keywords: area, square meters, acres, hectares, sq ft, convert, units.
+- **Volume Converter** (/tools/volume-converter/)
+  Description: Convert volume units instantly.
+  Inputs: interactive inputs. Engine: unit-converter. Keywords: volume, liters, gallons, cups, ml, convert, units.
+- **Bytes Converter** (/tools/bytes-converter/)
+  Description: Convert bytes units instantly.
+  Inputs: interactive inputs. Engine: unit-converter. Keywords: bytes, kb, mb, gb, tb, kib, mib, data size.
+- **Percentage Calculator** (/tools/percentage-calculator/)
+  Description: Percent of, what percent, change and difference.
+  Inputs: interactive inputs. Engine: percentage-calculator. Keywords: percent, percentage, calculator, math, of.
+- **Percentage Change** (/tools/percentage-change/)
+  Description: Increase or decrease between two values.
+  Inputs: interactive inputs. Engine: percentage-calculator. Keywords: percentage change, increase, decrease, growth, delta.
+- **Ratio Calculator** (/tools/ratio-calculator/)
+  Description: Simplify ratios and solve a : b = c : x.
+  Inputs: interactive inputs. Engine: ratio-calculator. Keywords: ratio, proportion, simplify, scale, a:b.
+- **Compound Interest** (/tools/compound-interest/)
+  Description: Growth with contributions, year by year.
+  Inputs: interactive inputs. Engine: compound-interest. Keywords: compound interest, savings, investment, growth, future value, contributions.
+- **CAGR Calculator** (/tools/cagr-calculator/)
+  Description: Compound annual growth rate between two values.
+  Inputs: interactive inputs. Engine: cagr-calculator. Keywords: cagr, annual growth, return, investment, rate.
+- **Loan Calculator** (/tools/loan-calculator/)
+  Description: Monthly payment, total interest and amortization.
+  Inputs: interactive inputs. Engine: loan-calculator. Keywords: loan, mortgage, payment, amortization, interest, schedule.
+- **EMI Calculator** (/tools/emi-calculator/)
+  Description: Equated monthly installment for any loan.
+  Inputs: interactive inputs. Engine: loan-calculator. Keywords: emi, equated monthly installment, loan emi, home loan, car loan.
+- **Discount Calculator** (/tools/discount-calculator/)
+  Description: Sale price, savings and stacked discounts.
+  Inputs: interactive inputs. Engine: discount-calculator. Keywords: discount, sale, price, savings, percent off, coupon.
+- **Tip Calculator** (/tools/tip-calculator/)
+  Description: Tip and split the bill.
+  Inputs: interactive inputs. Engine: tip-calculator. Keywords: tip, gratuity, split bill, restaurant.
+- **Time Calculator** (/tools/time-calculator/)
+  Description: Add and subtract hours, minutes and seconds.
+  Inputs: interactive inputs. Engine: time-calculator. Keywords: time calculator, add time, hours, minutes, duration, timesheet.
+- **Date Difference** (/tools/date-difference/)
+  Description: Days, weeks and business days between dates.
+  Inputs: interactive inputs. Engine: date-difference. Keywords: date difference, days between, age, countdown, business days, add days.
+- **Time Zone Converter** (/tools/timezone-converter/)
+  Description: Compare a moment across time zones.
+  Inputs: interactive inputs. Engine: timezone-converter. Keywords: time zone, timezone, world clock, utc, meeting planner, convert time.
+- **DPI & Print Size** (/tools/dpi-calculator/)
+  Description: Pixels, inches and DPI for printing.
+  Inputs: interactive inputs. Engine: dpi-calculator. Keywords: dpi, ppi, print size, inches, resolution, 300 dpi.
+- **Resolution Calculator** (/tools/resolution-calculator/)
+  Description: Megapixels, aspect ratio and pixel density.
+  Inputs: interactive inputs. Engine: dpi-calculator. Keywords: resolution, megapixels, ppi, screen density, 4k, 1080p.
+- **Scientific Calculator** (/tools/scientific-calculator/)
+  Description: Trigonometry, logs, powers, factorials and history.
+  Inputs: interactive inputs. Engine: scientific-calculator. Keywords: calculator, scientific, sin, cos, tan, log, math, expression.
+- **Simple Interest** (/tools/simple-interest/)
+  Description: Interest on a principal without compounding.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: simple interest, interest, principal, loan.
+- **SIP Calculator** (/tools/sip-calculator/)
+  Description: Future value of a monthly investment plan.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: sip, systematic investment, mutual fund, monthly investment, future value.
+- **Inflation Calculator** (/tools/inflation-calculator/)
+  Description: Future cost and purchasing power over time.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: inflation, purchasing power, future cost, cpi.
+- **Savings Goal Calculator** (/tools/savings-goal/)
+  Description: How long until you reach a savings target.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: savings, goal, save, months to save.
+- **Rule of 72** (/tools/rule-of-72/)
+  Description: Years for an investment to double.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: rule of 72, double money, doubling time.
+- **Unit Price Comparison** (/tools/unit-price/)
+  Description: Which pack is better value per gram, ml or piece.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: unit price, price per, best value, compare price, grocery.
+- **VAT / GST / Sales Tax** (/tools/vat-calculator/)
+  Description: Add or remove tax from a price.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: vat, gst, sales tax, tax, add tax, remove tax, inclusive.
+- **Average Calculator** (/tools/average-calculator/)
+  Description: Mean, sum and count of a list of numbers.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: average, mean, sum.
+- **Weighted Average** (/tools/weighted-average/)
+  Description: Average where each value has a weight.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: weighted average, weighted mean, gpa, grade.
+- **Prime Number Checker** (/tools/prime-checker/)
+  Description: Is it prime? Prime factorization and the next prime.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: prime, factorization, factors, composite.
+- **GCD & LCM Calculator** (/tools/gcd-lcm/)
+  Description: Greatest common divisor and least common multiple.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: gcd, lcm, hcf, greatest common divisor, least common multiple.
+- **Factorial Calculator** (/tools/factorial-calculator/)
+  Description: Exact n! for large numbers.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: factorial, n!, permutations.
+- **Exponent & Root Calculator** (/tools/exponent-calculator/)
+  Description: Powers and nth roots.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: exponent, power, root, nth root, square.
+- **Logarithm Calculator** (/tools/logarithm-calculator/)
+  Description: log in any base, ln and log₂.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: log, logarithm, ln, natural log, log2.
+- **Modulo Calculator** (/tools/modulo-calculator/)
+  Description: Modulo vs. remainder, and the integer quotient.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: modulo, mod, remainder, division.
+- **Quadratic Equation Solver** (/tools/quadratic-solver/)
+  Description: Real and complex roots of ax² + bx + c.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: quadratic, equation, roots, solver, discriminant.
+- **Fraction Calculator** (/tools/fraction-calculator/)
+  Description: Add, subtract, multiply and divide fractions.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: fraction, fractions, mixed number, simplify.
+- **Split Bill Calculator** (/tools/split-bill/)
+  Description: Split a bill and tip between people.
+  Inputs: interactive inputs. Engine: tip-calculator. Keywords: split bill, split, share, restaurant, per person.
+- **Proportion Calculator** (/tools/proportion-calculator/)
+  Description: Solve a : b = c : x and simplify ratios.
+  Inputs: interactive inputs. Engine: ratio-calculator. Keywords: proportion, rule of three, cross multiply, ratio.
+- **Mortgage Calculator** (/tools/mortgage-calculator/)
+  Description: Monthly payment, total interest and amortization.
+  Inputs: interactive inputs. Engine: loan-calculator. Keywords: mortgage, home loan, house, monthly payment, amortization.
+- **World Clock** (/tools/world-clock/)
+  Description: Current time across cities and time zones.
+  Inputs: interactive inputs. Engine: timezone-converter. Keywords: world clock, time zones, current time, cities, meeting planner.
+- **QR Code Generator** (/tools/qr-generator/)
+  Description: Links, text, Wi-Fi, contacts and more, PNG or SVG.
+  Inputs: interactive inputs. Engine: qr-generator. Keywords: qr, qr code, generator, link, url, wifi, vcard, scan.
+- **Wi-Fi QR Code** (/tools/wifi-qr/)
+  Description: Let guests join your Wi-Fi by scanning.
+  Inputs: interactive inputs. Engine: qr-generator. Keywords: wifi qr, wi-fi, network, password, guest.
+- **Contact QR Code (vCard)** (/tools/vcard-qr/)
+  Description: A scannable business card.
+  Inputs: interactive inputs. Engine: qr-generator. Keywords: vcard, contact, business card, qr.
+- **QR Code Scanner** (/tools/qr-scanner/)
+  Description: Read QR codes from images, screenshots or your camera.
+  Inputs: image. Engine: qr-scanner. Keywords: qr scanner, scan, read qr, decode qr, camera.
+- **Barcode Generator** (/tools/barcode-generator/)
+  Description: Code 128, EAN-13, UPC-A, EAN-8 and Code 39.
+  Inputs: interactive inputs. Engine: barcode-generator. Keywords: barcode, code 128, ean, upc, code 39, label, sku.
+- **EAN-13 Barcode** (/tools/ean-barcode/)
+  Description: Retail product barcodes with automatic check digit.
+  Inputs: interactive inputs. Engine: barcode-generator. Keywords: ean, ean-13, ean13, product barcode, gtin.
+- **UPC-A Barcode** (/tools/upc-barcode/)
+  Description: US/Canada retail barcodes.
+  Inputs: interactive inputs. Engine: barcode-generator. Keywords: upc, upc-a, barcode, retail.
+- **Week Number** (/tools/week-number/)
+  Description: ISO week number, day of year and week date ranges.
+  Inputs: interactive inputs. Engine: date-tools. Keywords: week number, iso week, what week is it, calendar week, kw.
+- **ISO 8601 Formatter** (/tools/iso-8601-formatter/)
+  Description: A date in ISO 8601, RFC 2822, Unix and more.
+  Inputs: interactive inputs. Engine: date-tools. Keywords: iso 8601, date format, rfc 2822, utc, timestamp format.
+- **Relative Time** (/tools/relative-time/)
+  Description: “3 days ago” or “in 2 hours” for any date.
+  Inputs: interactive inputs. Engine: date-tools. Keywords: relative time, time ago, from now, humanize date.
+- **Countdown** (/tools/countdown-timer/)
+  Description: Live countdown to (or time since) any date.
+  Inputs: interactive inputs. Engine: date-tools. Keywords: countdown, days until, time until, event countdown.
+- **Duration Calculator** (/tools/duration-calculator/)
+  Description: Add durations like 1h 30m + 2:20:00, convert to ISO 8601.
+  Inputs: interactive inputs. Engine: date-tools. Keywords: duration, add time, hours minutes, iso duration, pt1h.
+- **Working Days Calculator** (/tools/working-days/)
+  Description: Business days between dates, skipping weekends and holidays.
+  Inputs: interactive inputs. Engine: date-tools. Keywords: working days, business days, weekdays, workdays, excluding weekends.
+- **Add / Subtract Days** (/tools/add-days/)
+  Description: The date N days before or after another.
+  Inputs: interactive inputs. Engine: date-difference. Keywords: add days, subtract days, days from today, date plus.
+- **Random Number Generator** (/tools/random-number/)
+  Description: Secure random numbers in any range, unique or sorted.
+  Inputs: interactive inputs. Engine: random-generator. Keywords: random number, rng, random integer, lottery, pick a number.
+- **Random Color Generator** (/tools/random-color/)
+  Description: Random colors with HEX, RGB and HSL.
+  Inputs: interactive inputs. Engine: random-generator. Keywords: random color, color generator, random hex.
+- **Random Name Generator** (/tools/random-name/)
+  Description: Made-up names and usernames for testing.
+  Inputs: interactive inputs. Engine: random-generator. Keywords: random name, name generator, fake name.
+- **Random Picker** (/tools/random-picker/)
+  Description: Pick winners or shuffle a list fairly.
+  Inputs: interactive inputs. Engine: random-generator. Keywords: random picker, raffle, giveaway, wheel, shuffle list, choose random.
+- **Dice Roller & Coin Flip** (/tools/dice-roller/)
+  Description: Roll any dice (d4–d100) or flip a coin.
+  Inputs: interactive inputs. Engine: random-generator. Keywords: dice, roll dice, d20, coin flip, heads or tails.
+- **Number Base Converter** (/tools/number-base-converter/)
+  Description: Binary, octal, decimal, hex and any base 2–36, any size.
+  Inputs: interactive inputs. Engine: number-tools. Keywords: base converter, binary to decimal, decimal to hex, hex to decimal, radix, two's complement, base 36.
+- **Roman Numeral Converter** (/tools/roman-numerals/)
+  Description: Numbers to Roman numerals and back (1–3999).
+  Inputs: interactive inputs. Engine: number-tools. Keywords: roman numerals, roman numeral converter, mmxxiv, number to roman.
+- **Number to Words** (/tools/number-to-words/)
+  Description: Write any number out in English words.
+  Inputs: interactive inputs. Engine: number-tools. Keywords: number to words, spell number, numbers in words, write number, ordinal.
+- **Amount in Words (Cheque Writer)** (/tools/amount-in-words/)
+  Description: Money amounts written out for cheques and invoices.
+  Inputs: interactive inputs. Engine: number-tools. Keywords: cheque writer, check writer, amount in words, dollars in words, invoice amount words.
+- **Stopwatch** (/tools/stopwatch/)
+  Description: Precise stopwatch with lap times.
+  Inputs: interactive inputs. Engine: timer. Keywords: stopwatch, lap timer, chronometer, stop watch.
+- **Countdown Timer** (/tools/timer/)
+  Description: Minutes-and-seconds timer with an alarm.
+  Inputs: interactive inputs. Engine: timer. Keywords: timer, countdown, kitchen timer, alarm, 5 minute timer, online timer.
+- **Pomodoro Timer** (/tools/pomodoro-timer/)
+  Description: Focus and break rounds (25/5/15) with sound.
+  Inputs: interactive inputs. Engine: timer. Keywords: pomodoro, focus timer, productivity, work timer, study timer, tomato.
+- **BMI Calculator** (/tools/bmi-calculator/)
+  Description: Body mass index and the healthy weight range for your height.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: bmi, body mass index, healthy weight, bmi calculator.
+- **Calorie Calculator (TDEE)** (/tools/calorie-calculator/)
+  Description: Daily calories to maintain, lose or gain weight.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: calories, tdee, bmr, calorie calculator, maintenance calories, mifflin.
+- **Age Calculator** (/tools/age-calculator/)
+  Description: Exact age in years, months and days, and the next birthday.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: age calculator, how old am i, date of birth, birthday, age in days.
+- **Fuel Cost Calculator** (/tools/fuel-cost-calculator/)
+  Description: Trip fuel cost from distance, economy and price.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: fuel cost, gas cost, trip cost, mpg, petrol cost, road trip.
+- **Electricity Cost Calculator** (/tools/electricity-cost-calculator/)
+  Description: Running cost of a device per day, month and year.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: electricity cost, power cost, kwh, energy cost, watts, appliance cost.
+- **Running Pace Calculator** (/tools/pace-calculator/)
+  Description: Pace, speed and race-time predictions.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: pace calculator, running pace, min per km, marathon time, 5k pace, race predictor.
+- **WebP & AVIF Bandwidth Calculator** (/tools/image-savings-calculator/)
+  Description: Estimate monthly CDN bandwidth and Core Web Vitals LCP savings from migrating PNG/JPG to WebP or AVIF.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: webp savings calculator, avif bandwidth calculator, image optimization roi, lcp image calculator.
+
+### Business tools (/business/) — 23 primary tools
+Invoices, receipts, quotes and the numbers behind a business.
+
+- **Invoice Generator** (/tools/invoice-generator/)
+  Description: Professional invoices with line items, tax and discounts, saved as PDF.
+  Inputs: interactive inputs. Engine: document-generator. Keywords: invoice, bill, billing, freelance, pdf invoice, tax invoice.
+- **Receipt Generator** (/tools/receipt-generator/)
+  Description: Payment receipts as printable PDFs.
+  Inputs: interactive inputs. Engine: document-generator. Keywords: receipt, payment receipt, paid, proof of payment.
+- **Quote / Estimate Generator** (/tools/quote-generator/)
+  Description: Price quotes with validity dates.
+  Inputs: interactive inputs. Engine: document-generator. Keywords: quote, estimate, quotation, proposal, pricing.
+- **Simple Bill Generator** (/tools/bill-generator/)
+  Description: A quick bill for a customer.
+  Inputs: interactive inputs. Engine: document-generator. Keywords: bill, simple bill, cash memo.
+- **Expense Report** (/tools/expense-report/)
+  Description: Itemized expenses for reimbursement.
+  Inputs: interactive inputs. Engine: document-generator. Keywords: expense, expense report, reimbursement, expenses.
+- **Packing Slip** (/tools/packing-slip/)
+  Description: Shipment contents without prices.
+  Inputs: interactive inputs. Engine: document-generator. Keywords: packing slip, packing list, shipping, delivery note.
+- **Profit Margin Calculator** (/tools/profit-margin/)
+  Description: Margin, markup and profit from cost and price.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: profit margin, margin, gross margin, profit.
+- **Markup Calculator** (/tools/markup-calculator/)
+  Description: Selling price from cost and markup.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: markup, price, cost plus.
+- **Break-even Calculator** (/tools/break-even-calculator/)
+  Description: Units and revenue needed to cover costs.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: break even, breakeven, fixed costs, contribution margin.
+- **Revenue Calculator** (/tools/revenue-calculator/)
+  Description: Revenue now and projected with monthly growth.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: revenue, sales, projection, growth, forecast.
+- **Commission Calculator** (/tools/commission-calculator/)
+  Description: Sales commission and total earnings.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: commission, sales commission, earnings.
+- **Hourly ↔ Annual Salary** (/tools/salary-calculator/)
+  Description: Convert between hourly, weekly, monthly and yearly pay.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: salary, hourly, annual, wage, pay, per hour.
+- **ROI Calculator** (/tools/roi-calculator/)
+  Description: Return on investment, with annualized return.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: roi, return on investment, return, profit.
+- **ROAS Calculator** (/tools/roas-calculator/)
+  Description: Return on ad spend.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: roas, return on ad spend, ads, marketing.
+- **Conversion Rate Calculator** (/tools/conversion-rate/)
+  Description: Conversions as a share of visitors.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: conversion rate, cro, visitors, conversions.
+- **CTR Calculator** (/tools/ctr-calculator/)
+  Description: Click-through rate from impressions and clicks.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: ctr, click through rate, clicks, impressions.
+- **CPM Calculator** (/tools/cpm-calculator/)
+  Description: Cost per thousand impressions.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: cpm, cost per mille, impressions, advertising.
+- **CPC Calculator** (/tools/cpc-calculator/)
+  Description: Cost per click.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: cpc, cost per click, ppc, ads.
+- **Timesheet to Invoice** (/tools/invoice-hours/)
+  Description: Turn hours × rate into an invoice.
+  Inputs: interactive inputs. Engine: document-generator. Keywords: timesheet, hours, hourly invoice, freelance, consulting.
+- **Purchase Order Generator** (/tools/purchase-order/)
+  Description: Purchase orders to send to suppliers.
+  Inputs: interactive inputs. Engine: document-generator. Keywords: purchase order, po, po generator, order form, supplier order.
+- **Proforma Invoice** (/tools/proforma-invoice/)
+  Description: A preliminary invoice for quotes and customs.
+  Inputs: interactive inputs. Engine: document-generator. Keywords: proforma invoice, pro forma, preliminary invoice, customs invoice.
+- **Credit Note** (/tools/credit-note/)
+  Description: Credit notes for refunds and invoice corrections.
+  Inputs: interactive inputs. Engine: document-generator. Keywords: credit note, credit memo, refund note, invoice correction.
+- **Freelance Rate Calculator** (/tools/freelance-rate-calculator/)
+  Description: Hourly and day rate from your income goal, costs and tax.
+  Inputs: interactive inputs. Engine: formula-calculator. Keywords: freelance rate, hourly rate, day rate, consulting rate, what to charge.
+
+### Social media tools (/social/) — 18 primary tools
+Post images, captions, hashtags and character limits for every platform.
+
+- **Social Image Maker** (/tools/social-image-maker/)
+  Description: Post images for every platform, photo, background, headline.
+  Inputs: image. Engine: social-image. Keywords: social image, post image, graphic, banner, canva, social, post, template.
+- **Social Image Resizer** (/tools/social-image-resizer/)
+  Description: Fit a photo to any platform size with safe areas.
+  Inputs: image. Engine: social-image. Keywords: resize for instagram, social resize, crop for social, aspect ratio, social, post, template, size.
+- **Instagram Post (1080×1080)** (/tools/instagram-post-image/)
+  Description: Square posts.
+  Inputs: image. Engine: social-image. Keywords: instagram, ig, square post, social, post, template, size.
+- **Instagram Story (1080×1920)** (/tools/instagram-story-image/)
+  Description: Stories and Reels covers with safe areas.
+  Inputs: image. Engine: social-image. Keywords: instagram story, reels, story, 9:16, social, post, template, size.
+- **X / Twitter Post Image (1600×900)** (/tools/x-post-image/)
+  Description: In-feed images that don’t get cropped.
+  Inputs: image. Engine: social-image. Keywords: twitter, x, tweet image, social, post, template, size.
+- **X / Twitter Header (1500×500)** (/tools/x-header-image/)
+  Description: Profile header with avatar overlap guide.
+  Inputs: image. Engine: social-image. Keywords: twitter header, x header, banner, social, post, template, size.
+- **LinkedIn Post (1200×627)** (/tools/linkedin-post-image/)
+  Description: Feed images and article covers.
+  Inputs: image. Engine: social-image. Keywords: linkedin, linkedin post, social, post, template, size.
+- **LinkedIn Banner (1584×396)** (/tools/linkedin-banner-image/)
+  Description: Profile background banner.
+  Inputs: image. Engine: social-image. Keywords: linkedin banner, linkedin cover, social, post, template, size.
+- **YouTube Thumbnail (1280×720)** (/tools/youtube-thumbnail-image/)
+  Description: Bold thumbnails with big readable text.
+  Inputs: image. Engine: social-image. Keywords: youtube thumbnail, thumbnail, yt, social, post, template, size.
+- **YouTube Banner (2560×1440)** (/tools/youtube-banner-image/)
+  Description: Channel art with the TV/desktop/mobile safe area.
+  Inputs: image. Engine: social-image. Keywords: youtube banner, channel art, social, post, template, size.
+- **Open Graph Image (1200×630)** (/tools/og-image-maker/)
+  Description: Link-preview images for websites and blogs.
+  Inputs: image. Engine: social-image. Keywords: og image, open graph, link preview, meta image, social card, social, post, template.
+- **Profile Picture Maker** (/tools/profile-picture-maker/)
+  Description: Square or round avatars from any photo.
+  Inputs: image. Engine: social-image. Keywords: profile picture, avatar, pfp, round, circle crop, social, post, template.
+- **Social Character Counter** (/tools/social-character-counter/)
+  Description: Live limits for X, Instagram, LinkedIn, TikTok, YouTube, SEO and SMS.
+  Inputs: text. Engine: social-text. Keywords: character counter, character limit, tweet length, 280, caption length, meta description length.
+- **Caption Formatter** (/tools/caption-formatter/)
+  Description: Instagram-safe line breaks and tidy hashtags.
+  Inputs: text. Engine: social-text. Keywords: caption, instagram caption, line breaks, spacing, format caption.
+- **Line Break Formatter** (/tools/line-break-formatter/)
+  Description: Keep blank lines in Instagram and LinkedIn posts.
+  Inputs: interactive inputs. Engine: social-text. Keywords: line break, instagram line break, paragraph, blank line, spacing.
+- **Hashtag Formatter** (/tools/hashtag-formatter/)
+  Description: Turn words into clean, unique #CamelCase hashtags.
+  Inputs: interactive inputs. Engine: social-text. Keywords: hashtag, hashtags, hashtag generator, format hashtags, #.
+- **Thread Splitter** (/tools/thread-splitter/)
+  Description: Split long text into numbered posts for X, Threads, Bluesky or Mastodon.
+  Inputs: text. Engine: thread-splitter. Keywords: thread maker, tweet splitter, thread splitter, tweetstorm, split text into tweets, threads, bluesky thread.
+- **Meta Tag & SERP / OG Previewer** (/tools/meta-tag-previewer/)
+  Description: Preview Google SERP snippets, X cards and Open Graph link previews with pixel width checks.
+  Inputs: text. Engine: meta-tag-previewer. Keywords: meta tag preview, google serp simulator, og tag generator, open graph preview, twitter card preview, title tag checker.
+
+### Privacy & security (/security/) — 20 primary tools
+Passwords, secrets, metadata removal and redaction.
+
+- **Password Generator** (/tools/password-generator/)
+  Description: Strong random passwords with entropy estimate.
+  Inputs: interactive inputs. Engine: password-generator. Keywords: password, generator, random, strong password, secure.
+- **Passphrase Generator** (/tools/passphrase-generator/)
+  Description: Memorable multi-word passphrases.
+  Inputs: interactive inputs. Engine: password-generator. Keywords: passphrase, diceware, words, memorable password, xkcd.
+- **Random String Generator** (/tools/random-string/)
+  Description: Random strings from any character set.
+  Inputs: interactive inputs. Engine: password-generator. Keywords: random string, token, characters, alphanumeric, generator.
+- **Secret Key Generator** (/tools/secret-generator/)
+  Description: 256-bit keys as hex, Base64 or Base64URL.
+  Inputs: interactive inputs. Engine: password-generator. Keywords: secret, api key, jwt secret, 256 bit, hex key, session secret, crypto key.
+- **EXIF Viewer** (/tools/exif-viewer/)
+  Description: See exactly what your photos reveal.
+  Inputs: image. Engine: image-metadata. Keywords: exif viewer, gps, camera, location, photo metadata.
+- **EXIF Remover** (/tools/exif-remover/)
+  Description: Remove location and camera data from photos.
+  Inputs: image (batch/multiple supported). Engine: image-metadata. Keywords: exif remover, remove gps, strip location, privacy, anonymize photo.
+- **Text Redactor** (/tools/text-redactor/)
+  Description: Black out emails, phone numbers, cards and names.
+  Inputs: text. Engine: text-redactor. Keywords: redact, anonymize, pii, censor, mask, black out, gdpr.
+- **Token Inspector** (/tools/jwt-inspect/)
+  Description: Check a JWT’s claims and expiry before using it.
+  Inputs: interactive inputs. Engine: jwt-decoder. Keywords: token, expiry, claims, inspect jwt, oauth.
+- **Random Hex Generator** (/tools/random-hex/)
+  Description: Secure random hexadecimal strings.
+  Inputs: interactive inputs. Engine: password-generator. Keywords: random hex, hex string, token, nonce.
+- **Random Base64 / Key Generator** (/tools/random-base64/)
+  Description: Secure random bytes as hex, Base64 and Base64URL.
+  Inputs: interactive inputs. Engine: password-generator. Keywords: random base64, base64 key, api key, session key, random bytes.
+- **PIN Generator** (/tools/pin-generator/)
+  Description: Random numeric PINs.
+  Inputs: interactive inputs. Engine: password-generator. Keywords: pin, pin code, numeric code, otp.
+- **File Hash / Checksum** (/tools/file-hash/)
+  Description: SHA-256, SHA-384, SHA-512 and SHA-1 of any file, verify downloads.
+  Inputs: any. Engine: hash-generator. Keywords: checksum, file hash, sha256 file, verify download, sha256sum, integrity.
+- **Encrypt File** (/tools/encrypt-file/)
+  Description: Lock any file with a password (AES-256-GCM).
+  Inputs: any. Engine: encryptor. Keywords: encrypt file, password protect file, aes, aes-256, secure file, lock file, encryption.
+- **Decrypt File** (/tools/decrypt-file/)
+  Description: Open a .enc file encrypted with Encrypt File.
+  Inputs: any. Engine: encryptor. Keywords: decrypt file, open enc file, unlock file, decryption.
+- **Encrypt Text** (/tools/encrypt-text/)
+  Description: Turn a message into password-protected Base64.
+  Inputs: text. Engine: encryptor. Keywords: encrypt text, secret message, encrypt message, password text, cipher.
+- **Decrypt Text** (/tools/decrypt-text/)
+  Description: Read a message encrypted with Encrypt Text.
+  Inputs: text. Engine: encryptor. Keywords: decrypt text, decrypt message, secret message.
+- **2FA Code Generator (TOTP)** (/tools/totp-generator/)
+  Description: Live authenticator codes from a secret or otpauth:// link, plus setup QR codes.
+  Inputs: interactive inputs. Engine: totp-generator. Keywords: 2fa, totp, authenticator, one-time password, otp, google authenticator, mfa, otpauth.
+- **Key Pair Generator** (/tools/key-pair-generator/)
+  Description: Ed25519, RSA and ECDSA keys as OpenSSH, PEM and JWK.
+  Inputs: interactive inputs. Engine: key-generator. Keywords: key pair, public key, private key, pem, jwk, ecdsa, ed25519, keygen.
+- **SSH Key Generator** (/tools/ssh-key-generator/)
+  Description: id_ed25519 / id_rsa key pairs ready for ~/.ssh and GitHub.
+  Inputs: interactive inputs. Engine: key-generator. Keywords: ssh key, ssh-keygen, id_rsa, id_ed25519, authorized_keys, github ssh key, openssh.
+- **RSA Key Generator** (/tools/rsa-key-generator/)
+  Description: 2048–4096-bit RSA keys in PEM (SPKI / PKCS#8).
+  Inputs: interactive inputs. Engine: key-generator. Keywords: rsa key, rsa 2048, rsa 4096, pem key, openssl genrsa, pkcs8.
+
+### Media tools (/media/) — 41 primary tools
+Inspect and trim audio, extract video frames, make GIFs.
+
+- **Audio Inspector** (/tools/audio-inspector/)
+  Description: Format, duration, sample rate, tags and waveform.
+  Inputs: audio. Engine: audio-inspector. Keywords: audio, metadata, mp3, wav, duration, sample rate, bitrate, id3.
+- **Waveform Viewer** (/tools/audio-waveform/)
+  Description: Render a waveform image for any audio file.
+  Inputs: audio. Engine: audio-inspector. Keywords: waveform, audio visualization, peaks, png waveform.
+- **Audio Trimmer** (/tools/audio-trimmer/)
+  Description: Cut a section of audio and save it as WAV.
+  Inputs: audio. Engine: audio-trimmer. Keywords: trim audio, cut, clip, ringtone, wav, fade.
+- **Video Metadata** (/tools/video-inspector/)
+  Description: Duration, resolution and frame preview.
+  Inputs: video. Engine: video-frames. Keywords: video metadata, duration, resolution, mp4, webm, info.
+- **Video Frame Extractor** (/tools/video-frames/)
+  Description: Save frames at any time or interval as images.
+  Inputs: video. Engine: video-frames. Keywords: frames, extract frames, still, screenshot video, png from video, frame grabber.
+- **Video Thumbnails** (/tools/video-thumbnails/)
+  Description: A grid of evenly spaced thumbnails from a video.
+  Inputs: video. Engine: video-frames. Keywords: thumbnails, thumbnail generator, storyboard, preview grid, contact sheet video.
+- **Video to GIF** (/tools/video-to-gif/)
+  Description: Turn a short clip into an animated GIF.
+  Inputs: video. Engine: video-to-gif. Keywords: gif, video to gif, animated, meme, clip, mp4 to gif.
+- **GIF Frame Extractor** (/tools/gif-frames/)
+  Description: Split an animated GIF into individual frames.
+  Inputs: image. Engine: gif-frames. Keywords: gif frames, split gif, extract frames, animated gif, sprite.
+- **Audio Spectrogram** (/tools/audio-spectrogram/)
+  Description: See frequencies over time; find the dominant pitch.
+  Inputs: audio. Engine: audio-spectrogram. Keywords: spectrogram, frequency, spectrum, fft, audio visualization, pitch.
+- **Extract Audio from Video** (/tools/extract-audio/)
+  Description: Save a video’s soundtrack as WAV (trim and fade optional).
+  Inputs: video. Engine: audio-trimmer. Keywords: extract audio, video to audio, mp4 to wav, rip audio, soundtrack.
+- **Change Audio Volume** (/tools/audio-volume/)
+  Description: Make audio louder or quieter, with fades.
+  Inputs: audio. Engine: audio-trimmer. Keywords: volume, louder, quieter, gain, normalize, amplify.
+- **Audio Fade In / Out** (/tools/audio-fade/)
+  Description: Add smooth fades to a clip.
+  Inputs: audio. Engine: audio-trimmer. Keywords: fade in, fade out, audio fade.
+- **Trim Video** (/tools/video-trim/)
+  Description: Cut a clip out of a video and save it (re-encoded in real time).
+  Inputs: video. Engine: video-editor. Keywords: trim video, cut video, clip video, shorten video.
+- **Crop Video** (/tools/video-crop/)
+  Description: Crop to 1:1, 9:16, 4:5 or 16:9.
+  Inputs: video. Engine: video-editor. Keywords: crop video, vertical video, square video, reels, tiktok.
+- **Compress Video** (/tools/video-compress/)
+  Description: Smaller video by lowering resolution and bitrate.
+  Inputs: video. Engine: video-editor. Keywords: compress video, reduce video size, smaller video, video compressor.
+- **Resize Video** (/tools/video-resize/)
+  Description: Scale a video down to any size.
+  Inputs: video. Engine: video-editor. Keywords: resize video, scale video, 720p, downscale.
+- **Remove Audio from Video** (/tools/mute-video/)
+  Description: A silent copy of your video.
+  Inputs: video. Engine: video-editor. Keywords: mute video, remove audio, silent video.
+- **Images to GIF** (/tools/gif-maker-media/)
+  Description: Turn a set of images into an animated GIF.
+  Inputs: image (batch/multiple supported). Engine: gif-maker. Keywords: images to gif, gif, animation.
+- **Screen Recorder** (/tools/screen-recorder/)
+  Description: Record your screen, a window or a tab, with mic and system audio.
+  Inputs: interactive inputs. Engine: recorder. Keywords: screen recorder, record screen, screen capture, screencast, record tab, loom, screen video.
+- **Webcam Recorder** (/tools/webcam-recorder/)
+  Description: Record video from your camera and microphone.
+  Inputs: interactive inputs. Engine: recorder. Keywords: webcam recorder, record webcam, camera recorder, video message, record video.
+- **Voice Recorder** (/tools/voice-recorder/)
+  Description: Record audio from your microphone, save as WebM/M4A or WAV.
+  Inputs: interactive inputs. Engine: recorder. Keywords: voice recorder, audio recorder, record audio, microphone, dictaphone, voice memo, mic test.
+- **Webcam Photo** (/tools/webcam-photo/)
+  Description: Take photos with your camera, with a countdown.
+  Inputs: interactive inputs. Engine: recorder. Keywords: webcam photo, take photo, camera, selfie, photo booth, webcam test, camera test.
+- **Change Audio Speed** (/tools/audio-speed/)
+  Description: Speed up or slow down audio (pitch follows, like a tape).
+  Inputs: audio, video. Engine: audio-tools. Keywords: audio speed, speed up audio, slow down audio, playback speed, nightcore, slowed.
+- **Change Tempo (Keep Pitch)** (/tools/audio-tempo/)
+  Description: Faster or slower audio without the chipmunk effect.
+  Inputs: audio, video. Engine: audio-tools. Keywords: tempo, time stretch, slow down without pitch, speed up podcast, practice speed, bpm change.
+- **Pitch Shifter** (/tools/audio-pitch/)
+  Description: Shift pitch up or down in semitones, keeping the length.
+  Inputs: audio, video. Engine: audio-tools. Keywords: pitch shift, change key, transpose, pitch changer, semitones, voice changer.
+- **Reverse Audio** (/tools/reverse-audio/)
+  Description: Play a recording backwards.
+  Inputs: audio, video. Engine: audio-tools. Keywords: reverse audio, backwards, reverse sound, backmasking.
+- **Normalize Audio** (/tools/normalize-audio/)
+  Description: Raise the level so the loudest peak hits a target.
+  Inputs: audio, video. Engine: audio-tools. Keywords: normalize, peak normalize, louder, level, gain.
+- **Remove Silence** (/tools/remove-silence/)
+  Description: Cut long pauses and trim silent starts and ends.
+  Inputs: audio, video. Engine: audio-tools. Keywords: remove silence, trim silence, cut pauses, podcast, dead air, silence remover.
+- **Stereo ↔ Mono** (/tools/stereo-to-mono/)
+  Description: Mix to mono, duplicate to stereo, swap or extract channels.
+  Inputs: audio, video. Engine: audio-tools. Keywords: stereo to mono, mono to stereo, swap channels, left channel, right channel, split stereo.
+- **Audio to WAV Converter** (/tools/audio-converter/)
+  Description: Convert MP3, M4A, Ogg, FLAC or video audio to WAV (16/24/32-bit, any sample rate).
+  Inputs: audio, video. Engine: audio-tools. Keywords: mp3 to wav, m4a to wav, audio converter, flac to wav, ogg to wav, sample rate, resample, bit depth.
+- **Audio Joiner** (/tools/audio-joiner/)
+  Description: Merge several audio files into one, with gaps or crossfades.
+  Inputs: audio (batch/multiple supported). Engine: audio-joiner. Keywords: join audio, merge audio, combine mp3, audio merger, concatenate, crossfade.
+- **Tone Generator** (/tools/tone-generator/)
+  Description: Sine, square, saw and triangle tones at any frequency.
+  Inputs: interactive inputs. Engine: tone-generator. Keywords: tone generator, frequency generator, sine wave, test tone, 440 hz, hearing test, speaker test.
+- **White / Pink / Brown Noise** (/tools/noise-generator/)
+  Description: Noise for focus, sleep or acoustic testing.
+  Inputs: interactive inputs. Engine: tone-generator. Keywords: white noise, pink noise, brown noise, noise generator, focus sound, sleep sound.
+- **Frequency Sweep** (/tools/frequency-sweep/)
+  Description: A tone gliding from low to high, test speakers and hearing.
+  Inputs: interactive inputs. Engine: tone-generator. Keywords: sweep, chirp, frequency sweep, speaker test, 20hz 20khz.
+- **Binaural Beats** (/tools/binaural-beats/)
+  Description: Slightly different tones in each ear (headphones).
+  Inputs: interactive inputs. Engine: tone-generator. Keywords: binaural beats, binaural, focus, meditation.
+- **DTMF Tone Generator** (/tools/dtmf-generator/)
+  Description: Telephone keypad tones for any number.
+  Inputs: interactive inputs. Engine: tone-generator. Keywords: dtmf, touch tone, phone tones, dial tone, keypad.
+- **Metronome** (/tools/metronome/)
+  Description: Accurate clicks with accents, 30–260 BPM.
+  Inputs: interactive inputs. Engine: tone-generator. Keywords: metronome, bpm, tempo, click track, beat, music practice.
+- **Rotate / Flip Video** (/tools/video-rotate/)
+  Description: Turn a sideways video upright or mirror it.
+  Inputs: video. Engine: video-editor. Keywords: rotate video, flip video, mirror video, sideways video, upside down video, portrait video.
+- **Change Video Speed** (/tools/video-speed/)
+  Description: Speed up or slow down a video (audio pitch is kept).
+  Inputs: video. Engine: video-editor. Keywords: video speed, speed up video, slow motion, timelapse, fast forward video.
+- **Video Converter (WebM / MP4)** (/tools/video-converter/)
+  Description: Re-encode a video to WebM or MP4, whatever this browser can encode.
+  Inputs: video. Engine: video-editor. Keywords: video converter, mov to mp4, mp4 to webm, webm to mp4, convert video, mkv to mp4.
+- **Browser Text to Speech Reader** (/tools/text-to-speech-local/)
+  Description: Read text aloud with adjustable speed, pitch and installed system voices using Web Speech API.
+  Inputs: text. Engine: speech-reader. Keywords: text to speech browser, offline tts reader, read text aloud, web speech api reader.

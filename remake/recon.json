@@ -1,0 +1,1934 @@
+{
+  "url": "https://garage-miii.example/",
+  "at": "2026-12-05T04:11:14.810Z",
+  "pages": {
+    "/": {
+      "desktop": {
+        "title": "Garage Miii: 563 Free Online Browser Tools, No Upload",
+        "frameworks": [
+          "Astro"
+        ],
+        "canvases": 0,
+        "videos": 0,
+        "iframes": [],
+        "fonts": [
+          "JetBrains Mono 500",
+          "Plus Jakarta Sans 400",
+          "Plus Jakarta Sans 500",
+          "Plus Jakarta Sans 600",
+          "Plus Jakarta Sans 700",
+          "Plus Jakarta Sans 800"
+        ],
+        "links": [
+          {
+            "href": "https://garage-miii.example/#main",
+            "nav": false,
+            "text": "Skip to content"
+          },
+          {
+            "href": "https://garage-miii.example/",
+            "nav": false,
+            "text": "Garage Miii"
+          },
+          {
+            "href": "https://garage-miii.example/",
+            "nav": true,
+            "text": "Home"
+          },
+          {
+            "href": "https://garage-miii.example/all-tools/",
+            "nav": true,
+            "text": "All Tools563"
+          },
+          {
+            "href": "https://garage-miii.example/recent/",
+            "nav": true,
+            "text": "Recent"
+          },
+          {
+            "href": "https://garage-miii.example/favorites/",
+            "nav": true,
+            "text": "Favorites"
+          },
+          {
+            "href": "https://garage-miii.example/images/",
+            "nav": true,
+            "text": "Images  100"
+          },
+          {
+            "href": "https://garage-miii.example/pdf/",
+            "nav": true,
+            "text": "PDF  61"
+          },
+          {
+            "href": "https://garage-miii.example/data/",
+            "nav": true,
+            "text": "Data  41"
+          },
+          {
+            "href": "https://garage-miii.example/developer/",
+            "nav": true,
+            "text": "Developer  149"
+          },
+          {
+            "href": "https://garage-miii.example/text/",
+            "nav": true,
+            "text": "Text  72"
+          },
+          {
+            "href": "https://garage-miii.example/design/",
+            "nav": true,
+            "text": "Design  49"
+          },
+          {
+            "href": "https://garage-miii.example/files/",
+            "nav": true,
+            "text": "Files  18"
+          },
+          {
+            "href": "https://garage-miii.example/utilities/",
+            "nav": true,
+            "text": "Utilities  93"
+          },
+          {
+            "href": "https://garage-miii.example/business/",
+            "nav": true,
+            "text": "Business  36"
+          },
+          {
+            "href": "https://garage-miii.example/social/",
+            "nav": true,
+            "text": "Social  34"
+          },
+          {
+            "href": "https://garage-miii.example/security/",
+            "nav": true,
+            "text": "Security  38"
+          },
+          {
+            "href": "https://garage-miii.example/media/",
+            "nav": true,
+            "text": "Media  42"
+          },
+          {
+            "href": "https://garage-miii.example/alternatives/",
+            "nav": true,
+            "text": "Cloud Alternatives"
+          },
+          {
+            "href": "https://garage-miii.example/guides/",
+            "nav": true,
+            "text": "Privacy & SEO Guides"
+          },
+          {
+            "href": "https://garage-miii.example/compare/garage-miii-vs-cloud-tools/",
+            "nav": true,
+            "text": "vs Cloud Suites"
+          },
+          {
+            "href": "https://garage-miii.example/about/",
+            "nav": false,
+            "text": "About Garage Miii"
+          },
+          {
+            "href": "https://garage-miii.example/contact/",
+            "nav": false,
+            "text": "Contact & Tool Requests"
+          },
+          {
+            "href": "https://garage-miii.example/privacy/",
+            "nav": false,
+            "text": "Privacy Center"
+          },
+          {
+            "href": "https://garage-miii.example/settings/",
+            "nav": false,
+            "text": "Settings"
+          },
+          {
+            "href": "https://garage-miii.example/all-tools/",
+            "nav": false,
+            "text": "Browse all 563 →"
+          },
+          {
+            "href": "https://garage-miii.example/tools/ai-token-counter/",
+            "nav": false,
+            "text": "AI Token Counter & Cost Estimator Estimate LLM token counts "
+          },
+          {
+            "href": "https://garage-miii.example/tools/json-to-typescript/",
+            "nav": false,
+            "text": "JSON to TypeScript Generate interfaces from a JSON sample"
+          },
+          {
+            "href": "https://garage-miii.example/tools/photo-editor/",
+            "nav": false,
+            "text": "Photo Editor Crop, adjust, filter, annotate and layer photos"
+          },
+          {
+            "href": "https://garage-miii.example/tools/image-compress/",
+            "nav": false,
+            "text": "Image Compressor Make images smaller with a live quality pre"
+          },
+          {
+            "href": "https://garage-miii.example/tools/image-convert/",
+            "nav": false,
+            "text": "Image Converter Convert between PNG, JPEG, WebP and AVIF"
+          },
+          {
+            "href": "https://garage-miii.example/tools/pdf-merge/",
+            "nav": false,
+            "text": "Merge PDF Combine multiple PDFs in any order"
+          },
+          {
+            "href": "https://garage-miii.example/tools/pdf-editor/",
+            "nav": false,
+            "text": "PDF Editor Add text, images and signatures, fill forms, orga"
+          },
+          {
+            "href": "https://garage-miii.example/tools/pdf-compress/",
+            "nav": false,
+            "text": "Compress PDF Reduce PDF file size locally"
+          },
+          {
+            "href": "https://garage-miii.example/tools/pdf-split/",
+            "nav": false,
+            "text": "Split PDF Split by ranges, every page or every N pages"
+          },
+          {
+            "href": "https://garage-miii.example/tools/pdf-unlock/",
+            "nav": false,
+            "text": "Unlock PDF Remove a PDF’s password or printing/copying restr"
+          },
+          {
+            "href": "https://garage-miii.example/tools/json-formatter/",
+            "nav": false,
+            "text": "JSON Formatter Beautify or minify JSON with your indentation"
+          },
+          {
+            "href": "https://garage-miii.example/tools/regex-tester/",
+            "nav": false,
+            "text": "Regex Tester Live matching, capture groups and replace"
+          },
+          {
+            "href": "https://garage-miii.example/images/",
+            "nav": false,
+            "text": "Image tools 100 tools  Edit, convert, optimize and transform"
+          },
+          {
+            "href": "https://garage-miii.example/pdf/",
+            "nav": false,
+            "text": "PDF tools 61 tools  Work with PDFs privately. Merge, split, "
+          },
+          {
+            "href": "https://garage-miii.example/data/",
+            "nav": false,
+            "text": "Data tools 41 tools  Explore, clean, chart and convert CSV a"
+          },
+          {
+            "href": "https://garage-miii.example/developer/",
+            "nav": false,
+            "text": "Developer tools 149 tools  Formatters, encoders, decoders, g"
+          },
+          {
+            "href": "https://garage-miii.example/text/",
+            "nav": false,
+            "text": "Text tools 72 tools  Write, clean, count and transform text."
+          },
+          {
+            "href": "https://garage-miii.example/design/",
+            "nav": false,
+            "text": "Design tools 49 tools  Color, gradients, CSS, SVG and typogr"
+          },
+          {
+            "href": "https://garage-miii.example/files/",
+            "nav": false,
+            "text": "File tools 18 tools  Inspect, archive, rename, compare and a"
+          },
+          {
+            "href": "https://garage-miii.example/utilities/",
+            "nav": false,
+            "text": "Utilities 93 tools  Unit converters and everyday calculators"
+          },
+          {
+            "href": "https://garage-miii.example/business/",
+            "nav": false,
+            "text": "Business tools 36 tools  Invoices, receipts, quotes and the "
+          },
+          {
+            "href": "https://garage-miii.example/social/",
+            "nav": false,
+            "text": "Social media tools 34 tools  Post images, captions, hashtags"
+          },
+          {
+            "href": "https://garage-miii.example/security/",
+            "nav": false,
+            "text": "Privacy & security 38 tools  Passwords, secrets, metadata re"
+          },
+          {
+            "href": "https://garage-miii.example/media/",
+            "nav": false,
+            "text": "Media tools 42 tools  Inspect and trim audio, extract video "
+          },
+          {
+            "href": "https://garage-miii.example/all-tools/",
+            "nav": false,
+            "text": "complete 563-tool A-Z directory"
+          },
+          {
+            "href": "https://garage-miii.example/images/",
+            "nav": false,
+            "text": "Image tools"
+          },
+          {
+            "href": "https://garage-miii.example/tools/photo-editor/",
+            "nav": false,
+            "text": "Photo Editor"
+          },
+          {
+            "href": "https://garage-miii.example/tools/image-compress/",
+            "nav": false,
+            "text": "Image Compressor"
+          },
+          {
+            "href": "https://garage-miii.example/tools/image-convert/",
+            "nav": false,
+            "text": "Image Converter"
+          },
+          {
+            "href": "https://garage-miii.example/tools/image-resize/",
+            "nav": false,
+            "text": "Image Resizer"
+          },
+          {
+            "href": "https://garage-miii.example/tools/pdf-to-images/",
+            "nav": false,
+            "text": "PDF to Images"
+          },
+          {
+            "href": "https://garage-miii.example/tools/screenshot-studio/",
+            "nav": false,
+            "text": "Screenshot Studio"
+          },
+          {
+            "href": "https://garage-miii.example/tools/remove-metadata/",
+            "nav": false,
+            "text": "Remove Metadata"
+          },
+          {
+            "href": "https://garage-miii.example/tools/images-to-pdf/",
+            "nav": false,
+            "text": "Images to PDF"
+          },
+          {
+            "href": "https://garage-miii.example/pdf/",
+            "nav": false,
+            "text": "PDF tools"
+          },
+          {
+            "href": "https://garage-miii.example/tools/pdf-merge/",
+            "nav": false,
+            "text": "Merge PDF"
+          },
+          {
+            "href": "https://garage-miii.example/tools/pdf-editor/",
+            "nav": false,
+            "text": "PDF Editor"
+          },
+          {
+            "href": "https://garage-miii.example/tools/pdf-compress/",
+            "nav": false,
+            "text": "Compress PDF"
+          },
+          {
+            "href": "https://garage-miii.example/tools/pdf-split/",
+            "nav": false,
+            "text": "Split PDF"
+          },
+          {
+            "href": "https://garage-miii.example/tools/pdf-unlock/",
+            "nav": false,
+            "text": "Unlock PDF"
+          },
+          {
+            "href": "https://garage-miii.example/tools/pdf-to-images/",
+            "nav": false,
+            "text": "PDF to Images"
+          },
+          {
+            "href": "https://garage-miii.example/tools/pdf-redact/",
+            "nav": false,
+            "text": "Redact PDF (secure)"
+          },
+          {
+            "href": "https://garage-miii.example/tools/images-to-pdf/",
+            "nav": false,
+            "text": "Images to PDF"
+          },
+          {
+            "href": "https://garage-miii.example/data/",
+            "nav": false,
+            "text": "Data tools"
+          },
+          {
+            "href": "https://garage-miii.example/tools/json-to-typescript/",
+            "nav": false,
+            "text": "JSON to TypeScript"
+          },
+          {
+            "href": "https://garage-miii.example/tools/json-formatter/",
+            "nav": false,
+            "text": "JSON Formatter"
+          },
+          {
+            "href": "https://garage-miii.example/tools/csv-studio/",
+            "nav": false,
+            "text": "CSV Studio"
+          },
+          {
+            "href": "https://garage-miii.example/tools/mock-data-generator/",
+            "nav": false,
+            "text": "Mock Data Generator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/json-studio/",
+            "nav": false,
+            "text": "JSON Studio"
+          },
+          {
+            "href": "https://garage-miii.example/tools/csv-analyzer/",
+            "nav": false,
+            "text": "CSV Analyzer"
+          },
+          {
+            "href": "https://garage-miii.example/tools/csv-cleaner/",
+            "nav": false,
+            "text": "CSV Cleaner"
+          },
+          {
+            "href": "https://garage-miii.example/tools/csv-chart/",
+            "nav": false,
+            "text": "CSV Charts"
+          },
+          {
+            "href": "https://garage-miii.example/developer/",
+            "nav": false,
+            "text": "Developer tools"
+          },
+          {
+            "href": "https://garage-miii.example/tools/ai-token-counter/",
+            "nav": false,
+            "text": "AI Token Counter & Cost Estimator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/json-to-typescript/",
+            "nav": false,
+            "text": "JSON to TypeScript"
+          },
+          {
+            "href": "https://garage-miii.example/tools/json-formatter/",
+            "nav": false,
+            "text": "JSON Formatter"
+          },
+          {
+            "href": "https://garage-miii.example/tools/regex-tester/",
+            "nav": false,
+            "text": "Regex Tester"
+          },
+          {
+            "href": "https://garage-miii.example/tools/diff-checker/",
+            "nav": false,
+            "text": "Diff Checker"
+          },
+          {
+            "href": "https://garage-miii.example/tools/uuid-generator/",
+            "nav": false,
+            "text": "UUID Generator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/base64/",
+            "nav": false,
+            "text": "Base64 Encoder"
+          },
+          {
+            "href": "https://garage-miii.example/tools/timestamp-converter/",
+            "nav": false,
+            "text": "Timestamp Converter"
+          },
+          {
+            "href": "https://garage-miii.example/text/",
+            "nav": false,
+            "text": "Text tools"
+          },
+          {
+            "href": "https://garage-miii.example/tools/ai-token-counter/",
+            "nav": false,
+            "text": "AI Token Counter & Cost Estimator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/word-counter/",
+            "nav": false,
+            "text": "Word Counter"
+          },
+          {
+            "href": "https://garage-miii.example/tools/markdown-editor/",
+            "nav": false,
+            "text": "Markdown Editor"
+          },
+          {
+            "href": "https://garage-miii.example/tools/text-cleaner/",
+            "nav": false,
+            "text": "Text Cleaner"
+          },
+          {
+            "href": "https://garage-miii.example/tools/case-converter/",
+            "nav": false,
+            "text": "Case Converter"
+          },
+          {
+            "href": "https://garage-miii.example/tools/markdown-preview/",
+            "nav": false,
+            "text": "Markdown Preview"
+          },
+          {
+            "href": "https://garage-miii.example/tools/text-analyzer/",
+            "nav": false,
+            "text": "Text Analyzer"
+          },
+          {
+            "href": "https://garage-miii.example/tools/character-counter/",
+            "nav": false,
+            "text": "Character Counter"
+          },
+          {
+            "href": "https://garage-miii.example/design/",
+            "nav": false,
+            "text": "Design tools"
+          },
+          {
+            "href": "https://garage-miii.example/tools/color-tools/",
+            "nav": false,
+            "text": "Color Picker"
+          },
+          {
+            "href": "https://garage-miii.example/tools/contrast-checker/",
+            "nav": false,
+            "text": "Contrast Checker"
+          },
+          {
+            "href": "https://garage-miii.example/tools/gradient-generator/",
+            "nav": false,
+            "text": "Gradient Generator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/palette-generator/",
+            "nav": false,
+            "text": "Palette Generator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/css-shadow/",
+            "nav": false,
+            "text": "Shadow Generator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/border-radius/",
+            "nav": false,
+            "text": "Border Radius"
+          },
+          {
+            "href": "https://garage-miii.example/tools/type-scale/",
+            "nav": false,
+            "text": "Type Scale"
+          },
+          {
+            "href": "https://garage-miii.example/tools/font-pairing/",
+            "nav": false,
+            "text": "Font Pairing"
+          },
+          {
+            "href": "https://garage-miii.example/files/",
+            "nav": false,
+            "text": "File tools"
+          },
+          {
+            "href": "https://garage-miii.example/tools/zip-tool/",
+            "nav": false,
+            "text": "ZIP Extractor"
+          },
+          {
+            "href": "https://garage-miii.example/tools/file-inspector/",
+            "nav": false,
+            "text": "File Inspector"
+          },
+          {
+            "href": "https://garage-miii.example/tools/batch-images/",
+            "nav": false,
+            "text": "Batch Image Processor"
+          },
+          {
+            "href": "https://garage-miii.example/tools/zip-create/",
+            "nav": false,
+            "text": "ZIP Creator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/file-type-detector/",
+            "nav": false,
+            "text": "File Type Detector"
+          },
+          {
+            "href": "https://garage-miii.example/tools/file-size-analyzer/",
+            "nav": false,
+            "text": "File Size Analyzer"
+          },
+          {
+            "href": "https://garage-miii.example/tools/batch-rename/",
+            "nav": false,
+            "text": "Batch Rename"
+          },
+          {
+            "href": "https://garage-miii.example/tools/duplicate-files/",
+            "nav": false,
+            "text": "Duplicate File Finder"
+          },
+          {
+            "href": "https://garage-miii.example/utilities/",
+            "nav": false,
+            "text": "Utilities"
+          },
+          {
+            "href": "https://garage-miii.example/tools/qr-generator/",
+            "nav": false,
+            "text": "QR Code Generator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/timestamp-converter/",
+            "nav": false,
+            "text": "Timestamp Converter"
+          },
+          {
+            "href": "https://garage-miii.example/tools/unit-converter/",
+            "nav": false,
+            "text": "Unit Converter"
+          },
+          {
+            "href": "https://garage-miii.example/tools/compound-interest/",
+            "nav": false,
+            "text": "Compound Interest"
+          },
+          {
+            "href": "https://garage-miii.example/tools/unix-timestamp/",
+            "nav": false,
+            "text": "Unix Timestamp"
+          },
+          {
+            "href": "https://garage-miii.example/tools/aspect-ratio/",
+            "nav": false,
+            "text": "Aspect Ratio Calculator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/length-converter/",
+            "nav": false,
+            "text": "Length Converter"
+          },
+          {
+            "href": "https://garage-miii.example/tools/weight-converter/",
+            "nav": false,
+            "text": "Weight Converter"
+          },
+          {
+            "href": "https://garage-miii.example/business/",
+            "nav": false,
+            "text": "Business tools"
+          },
+          {
+            "href": "https://garage-miii.example/tools/qr-generator/",
+            "nav": false,
+            "text": "QR Code Generator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/invoice-generator/",
+            "nav": false,
+            "text": "Invoice Generator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/receipt-generator/",
+            "nav": false,
+            "text": "Receipt Generator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/quote-generator/",
+            "nav": false,
+            "text": "Quote / Estimate Generator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/bill-generator/",
+            "nav": false,
+            "text": "Simple Bill Generator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/expense-report/",
+            "nav": false,
+            "text": "Expense Report"
+          },
+          {
+            "href": "https://garage-miii.example/tools/packing-slip/",
+            "nav": false,
+            "text": "Packing Slip"
+          },
+          {
+            "href": "https://garage-miii.example/tools/profit-margin/",
+            "nav": false,
+            "text": "Profit Margin Calculator"
+          },
+          {
+            "href": "https://garage-miii.example/social/",
+            "nav": false,
+            "text": "Social media tools"
+          },
+          {
+            "href": "https://garage-miii.example/tools/qr-generator/",
+            "nav": false,
+            "text": "QR Code Generator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/social-image-maker/",
+            "nav": false,
+            "text": "Social Image Maker"
+          },
+          {
+            "href": "https://garage-miii.example/tools/url-cleaner/",
+            "nav": false,
+            "text": "URL Cleaner"
+          },
+          {
+            "href": "https://garage-miii.example/tools/social-image-resizer/",
+            "nav": false,
+            "text": "Social Image Resizer"
+          },
+          {
+            "href": "https://garage-miii.example/tools/instagram-post-image/",
+            "nav": false,
+            "text": "Instagram Post (1080×1080)"
+          },
+          {
+            "href": "https://garage-miii.example/tools/instagram-story-image/",
+            "nav": false,
+            "text": "Instagram Story (1080×1920)"
+          },
+          {
+            "href": "https://garage-miii.example/tools/x-post-image/",
+            "nav": false,
+            "text": "X / Twitter Post Image (1600×900)"
+          },
+          {
+            "href": "https://garage-miii.example/tools/x-header-image/",
+            "nav": false,
+            "text": "X / Twitter Header (1500×500)"
+          },
+          {
+            "href": "https://garage-miii.example/security/",
+            "nav": false,
+            "text": "Privacy & security"
+          },
+          {
+            "href": "https://garage-miii.example/tools/pdf-unlock/",
+            "nav": false,
+            "text": "Unlock PDF"
+          },
+          {
+            "href": "https://garage-miii.example/tools/password-generator/",
+            "nav": false,
+            "text": "Password Generator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/uuid-generator/",
+            "nav": false,
+            "text": "UUID Generator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/base64/",
+            "nav": false,
+            "text": "Base64 Encoder"
+          },
+          {
+            "href": "https://garage-miii.example/tools/remove-metadata/",
+            "nav": false,
+            "text": "Remove Metadata"
+          },
+          {
+            "href": "https://garage-miii.example/tools/jwt-decoder/",
+            "nav": false,
+            "text": "JWT Decoder"
+          },
+          {
+            "href": "https://garage-miii.example/tools/url-cleaner/",
+            "nav": false,
+            "text": "URL Cleaner"
+          },
+          {
+            "href": "https://garage-miii.example/tools/pdf-redact/",
+            "nav": false,
+            "text": "Redact PDF (secure)"
+          },
+          {
+            "href": "https://garage-miii.example/media/",
+            "nav": false,
+            "text": "Media tools"
+          },
+          {
+            "href": "https://garage-miii.example/tools/video-trim/",
+            "nav": false,
+            "text": "Trim Video"
+          },
+          {
+            "href": "https://garage-miii.example/tools/audio-trimmer/",
+            "nav": false,
+            "text": "Audio Trimmer"
+          },
+          {
+            "href": "https://garage-miii.example/tools/audio-inspector/",
+            "nav": false,
+            "text": "Audio Inspector"
+          },
+          {
+            "href": "https://garage-miii.example/tools/audio-waveform/",
+            "nav": false,
+            "text": "Waveform Viewer"
+          },
+          {
+            "href": "https://garage-miii.example/tools/video-inspector/",
+            "nav": false,
+            "text": "Video Metadata"
+          },
+          {
+            "href": "https://garage-miii.example/tools/video-frames/",
+            "nav": false,
+            "text": "Video Frame Extractor"
+          },
+          {
+            "href": "https://garage-miii.example/tools/video-thumbnails/",
+            "nav": false,
+            "text": "Video Thumbnails"
+          },
+          {
+            "href": "https://garage-miii.example/tools/video-to-gif/",
+            "nav": false,
+            "text": "Video to GIF"
+          },
+          {
+            "href": "https://garage-miii.example/alternatives/ilovepdf-alternative/",
+            "nav": false,
+            "text": "Free Local iLovePDF AlternativeMerge, split, compress, redac"
+          },
+          {
+            "href": "https://garage-miii.example/alternatives/smallpdf-alternative/",
+            "nav": false,
+            "text": "Free Local Smallpdf AlternativeUnlimited daily PDF tasks wit"
+          },
+          {
+            "href": "https://garage-miii.example/alternatives/tinypng-alternative/",
+            "nav": false,
+            "text": "TinyPNG & Squoosh AlternativeBatch compress unlimited WebP, "
+          },
+          {
+            "href": "https://garage-miii.example/alternatives/cyberchef-alternative/",
+            "nav": false,
+            "text": "Modern CyberChef AlternativeFast encoding, hashing, AES-256 "
+          },
+          {
+            "href": "https://garage-miii.example/alternatives/ezgif-alternative/",
+            "nav": false,
+            "text": "Ad-Free Local Ezgif AlternativeCreate animated GIFs and extr"
+          },
+          {
+            "href": "https://garage-miii.example/guides/private-browser-tools/",
+            "nav": false,
+            "text": "Local Browser Privacy ArchitectureHow client-side web APIs e"
+          },
+          {
+            "href": "https://garage-miii.example/images/",
+            "nav": false,
+            "text": "Image Tools"
+          },
+          {
+            "href": "https://garage-miii.example/pdf/",
+            "nav": false,
+            "text": "PDF Tools"
+          },
+          {
+            "href": "https://garage-miii.example/developer/",
+            "nav": false,
+            "text": "Developer Tools"
+          },
+          {
+            "href": "https://garage-miii.example/data/",
+            "nav": false,
+            "text": "Data Tools"
+          },
+          {
+            "href": "https://garage-miii.example/text/",
+            "nav": false,
+            "text": "Text Tools"
+          },
+          {
+            "href": "https://garage-miii.example/media/",
+            "nav": false,
+            "text": "Media Tools"
+          },
+          {
+            "href": "https://garage-miii.example/alternatives/",
+            "nav": false,
+            "text": "All 16 Cloud Alternatives"
+          },
+          {
+            "href": "https://garage-miii.example/alternatives/ilovepdf-alternative/",
+            "nav": false,
+            "text": "iLovePDF Alternative"
+          },
+          {
+            "href": "https://garage-miii.example/alternatives/smallpdf-alternative/",
+            "nav": false,
+            "text": "Smallpdf Alternative"
+          },
+          {
+            "href": "https://garage-miii.example/alternatives/tinypng-alternative/",
+            "nav": false,
+            "text": "TinyPNG Alternative"
+          },
+          {
+            "href": "https://garage-miii.example/alternatives/cyberchef-alternative/",
+            "nav": false,
+            "text": "CyberChef Alternative"
+          },
+          {
+            "href": "https://garage-miii.example/guides/",
+            "nav": false,
+            "text": "Technical Privacy & SEO Guides"
+          },
+          {
+            "href": "https://garage-miii.example/compare/garage-miii-vs-cloud-tools/",
+            "nav": false,
+            "text": "Garage Miii vs Cloud Tools"
+          },
+          {
+            "href": "https://garage-miii.example/all-tools/",
+            "nav": false,
+            "text": "All 563 Tools Directory"
+          },
+          {
+            "href": "https://garage-miii.example/about/",
+            "nav": false,
+            "text": "About Garage Miii"
+          },
+          {
+            "href": "https://garage-miii.example/contact/",
+            "nav": false,
+            "text": "Contact & Request a Tool"
+          },
+          {
+            "href": "https://garage-miii.example/privacy/",
+            "nav": false,
+            "text": "Privacy Center"
+          },
+          {
+            "href": "https://garage-miii.example/terms/",
+            "nav": false,
+            "text": "Terms of Use"
+          },
+          {
+            "href": "https://www.google.com/preferences/favorites?q=garage-miii.example",
+            "nav": false,
+            "text": "Add to Google Favorites"
+          },
+          {
+            "href": "https://garage-miii.example/llms.txt",
+            "nav": false,
+            "text": "llms.txt"
+          },
+          {
+            "href": "https://garage-miii.example/llms-full.txt",
+            "nav": false,
+            "text": "llms-full.txt"
+          }
+        ],
+        "height": 4117
+      },
+      "phone": {
+        "title": "Garage Miii: 563 Free Online Browser Tools, No Upload",
+        "frameworks": [
+          "Astro"
+        ],
+        "canvases": 0,
+        "videos": 0,
+        "iframes": [],
+        "fonts": [
+          "JetBrains Mono 500",
+          "Plus Jakarta Sans 400",
+          "Plus Jakarta Sans 500",
+          "Plus Jakarta Sans 600",
+          "Plus Jakarta Sans 700",
+          "Plus Jakarta Sans 800"
+        ],
+        "links": [
+          {
+            "href": "https://garage-miii.example/#main",
+            "nav": false,
+            "text": "Skip to content"
+          },
+          {
+            "href": "https://garage-miii.example/",
+            "nav": false,
+            "text": "Garage Miii"
+          },
+          {
+            "href": "https://garage-miii.example/",
+            "nav": true,
+            "text": "Home"
+          },
+          {
+            "href": "https://garage-miii.example/all-tools/",
+            "nav": true,
+            "text": "All Tools563"
+          },
+          {
+            "href": "https://garage-miii.example/recent/",
+            "nav": true,
+            "text": "Recent"
+          },
+          {
+            "href": "https://garage-miii.example/favorites/",
+            "nav": true,
+            "text": "Favorites"
+          },
+          {
+            "href": "https://garage-miii.example/images/",
+            "nav": true,
+            "text": "Images  100"
+          },
+          {
+            "href": "https://garage-miii.example/pdf/",
+            "nav": true,
+            "text": "PDF  61"
+          },
+          {
+            "href": "https://garage-miii.example/data/",
+            "nav": true,
+            "text": "Data  41"
+          },
+          {
+            "href": "https://garage-miii.example/developer/",
+            "nav": true,
+            "text": "Developer  149"
+          },
+          {
+            "href": "https://garage-miii.example/text/",
+            "nav": true,
+            "text": "Text  72"
+          },
+          {
+            "href": "https://garage-miii.example/design/",
+            "nav": true,
+            "text": "Design  49"
+          },
+          {
+            "href": "https://garage-miii.example/files/",
+            "nav": true,
+            "text": "Files  18"
+          },
+          {
+            "href": "https://garage-miii.example/utilities/",
+            "nav": true,
+            "text": "Utilities  93"
+          },
+          {
+            "href": "https://garage-miii.example/business/",
+            "nav": true,
+            "text": "Business  36"
+          },
+          {
+            "href": "https://garage-miii.example/social/",
+            "nav": true,
+            "text": "Social  34"
+          },
+          {
+            "href": "https://garage-miii.example/security/",
+            "nav": true,
+            "text": "Security  38"
+          },
+          {
+            "href": "https://garage-miii.example/media/",
+            "nav": true,
+            "text": "Media  42"
+          },
+          {
+            "href": "https://garage-miii.example/alternatives/",
+            "nav": true,
+            "text": "Cloud Alternatives"
+          },
+          {
+            "href": "https://garage-miii.example/guides/",
+            "nav": true,
+            "text": "Privacy & SEO Guides"
+          },
+          {
+            "href": "https://garage-miii.example/compare/garage-miii-vs-cloud-tools/",
+            "nav": true,
+            "text": "vs Cloud Suites"
+          },
+          {
+            "href": "https://garage-miii.example/about/",
+            "nav": false,
+            "text": "About Garage Miii"
+          },
+          {
+            "href": "https://garage-miii.example/contact/",
+            "nav": false,
+            "text": "Contact & Tool Requests"
+          },
+          {
+            "href": "https://garage-miii.example/privacy/",
+            "nav": false,
+            "text": "Privacy Center"
+          },
+          {
+            "href": "https://garage-miii.example/settings/",
+            "nav": false,
+            "text": "Settings"
+          },
+          {
+            "href": "https://garage-miii.example/all-tools/",
+            "nav": false,
+            "text": "Browse all 563 →"
+          },
+          {
+            "href": "https://garage-miii.example/tools/ai-token-counter/",
+            "nav": false,
+            "text": "AI Token Counter & Cost Estimator Estimate LLM token counts "
+          },
+          {
+            "href": "https://garage-miii.example/tools/json-to-typescript/",
+            "nav": false,
+            "text": "JSON to TypeScript Generate interfaces from a JSON sample"
+          },
+          {
+            "href": "https://garage-miii.example/tools/photo-editor/",
+            "nav": false,
+            "text": "Photo Editor Crop, adjust, filter, annotate and layer photos"
+          },
+          {
+            "href": "https://garage-miii.example/tools/image-compress/",
+            "nav": false,
+            "text": "Image Compressor Make images smaller with a live quality pre"
+          },
+          {
+            "href": "https://garage-miii.example/tools/image-convert/",
+            "nav": false,
+            "text": "Image Converter Convert between PNG, JPEG, WebP and AVIF"
+          },
+          {
+            "href": "https://garage-miii.example/tools/pdf-merge/",
+            "nav": false,
+            "text": "Merge PDF Combine multiple PDFs in any order"
+          },
+          {
+            "href": "https://garage-miii.example/tools/pdf-editor/",
+            "nav": false,
+            "text": "PDF Editor Add text, images and signatures, fill forms, orga"
+          },
+          {
+            "href": "https://garage-miii.example/tools/pdf-compress/",
+            "nav": false,
+            "text": "Compress PDF Reduce PDF file size locally"
+          },
+          {
+            "href": "https://garage-miii.example/tools/pdf-split/",
+            "nav": false,
+            "text": "Split PDF Split by ranges, every page or every N pages"
+          },
+          {
+            "href": "https://garage-miii.example/tools/pdf-unlock/",
+            "nav": false,
+            "text": "Unlock PDF Remove a PDF’s password or printing/copying restr"
+          },
+          {
+            "href": "https://garage-miii.example/tools/json-formatter/",
+            "nav": false,
+            "text": "JSON Formatter Beautify or minify JSON with your indentation"
+          },
+          {
+            "href": "https://garage-miii.example/tools/regex-tester/",
+            "nav": false,
+            "text": "Regex Tester Live matching, capture groups and replace"
+          },
+          {
+            "href": "https://garage-miii.example/images/",
+            "nav": false,
+            "text": "Image tools 100 tools  Edit, convert, optimize and transform"
+          },
+          {
+            "href": "https://garage-miii.example/pdf/",
+            "nav": false,
+            "text": "PDF tools 61 tools  Work with PDFs privately. Merge, split, "
+          },
+          {
+            "href": "https://garage-miii.example/data/",
+            "nav": false,
+            "text": "Data tools 41 tools  Explore, clean, chart and convert CSV a"
+          },
+          {
+            "href": "https://garage-miii.example/developer/",
+            "nav": false,
+            "text": "Developer tools 149 tools  Formatters, encoders, decoders, g"
+          },
+          {
+            "href": "https://garage-miii.example/text/",
+            "nav": false,
+            "text": "Text tools 72 tools  Write, clean, count and transform text."
+          },
+          {
+            "href": "https://garage-miii.example/design/",
+            "nav": false,
+            "text": "Design tools 49 tools  Color, gradients, CSS, SVG and typogr"
+          },
+          {
+            "href": "https://garage-miii.example/files/",
+            "nav": false,
+            "text": "File tools 18 tools  Inspect, archive, rename, compare and a"
+          },
+          {
+            "href": "https://garage-miii.example/utilities/",
+            "nav": false,
+            "text": "Utilities 93 tools  Unit converters and everyday calculators"
+          },
+          {
+            "href": "https://garage-miii.example/business/",
+            "nav": false,
+            "text": "Business tools 36 tools  Invoices, receipts, quotes and the "
+          },
+          {
+            "href": "https://garage-miii.example/social/",
+            "nav": false,
+            "text": "Social media tools 34 tools  Post images, captions, hashtags"
+          },
+          {
+            "href": "https://garage-miii.example/security/",
+            "nav": false,
+            "text": "Privacy & security 38 tools  Passwords, secrets, metadata re"
+          },
+          {
+            "href": "https://garage-miii.example/media/",
+            "nav": false,
+            "text": "Media tools 42 tools  Inspect and trim audio, extract video "
+          },
+          {
+            "href": "https://garage-miii.example/all-tools/",
+            "nav": false,
+            "text": "complete 563-tool A-Z directory"
+          },
+          {
+            "href": "https://garage-miii.example/images/",
+            "nav": false,
+            "text": "Image tools"
+          },
+          {
+            "href": "https://garage-miii.example/tools/photo-editor/",
+            "nav": false,
+            "text": "Photo Editor"
+          },
+          {
+            "href": "https://garage-miii.example/tools/image-compress/",
+            "nav": false,
+            "text": "Image Compressor"
+          },
+          {
+            "href": "https://garage-miii.example/tools/image-convert/",
+            "nav": false,
+            "text": "Image Converter"
+          },
+          {
+            "href": "https://garage-miii.example/tools/image-resize/",
+            "nav": false,
+            "text": "Image Resizer"
+          },
+          {
+            "href": "https://garage-miii.example/tools/pdf-to-images/",
+            "nav": false,
+            "text": "PDF to Images"
+          },
+          {
+            "href": "https://garage-miii.example/tools/screenshot-studio/",
+            "nav": false,
+            "text": "Screenshot Studio"
+          },
+          {
+            "href": "https://garage-miii.example/tools/remove-metadata/",
+            "nav": false,
+            "text": "Remove Metadata"
+          },
+          {
+            "href": "https://garage-miii.example/tools/images-to-pdf/",
+            "nav": false,
+            "text": "Images to PDF"
+          },
+          {
+            "href": "https://garage-miii.example/pdf/",
+            "nav": false,
+            "text": "PDF tools"
+          },
+          {
+            "href": "https://garage-miii.example/tools/pdf-merge/",
+            "nav": false,
+            "text": "Merge PDF"
+          },
+          {
+            "href": "https://garage-miii.example/tools/pdf-editor/",
+            "nav": false,
+            "text": "PDF Editor"
+          },
+          {
+            "href": "https://garage-miii.example/tools/pdf-compress/",
+            "nav": false,
+            "text": "Compress PDF"
+          },
+          {
+            "href": "https://garage-miii.example/tools/pdf-split/",
+            "nav": false,
+            "text": "Split PDF"
+          },
+          {
+            "href": "https://garage-miii.example/tools/pdf-unlock/",
+            "nav": false,
+            "text": "Unlock PDF"
+          },
+          {
+            "href": "https://garage-miii.example/tools/pdf-to-images/",
+            "nav": false,
+            "text": "PDF to Images"
+          },
+          {
+            "href": "https://garage-miii.example/tools/pdf-redact/",
+            "nav": false,
+            "text": "Redact PDF (secure)"
+          },
+          {
+            "href": "https://garage-miii.example/tools/images-to-pdf/",
+            "nav": false,
+            "text": "Images to PDF"
+          },
+          {
+            "href": "https://garage-miii.example/data/",
+            "nav": false,
+            "text": "Data tools"
+          },
+          {
+            "href": "https://garage-miii.example/tools/json-to-typescript/",
+            "nav": false,
+            "text": "JSON to TypeScript"
+          },
+          {
+            "href": "https://garage-miii.example/tools/json-formatter/",
+            "nav": false,
+            "text": "JSON Formatter"
+          },
+          {
+            "href": "https://garage-miii.example/tools/csv-studio/",
+            "nav": false,
+            "text": "CSV Studio"
+          },
+          {
+            "href": "https://garage-miii.example/tools/mock-data-generator/",
+            "nav": false,
+            "text": "Mock Data Generator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/json-studio/",
+            "nav": false,
+            "text": "JSON Studio"
+          },
+          {
+            "href": "https://garage-miii.example/tools/csv-analyzer/",
+            "nav": false,
+            "text": "CSV Analyzer"
+          },
+          {
+            "href": "https://garage-miii.example/tools/csv-cleaner/",
+            "nav": false,
+            "text": "CSV Cleaner"
+          },
+          {
+            "href": "https://garage-miii.example/tools/csv-chart/",
+            "nav": false,
+            "text": "CSV Charts"
+          },
+          {
+            "href": "https://garage-miii.example/developer/",
+            "nav": false,
+            "text": "Developer tools"
+          },
+          {
+            "href": "https://garage-miii.example/tools/ai-token-counter/",
+            "nav": false,
+            "text": "AI Token Counter & Cost Estimator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/json-to-typescript/",
+            "nav": false,
+            "text": "JSON to TypeScript"
+          },
+          {
+            "href": "https://garage-miii.example/tools/json-formatter/",
+            "nav": false,
+            "text": "JSON Formatter"
+          },
+          {
+            "href": "https://garage-miii.example/tools/regex-tester/",
+            "nav": false,
+            "text": "Regex Tester"
+          },
+          {
+            "href": "https://garage-miii.example/tools/diff-checker/",
+            "nav": false,
+            "text": "Diff Checker"
+          },
+          {
+            "href": "https://garage-miii.example/tools/uuid-generator/",
+            "nav": false,
+            "text": "UUID Generator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/base64/",
+            "nav": false,
+            "text": "Base64 Encoder"
+          },
+          {
+            "href": "https://garage-miii.example/tools/timestamp-converter/",
+            "nav": false,
+            "text": "Timestamp Converter"
+          },
+          {
+            "href": "https://garage-miii.example/text/",
+            "nav": false,
+            "text": "Text tools"
+          },
+          {
+            "href": "https://garage-miii.example/tools/ai-token-counter/",
+            "nav": false,
+            "text": "AI Token Counter & Cost Estimator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/word-counter/",
+            "nav": false,
+            "text": "Word Counter"
+          },
+          {
+            "href": "https://garage-miii.example/tools/markdown-editor/",
+            "nav": false,
+            "text": "Markdown Editor"
+          },
+          {
+            "href": "https://garage-miii.example/tools/text-cleaner/",
+            "nav": false,
+            "text": "Text Cleaner"
+          },
+          {
+            "href": "https://garage-miii.example/tools/case-converter/",
+            "nav": false,
+            "text": "Case Converter"
+          },
+          {
+            "href": "https://garage-miii.example/tools/markdown-preview/",
+            "nav": false,
+            "text": "Markdown Preview"
+          },
+          {
+            "href": "https://garage-miii.example/tools/text-analyzer/",
+            "nav": false,
+            "text": "Text Analyzer"
+          },
+          {
+            "href": "https://garage-miii.example/tools/character-counter/",
+            "nav": false,
+            "text": "Character Counter"
+          },
+          {
+            "href": "https://garage-miii.example/design/",
+            "nav": false,
+            "text": "Design tools"
+          },
+          {
+            "href": "https://garage-miii.example/tools/color-tools/",
+            "nav": false,
+            "text": "Color Picker"
+          },
+          {
+            "href": "https://garage-miii.example/tools/contrast-checker/",
+            "nav": false,
+            "text": "Contrast Checker"
+          },
+          {
+            "href": "https://garage-miii.example/tools/gradient-generator/",
+            "nav": false,
+            "text": "Gradient Generator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/palette-generator/",
+            "nav": false,
+            "text": "Palette Generator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/css-shadow/",
+            "nav": false,
+            "text": "Shadow Generator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/border-radius/",
+            "nav": false,
+            "text": "Border Radius"
+          },
+          {
+            "href": "https://garage-miii.example/tools/type-scale/",
+            "nav": false,
+            "text": "Type Scale"
+          },
+          {
+            "href": "https://garage-miii.example/tools/font-pairing/",
+            "nav": false,
+            "text": "Font Pairing"
+          },
+          {
+            "href": "https://garage-miii.example/files/",
+            "nav": false,
+            "text": "File tools"
+          },
+          {
+            "href": "https://garage-miii.example/tools/zip-tool/",
+            "nav": false,
+            "text": "ZIP Extractor"
+          },
+          {
+            "href": "https://garage-miii.example/tools/file-inspector/",
+            "nav": false,
+            "text": "File Inspector"
+          },
+          {
+            "href": "https://garage-miii.example/tools/batch-images/",
+            "nav": false,
+            "text": "Batch Image Processor"
+          },
+          {
+            "href": "https://garage-miii.example/tools/zip-create/",
+            "nav": false,
+            "text": "ZIP Creator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/file-type-detector/",
+            "nav": false,
+            "text": "File Type Detector"
+          },
+          {
+            "href": "https://garage-miii.example/tools/file-size-analyzer/",
+            "nav": false,
+            "text": "File Size Analyzer"
+          },
+          {
+            "href": "https://garage-miii.example/tools/batch-rename/",
+            "nav": false,
+            "text": "Batch Rename"
+          },
+          {
+            "href": "https://garage-miii.example/tools/duplicate-files/",
+            "nav": false,
+            "text": "Duplicate File Finder"
+          },
+          {
+            "href": "https://garage-miii.example/utilities/",
+            "nav": false,
+            "text": "Utilities"
+          },
+          {
+            "href": "https://garage-miii.example/tools/qr-generator/",
+            "nav": false,
+            "text": "QR Code Generator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/timestamp-converter/",
+            "nav": false,
+            "text": "Timestamp Converter"
+          },
+          {
+            "href": "https://garage-miii.example/tools/unit-converter/",
+            "nav": false,
+            "text": "Unit Converter"
+          },
+          {
+            "href": "https://garage-miii.example/tools/compound-interest/",
+            "nav": false,
+            "text": "Compound Interest"
+          },
+          {
+            "href": "https://garage-miii.example/tools/unix-timestamp/",
+            "nav": false,
+            "text": "Unix Timestamp"
+          },
+          {
+            "href": "https://garage-miii.example/tools/aspect-ratio/",
+            "nav": false,
+            "text": "Aspect Ratio Calculator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/length-converter/",
+            "nav": false,
+            "text": "Length Converter"
+          },
+          {
+            "href": "https://garage-miii.example/tools/weight-converter/",
+            "nav": false,
+            "text": "Weight Converter"
+          },
+          {
+            "href": "https://garage-miii.example/business/",
+            "nav": false,
+            "text": "Business tools"
+          },
+          {
+            "href": "https://garage-miii.example/tools/qr-generator/",
+            "nav": false,
+            "text": "QR Code Generator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/invoice-generator/",
+            "nav": false,
+            "text": "Invoice Generator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/receipt-generator/",
+            "nav": false,
+            "text": "Receipt Generator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/quote-generator/",
+            "nav": false,
+            "text": "Quote / Estimate Generator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/bill-generator/",
+            "nav": false,
+            "text": "Simple Bill Generator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/expense-report/",
+            "nav": false,
+            "text": "Expense Report"
+          },
+          {
+            "href": "https://garage-miii.example/tools/packing-slip/",
+            "nav": false,
+            "text": "Packing Slip"
+          },
+          {
+            "href": "https://garage-miii.example/tools/profit-margin/",
+            "nav": false,
+            "text": "Profit Margin Calculator"
+          },
+          {
+            "href": "https://garage-miii.example/social/",
+            "nav": false,
+            "text": "Social media tools"
+          },
+          {
+            "href": "https://garage-miii.example/tools/qr-generator/",
+            "nav": false,
+            "text": "QR Code Generator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/social-image-maker/",
+            "nav": false,
+            "text": "Social Image Maker"
+          },
+          {
+            "href": "https://garage-miii.example/tools/url-cleaner/",
+            "nav": false,
+            "text": "URL Cleaner"
+          },
+          {
+            "href": "https://garage-miii.example/tools/social-image-resizer/",
+            "nav": false,
+            "text": "Social Image Resizer"
+          },
+          {
+            "href": "https://garage-miii.example/tools/instagram-post-image/",
+            "nav": false,
+            "text": "Instagram Post (1080×1080)"
+          },
+          {
+            "href": "https://garage-miii.example/tools/instagram-story-image/",
+            "nav": false,
+            "text": "Instagram Story (1080×1920)"
+          },
+          {
+            "href": "https://garage-miii.example/tools/x-post-image/",
+            "nav": false,
+            "text": "X / Twitter Post Image (1600×900)"
+          },
+          {
+            "href": "https://garage-miii.example/tools/x-header-image/",
+            "nav": false,
+            "text": "X / Twitter Header (1500×500)"
+          },
+          {
+            "href": "https://garage-miii.example/security/",
+            "nav": false,
+            "text": "Privacy & security"
+          },
+          {
+            "href": "https://garage-miii.example/tools/pdf-unlock/",
+            "nav": false,
+            "text": "Unlock PDF"
+          },
+          {
+            "href": "https://garage-miii.example/tools/password-generator/",
+            "nav": false,
+            "text": "Password Generator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/uuid-generator/",
+            "nav": false,
+            "text": "UUID Generator"
+          },
+          {
+            "href": "https://garage-miii.example/tools/base64/",
+            "nav": false,
+            "text": "Base64 Encoder"
+          },
+          {
+            "href": "https://garage-miii.example/tools/remove-metadata/",
+            "nav": false,
+            "text": "Remove Metadata"
+          },
+          {
+            "href": "https://garage-miii.example/tools/jwt-decoder/",
+            "nav": false,
+            "text": "JWT Decoder"
+          },
+          {
+            "href": "https://garage-miii.example/tools/url-cleaner/",
+            "nav": false,
+            "text": "URL Cleaner"
+          },
+          {
+            "href": "https://garage-miii.example/tools/pdf-redact/",
+            "nav": false,
+            "text": "Redact PDF (secure)"
+          },
+          {
+            "href": "https://garage-miii.example/media/",
+            "nav": false,
+            "text": "Media tools"
+          },
+          {
+            "href": "https://garage-miii.example/tools/video-trim/",
+            "nav": false,
+            "text": "Trim Video"
+          },
+          {
+            "href": "https://garage-miii.example/tools/audio-trimmer/",
+            "nav": false,
+            "text": "Audio Trimmer"
+          },
+          {
+            "href": "https://garage-miii.example/tools/audio-inspector/",
+            "nav": false,
+            "text": "Audio Inspector"
+          },
+          {
+            "href": "https://garage-miii.example/tools/audio-waveform/",
+            "nav": false,
+            "text": "Waveform Viewer"
+          },
+          {
+            "href": "https://garage-miii.example/tools/video-inspector/",
+            "nav": false,
+            "text": "Video Metadata"
+          },
+          {
+            "href": "https://garage-miii.example/tools/video-frames/",
+            "nav": false,
+            "text": "Video Frame Extractor"
+          },
+          {
+            "href": "https://garage-miii.example/tools/video-thumbnails/",
+            "nav": false,
+            "text": "Video Thumbnails"
+          },
+          {
+            "href": "https://garage-miii.example/tools/video-to-gif/",
+            "nav": false,
+            "text": "Video to GIF"
+          },
+          {
+            "href": "https://garage-miii.example/alternatives/ilovepdf-alternative/",
+            "nav": false,
+            "text": "Free Local iLovePDF AlternativeMerge, split, compress, redac"
+          },
+          {
+            "href": "https://garage-miii.example/alternatives/smallpdf-alternative/",
+            "nav": false,
+            "text": "Free Local Smallpdf AlternativeUnlimited daily PDF tasks wit"
+          },
+          {
+            "href": "https://garage-miii.example/alternatives/tinypng-alternative/",
+            "nav": false,
+            "text": "TinyPNG & Squoosh AlternativeBatch compress unlimited WebP, "
+          },
+          {
+            "href": "https://garage-miii.example/alternatives/cyberchef-alternative/",
+            "nav": false,
+            "text": "Modern CyberChef AlternativeFast encoding, hashing, AES-256 "
+          },
+          {
+            "href": "https://garage-miii.example/alternatives/ezgif-alternative/",
+            "nav": false,
+            "text": "Ad-Free Local Ezgif AlternativeCreate animated GIFs and extr"
+          },
+          {
+            "href": "https://garage-miii.example/guides/private-browser-tools/",
+            "nav": false,
+            "text": "Local Browser Privacy ArchitectureHow client-side web APIs e"
+          },
+          {
+            "href": "https://garage-miii.example/images/",
+            "nav": false,
+            "text": "Image Tools"
+          },
+          {
+            "href": "https://garage-miii.example/pdf/",
+            "nav": false,
+            "text": "PDF Tools"
+          },
+          {
+            "href": "https://garage-miii.example/developer/",
+            "nav": false,
+            "text": "Developer Tools"
+          },
+          {
+            "href": "https://garage-miii.example/data/",
+            "nav": false,
+            "text": "Data Tools"
+          },
+          {
+            "href": "https://garage-miii.example/text/",
+            "nav": false,
+            "text": "Text Tools"
+          },
+          {
+            "href": "https://garage-miii.example/media/",
+            "nav": false,
+            "text": "Media Tools"
+          },
+          {
+            "href": "https://garage-miii.example/alternatives/",
+            "nav": false,
+            "text": "All 16 Cloud Alternatives"
+          },
+          {
+            "href": "https://garage-miii.example/alternatives/ilovepdf-alternative/",
+            "nav": false,
+            "text": "iLovePDF Alternative"
+          },
+          {
+            "href": "https://garage-miii.example/alternatives/smallpdf-alternative/",
+            "nav": false,
+            "text": "Smallpdf Alternative"
+          },
+          {
+            "href": "https://garage-miii.example/alternatives/tinypng-alternative/",
+            "nav": false,
+            "text": "TinyPNG Alternative"
+          },
+          {
+            "href": "https://garage-miii.example/alternatives/cyberchef-alternative/",
+            "nav": false,
+            "text": "CyberChef Alternative"
+          },
+          {
+            "href": "https://garage-miii.example/guides/",
+            "nav": false,
+            "text": "Technical Privacy & SEO Guides"
+          },
+          {
+            "href": "https://garage-miii.example/compare/garage-miii-vs-cloud-tools/",
+            "nav": false,
+            "text": "Garage Miii vs Cloud Tools"
+          },
+          {
+            "href": "https://garage-miii.example/all-tools/",
+            "nav": false,
+            "text": "All 563 Tools Directory"
+          },
+          {
+            "href": "https://garage-miii.example/about/",
+            "nav": false,
+            "text": "About Garage Miii"
+          },
+          {
+            "href": "https://garage-miii.example/contact/",
+            "nav": false,
+            "text": "Contact & Request a Tool"
+          },
+          {
+            "href": "https://garage-miii.example/privacy/",
+            "nav": false,
+            "text": "Privacy Center"
+          },
+          {
+            "href": "https://garage-miii.example/terms/",
+            "nav": false,
+            "text": "Terms of Use"
+          },
+          {
+            "href": "https://www.google.com/preferences/favorites?q=garage-miii.example",
+            "nav": false,
+            "text": "Add to Google Favorites"
+          },
+          {
+            "href": "https://garage-miii.example/llms.txt",
+            "nav": false,
+            "text": "llms.txt"
+          },
+          {
+            "href": "https://garage-miii.example/llms-full.txt",
+            "nav": false,
+            "text": "llms-full.txt"
+          }
+        ],
+        "height": 9560
+      }
+    }
+  },
+  "archive": false,
+  "stats": {
+    "files": 53,
+    "bytes": 2500865,
+    "counts": {
+      "pages": 1,
+      "styles": 2,
+      "scripts": 24,
+      "images": 8,
+      "fonts": 10,
+      "api": 2,
+      "other": 6
+    },
+    "archived": 0,
+    "sourceMaps": {
+      "maps": 0,
+      "files": 0
+    }
+  },
+  "trackersRemoved": [
+    "googletagmanager.com",
+    "clarity.ms",
+    "posthog.com"
+  ],
+  "streaming": [],
+  "blockedHosts": []
+}
