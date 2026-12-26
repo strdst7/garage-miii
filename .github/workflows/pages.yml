@@ -27,6 +27,9 @@ jobs:
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
+      - name: Fetch the large WASM binaries (not stored in git)
+        run: node remake/fetch-wasm-assets.mjs
+
       - name: Build the /garage-miii/ sub-path copy
         run: python3 remake/build-gh-pages.py docs /garage-miii
 
