@@ -4,6 +4,8 @@
   "type": "module",
   "description": "Garage Miii, made with github.com/rubenhassid1/remake",
   "scripts": {
-    "build": "node -e \"console.log('Static site: nothing to build. Files are in site/.')\""
+    "fetch-wasm": "node remake/fetch-wasm-assets.mjs",
+    "build": "node remake/fetch-wasm-assets.mjs",
+    "gh-pages": "python3 remake/build-gh-pages.py docs /garage-miii"
   }
 }

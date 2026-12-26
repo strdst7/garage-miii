@@ -1,12 +1,14 @@
 /* Garage Miii — behaviour for generated sub-pages: directory filtering, favorites/recent lists, settings. */
 (function () {
   "use strict";
+  var GM_BASE = window.__GM_BASE__ || "/";
+  function gmUrl(p) { return GM_BASE + String(p).replace(/^\/+/, ""); }
   var FAV = "jk_favorites_v1", REC = "jk_recent_v1", THEME = "jk-theme", OPTOUT = "jk_analytics_optout";
 
   function toolCard(t) {
     var a = document.createElement("a");
     a.className = "jk-tool-card";
-    a.href = "/tools/" + t.id + "/";
+    a.href = gmUrl("/tools/" + t.id + "/");
     var h = document.createElement("h3");
     h.textContent = t.n;
     var p = document.createElement("p");
@@ -55,7 +57,7 @@
         ? "No favorites yet — tap ☆ Save on any tool to keep it here."
         : "No recent tools yet — open a tool and it will show up here.";
     } else {
-      fetch("/search-index.json").then(function (r) { return r.json(); }).then(function (all) {
+      fetch(gmUrl("search-index.json")).then(function (r) { return r.json(); }).then(function (all) {
         var byId = {};
         all.forEach(function (t) { byId[t.id] = t; });
         ids.forEach(function (id) { if (byId[id]) list.appendChild(toolCard(byId[id])); });

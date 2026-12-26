@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="brand/hero.png" alt="Garage Miii — 563 free browser tools, 100% local" width="100%">
+<img src="brand/hero.png" alt="Garage Miii — 565 free browser tools, 100% local" width="100%">
 
 # Garage Miii
 
-**563 free browser tools. Zero uploads.**
+**565 free browser tools. Zero uploads.**
 
 Images · PDF · Data · Developer · Text · Design · Files · Utilities · Business · Social · Security · Media
 
 [![Live](https://img.shields.io/badge/Live-garage--miii.vercel.app-000000?style=for-the-badge&labelColor=111318&logo=vercel)](https://garage-miii.vercel.app)
-[![License](https://img.shields.io/badge/License-Apache_2.0-2563EB?style=for-the-badge&labelColor=111318)](LICENSE)
-[![Tools](https://img.shields.io/badge/Tools-563-FF5C4D?style=for-the-badge&labelColor=111318)](#)
+[![License](https://img.shields.io/badge/License-Apache_2.0-2565EB?style=for-the-badge&labelColor=111318)](LICENSE)
+[![Tools](https://img.shields.io/badge/Tools-565-FF5C4D?style=for-the-badge&labelColor=111318)](#)
 [![Uploads](https://img.shields.io/badge/Uploads-0-22C55E?style=for-the-badge&labelColor=111318)](#)
 [![Privacy](https://img.shields.io/badge/Privacy-100%25_local-FACC15?style=for-the-badge&labelColor=111318)](#)
 [![Remake score](https://img.shields.io/badge/Remake_match-100%25-A855F7?style=for-the-badge&labelColor=111318)](#remake-score)
@@ -23,30 +23,33 @@ Images · PDF · Data · Developer · Text · Design · Files · Utilities · Bu
 
 ## Overview
 
-**Garage Miii** is a privacy-first, browser-local toolbox homepage: **563 tools** across **12 categories** that run entirely inside the browser (HTML5 Canvas, Web Crypto, Web Audio, PDF-lib, PDF.js, JSZip). No file or text ever leaves the device — zero uploads, zero accounts, zero watermarks, and it works offline after the first visit.
+**Garage Miii** is a privacy-first, browser-local toolbox that opens as a **desktop workspace**: **565 tools** across **13 categories** that run entirely inside the browser, plus two real **WebAssembly studios** — an image compressor/converter (MozJPEG, libwebp, libavif, squoosh-png) and a PDF reader/renderer (PDFium, Chrome's own PDF engine). No file or text ever leaves the device — zero uploads, zero accounts, zero watermarks, and it works offline after the first visit.
 
 This repository is a **rebranded remake** of an existing tool site, produced with the [Remake](https://github.com/rubenhassid1/remake) engine: the original layout, typography, spacing and motion were reproduced at a **100% pixel match**, then rebranded to **Garage Miii** — name, logo, icons, social image, copy, links and metadata.
 
 | | |
 | --- | --- |
-| **Tools** | 563 across 12 categories |
+| **Tools** | 565 across 13 categories (565 JS tools + 2 WASM studios) |
 | **Processing** | 100% client-side, in-browser memory |
 | **Uploads** | 0 bytes |
 | **Offline** | Yes (after first visit, PWA cache) |
-| **Output** | Static HTML/CSS/JS + recorded API responses |
+| **Output** | Static HTML/CSS/JS + recorded API responses + WebAssembly binaries |
+| **Hosting** | Vercel (`/`) or GitHub Pages (`/garage-miii/`, via Actions) |
 | **Layout match** | 100.00% desktop (5 screens), 100.00% phone (12 screens), 100.00% motion (24 frames) |
 
 ## Features
 
 - 🔒 **Private by design** — every tool processes files and text locally; nothing is uploaded.
-- 🧰 **563 tools, 12 categories** — images, PDF, data, developer, text, design, files, utilities, business, social, security, media.
+- 🖥️ **Desktop OS interface** — the homepage is a full desktop shell: icon grid, top bar, dock, draggable / resizable / minimisable windows, Start menu, and a `⌘K` spotlight search. Every tool opens inside a window.
+- 🧰 **565 tools, 13 categories** — images, PDF, data, developer, text, design, files, utilities, business, social, security, media, WASM.
+- 🧪 **Real WebAssembly engines** — `/tools/wasm-image-studio/` (compresses & converts JPEG/PNG/WebP/AVIF, batch resize) and `/tools/wasm-pdf-studio/` (page metadata, page → PNG/WebP/JPEG rendering, text extraction).
 - ⚡ **Instant launchpad** — a drop-any-file zone plus the most-used tools one click away.
 - 🌙 **Light / dark theme** with instant theme boot (`theme-init.js`), persisted client-side.
-- 🔎 **Client search** — `⌘K` / `/` over the full 563-tool index (`search-index.json`).
+- 🔎 **Client search** — `⌘K` / `/` over the full 565-tool index (`search-index.json`), token-based so `pdf merge` matches.
 - ⭐ **Favorites & recent** — stored in `localStorage`, stays on the device.
 - 📱 **Responsive** — designed for 1440×900 desktop and 390×844 phone, fully navigable on mobile.
-- 🚀 **Zero build** — the site is plain static files under `site/`.
-- 🗂️ **593 pages, zero dead ends** — 563 working tool pages, 12 category hubs, full directory search, favorites, recent, settings, guides, alternatives, compare, about/privacy/terms.
+- 🚀 **Zero build** — the site is plain static files under `site/`; only the GitHub Pages copy is generated (`remake/build-gh-pages.py`).
+- 🗂️ **598 pages, zero dead ends** — 565 working tool pages, 13 category hubs, full directory search, favorites, recent, settings, guides, alternatives, compare, about/privacy/terms.
 - 🤖 **Agent-readable** — ships `llms.txt`, `llms-full.txt`, `sitemap-0.xml`, JSON-LD metadata.
 - 🗣️ **No contact / tool-request page** — those links were deliberately removed.
 
@@ -61,13 +64,21 @@ This repository is a **rebranded remake** of an existing tool site, produced wit
 ```
 .
 ├── site/                   # The website — this folder is what gets served (static, no build)
-│   ├── index.html          # Homepage
+│   ├── index.html          # Desktop workspace (the new homepage)
+│   ├── desktop.css         # Desktop shell: window chrome, icons, dock, start menu, spotlight
+│   ├── desktop.js          # Window manager, app registry, dock, start menu, ⌘K search
 │   ├── styles.css          # Site styles (palette variables, layout, components)
 │   ├── pages.css           # Styles for generated sub-pages
 │   ├── gm-pages.js         # Sub-page behaviour: directory filter, favorites, recent, settings
-│   ├── tools/<id>/         # 563 tool pages (each loads its captured engine workbench)
-│   ├── images/ … media/    # 12 category hubs (86 image, 61 PDF, 99 developer, … = 563)
-│   ├── all-tools/          # Searchable directory of all 563 tools
+│   ├── embed.js            # ?embed=1 mode: hides site chrome inside desktop windows
+│   ├── home/               # The classic scrolling homepage (kept as a "Home" app)
+│   ├── tools/<id>/         # 565 tool pages (each loads its captured engine workbench)
+│   ├── tools/wasm-image-studio/  # Hand-built WASM image studio (studios/image-studio.js)
+│   ├── tools/wasm-pdf-studio/    # Hand-built WASM PDF studio (studios/pdf-studio.js)
+│   ├── studios.css         # Styles for both studio pages
+│   ├── wasm/               # gm-wasm.js + vendored jSquash codecs, PDFium WASM, test fixtures
+│   ├── images/ … wasm/     # 13 category hubs (86 image, 61 PDF, 99 developer, … + 2 WASM = 565)
+│   ├── all-tools/          # Searchable directory of all 565 tools
 │   ├── favorites/ recent/ settings/
 │   ├── alternatives/       # Hub + 5 local-alternative pages (iLovePDF, Smallpdf, TinyPNG, CyberChef, Ezgif)
 │   ├── guides/             # Guides hub + 2 guides
@@ -87,6 +98,7 @@ This repository is a **rebranded remake** of an existing tool site, produced wit
 │   ├── og-image.png, og.html, make-brand.mjs   # OG image + icon generator
 │   ├── hero.png, sticker.png, make-hero.mjs    # README art generator
 │   └── shot-desktop.png, shot-phone.png
+├── .github/workflows/pages.yml  # Builds docs/ with remake/build-gh-pages.py → GitHub Pages
 ├── vercel.json             # Static deploy config (outputDirectory: site)
 ├── package.json
 ├── REPORT.md               # Latest remake score report
@@ -96,6 +108,9 @@ This repository is a **rebranded remake** of an existing tool site, produced wit
     ├── content.json        # 370 content slots + applied swaps
     ├── ledger.json         # Capture ledger (files, trackers removed)
     ├── recon.json          # Reconstructed design tokens
+    ├── build-pages.py      # Generates the 598 sub-pages from search-index + tool configs
+    ├── tool-configs.json   # Captured workbench configs for 565 JS tools
+    ├── build-gh-pages.py   # Builds the /garage-miii/ sub-path copy for GitHub Pages
     ├── score.json / score-before-swaps.json
     └── rendered/           # Rendered snapshots (gitignored)
 ```
@@ -121,6 +136,39 @@ The site is fully static, so any static host works (Vercel, Netlify, Cloudflare 
 
 The site is public — there is no passcode gate. `vercel.json` sets `outputDirectory: site`; import the repo in Vercel, or deploy from the CLI with `vercel --prod`.
 
+Live: **<https://garage-miii.vercel.app>** (Vercel) and **<https://strdst7.github.io/garage-miii/>** (GitHub Pages).
+
+### GitHub Pages
+
+GitHub Pages serves project sites from a sub-path (`/garage-miii/`), so absolute URLs have to be rewritten. `remake/build-gh-pages.py` does that and injects `window.__GM_BASE__`, which `desktop.js`, `gm-pages.js` and the patched `_remake/runtime.js` respect (links, tool fetches, embedded API responses, window iframes).
+
+```bash
+python3 remake/build-gh-pages.py docs /garage-miii   # output dir, base path
+```
+
+The workflow `.github/workflows/pages.yml` runs that on every push to `main`, uploads `docs/` and deploys it with `actions/deploy-pages` (with `configure-pages` `enablement: true`, which turns Pages on the first time). `docs/` is **not committed** — it is generated in CI and gitignored.
+
+## Desktop workspace
+
+`site/index.html` is an OS-style shell, not a scrolling page:
+
+- **Top bar** — Start button, Apps / Switch window / Classic site, a Search button, a "WASM · 100% local" chip and the clock.
+- **Icon grid** — 19 apps: the two WASM studios, 13 category hubs, All Tools, Favorites, Recent, Settings and the classic home.
+- **Windows** — every app is a real page loaded in an `<iframe>` (`…?embed=1` hides the sidebar/topbar/footer). Drag the title bar, resize from the corner, minimise / maximise / close, double-click the title bar to maximise, `⌘W`/`Ctrl+W` closes the top window.
+- **Dock** — pinned apps get a running dot; clicking the focused app minimises it.
+- **Start menu** — every app plus the light/dark toggle.
+- **Spotlight** — `⌘K` / `Ctrl+K` searches all 565 tools by name, keyword and description and opens the result in a window.
+- **Mobile** — below 820px the icons open with a single tap and windows go full-screen between the top bar and dock.
+
+## WASM studios
+
+| Studio | Engine | What it does |
+| --- | --- | --- |
+| **Image Studio** `/tools/wasm-image-studio/` | MozJPEG, libwebp, libavif, squoosh-png (jSquash) | Batch convert to WebP / AVIF / JPEG / PNG, quality slider, lossless WebP, resize the longest side, before/after size per file, download one or all |
+| **PDF Studio** `/tools/wasm-pdf-studio/` | PDFium (`@hyzyla/pdfium`) | Metadata and page sizes, page thumbnails, render pages to PNG / WebP / JPEG at 1×–3×, extract text to a `.txt` |
+
+Both load their `.wasm` binaries from `site/wasm/` (≈ 11 MB total, cached by the browser), run entirely on the visitor's CPU, and never upload a byte. `site/wasm/gm-wasm.js` is the shared wrapper: `decodeImage`, `resizeImageData`, `encodeImage`, `pdfInfo`, `pdfText`, `pdfRender`.
+
 ## Brand assets
 
 All brand art is generated from `brand/logo.svg` by two Playwright scripts (no design tool needed):
@@ -139,7 +187,7 @@ node make-hero.mjs    # hero.png (1280×440) + sticker.png (720×280, transparen
 | --- | --- | --- |
 | Ink | `#111318` | Text, outlines, logo frame |
 | Paper | `#FAF9F6` / `#FBFBF8` | Backgrounds |
-| Blue | `#2563EB` | Accent, links, logo `iii` |
+| Blue | `#2565EB` | Accent, links, logo `iii` |
 | Coral | `#FF5C4D` | Highlight |
 | Yellow | `#FACC15` | Highlight |
 | Green | `#22C55E` | Success |
@@ -157,10 +205,10 @@ node make-hero.mjs    # hero.png (1280×440) + sticker.png (720×280, transparen
 
 ## Known limits
 
-- **Generated sub-pages.** `/` is the captured homepage; the other 592 pages (563 tool pages, 12 category hubs, `/all-tools/`, `/alternatives/`, `/guides/`, `/compare/…`, `/about/`, `/privacy/`, `/terms/`, `/favorites/`, `/recent/`, `/settings/`) are generated from `search-index.json` plus the captured tool configs, so every internal link navigates instead of dead-ending. Tool pages mount the same local engine workbenches used by the site (image, PDF, dev, data, text, media, design, files, business, calc, security); long-form SEO copy from the original sub-pages was not copied.
+- **Generated sub-pages.** `/` is the captured homepage; the other 592 pages (565 tool pages, 12 category hubs, `/all-tools/`, `/alternatives/`, `/guides/`, `/compare/…`, `/about/`, `/privacy/`, `/terms/`, `/favorites/`, `/recent/`, `/settings/`) are generated from `search-index.json` plus the captured tool configs, so every internal link navigates instead of dead-ending. Tool pages mount the same local engine workbenches used by the site (image, PDF, dev, data, text, media, design, files, business, calc, security); long-form SEO copy from the original sub-pages was not copied.
 - **Placeholder domain.** `remake/remake.json` and a few metadata strings use `garage-miii.example` — replace with the real domain when available.
 - **Swap checklist 7%.** 27 of 370 homepage content slots are swapped to Garage Miii; the rest of the captured homepage copy (long-form FAQ/comparison sections) remains as captured. The generated sub-pages are written fresh for Garage Miii.
-- **Numerical copy.** Tool counts in copy (563) match the captured catalogue, not a live count of whichever tools load.
+- **Numerical copy.** Tool counts in copy (565) match the captured catalogue, not a live count of whichever tools load.
 
 ## Remake score
 

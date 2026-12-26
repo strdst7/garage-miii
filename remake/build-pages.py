@@ -8,7 +8,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
 CONFIGS = json.load(open(ROOT / "remake" / "tool-configs.json"))
 TOOLS = json.load(open(SITE / "search-index.json"))
-BASE = (SITE / "index.html").read_text(encoding="utf8")
+BASE = (SITE / "home" / "index.html").read_text(encoding="utf8")
 
 BRAND = "Garage Miii"
 SITE_DESC = ("563 free local browser tools for PDFs, images, video, audio, design, "
@@ -29,8 +29,12 @@ CATS = [
     ("social", "Social media tools", "social media", "#FF5CA8", "Social images, resizes, headers and post formats.", "Open Social hub"),
     ("security", "Privacy & security", "security", "#46D4E6", "Password, hashing, JWT and encryption tools that stay on-device.", "Open Security hub"),
     ("media", "Media tools", "media", "#E35BFF", "Video, audio and GIF trimming, inspection and conversion.", "Open Media hub"),
+    ("wasm", "WASM Studios", "WASM", "#0EA5E9", "WebAssembly-powered image and PDF studios with native-speed codecs inside your browser.", "Open WASM Studios"),
 ]
 CAT_BY_SLUG = {c[0]: c for c in CATS}
+N_TOTAL = len(TOOLS)
+N_CATS = len(CATS)
+TOOL_CAT = {t["id"]: t.get("c") for t in TOOLS}
 
 ALT_PAGES = [
     ("ilovepdf-alternative", "Free Local iLovePDF Alternative",
@@ -65,7 +69,8 @@ def set_active(top, route):
     t = top.replace('class="jk-nav-link is-active"', 'class="jk-nav-link "')
     t = t.replace(f'class="jk-nav-link " href="{route}"', f'class="jk-nav-link is-active" href="{route}"', 1)
     if route.startswith("/tools/"):
-        cat = CONFIGS.get(route.split("/")[2], {}).get("category")
+        tid = route.split("/")[2]
+        cat = CONFIGS.get(tid, {}).get("category") or TOOL_CAT.get(tid)
         if cat:
             t = t.replace(f'class="jk-nav-link " href="/{cat}/"', f'class="jk-nav-link is-active" href="/{cat}/"', 1)
     return t
@@ -101,6 +106,7 @@ def page(route, title, desc, body, extra_js=None, ld=None):
     if extra_js:
         bottom = bottom.replace("</body>", extra_js + "</body>")
     out = top + body + bottom
+    out = out.replace("563", str(N_TOTAL)).replace("12 categories", f"{N_CATS} categories")
     # keep zero original-brand strings
     assert "".join(["jel", "ly"]) not in out.lower(), route
     path = SITE / route.strip("/") / "index.html" if route != "/" else SITE / "index.html"
@@ -242,6 +248,8 @@ by_id = {t["id"]: t for t in TOOLS}
 
 for t in TOOLS:
     tid = t["id"]
+    if tid.startswith("wasm-"):
+        continue  # hand-built WASM studio pages (site/tools/<id>/index.html)
     cfg = CONFIGS[tid]
     cat_slug = cfg.get("category") or t["c"]
     cinfo = CAT_BY_SLUG.get(cat_slug, CAT_BY_SLUG["utilities"])

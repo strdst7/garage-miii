@@ -7,3 +7,10 @@ remake/original/
 remake/score/*.png
 remake/rendered/
 remake/ship.json
+
+# Generated GitHub Pages copy (built in CI)
+docs/
+
+# Fetched from npm CDN at build time (remake/fetch-wasm-assets.mjs)
+site/wasm/pdfium/pdfium.wasm
+site/wasm/jsquash/avif/codec/enc/avif_enc.wasm

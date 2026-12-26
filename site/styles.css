@@ -524,3 +524,15 @@ html[data-locale='ko'] {
     display: none;
   }
 }
+
+/* ---------- desktop embed mode (?embed=1) ---------- */
+html.gm-embed .jk-sidebar,
+html.gm-embed .jk-topbar,
+html.gm-embed .jk-footer,
+html.gm-embed .skip-link,
+html.gm-embed .jk-cmd-overlay,
+html.gm-embed .jk-cmd { display: none !important; }
+html.gm-embed .jk-main-wrap { margin-left: 0 !important; }
+html.gm-embed body { padding-top: 0 !important; }
+html.gm-embed .jk-content { padding-top: 20px !important; max-width: none !important; }
+html.gm-embed .jk-shell { display: block !important; }
