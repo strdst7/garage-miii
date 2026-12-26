@@ -114,7 +114,10 @@
     el.dataset.app = app.id;
     el.style.setProperty("--tint", app.tint);
     el.innerHTML = `<span class="gm-dock-tip">${esc(app.name)}</span>${svg(app.icon)}`;
-    document.querySelector(".gm-dock-sep").before(el);
+    // pinned apps live before the divider, apps started from the grid join after it
+    const sep = document.querySelector(".gm-dock-sep");
+    if (app.dock) sep.before(el);
+    else document.querySelector(".gm-dock").append(el);
     return el;
   }
 
@@ -289,6 +292,9 @@
     refreshDock();
   });
   function refreshDock() {
+    // the trailing separator only makes sense once a running app sits after it
+    const sep = document.querySelector(".gm-dock-sep");
+    if (sep) sep.hidden = !sep.nextElementSibling;
     document.querySelectorAll(".gm-dock-app[data-app]").forEach((b) => {
       const entry = openWins.get(b.dataset.app);
       if (!entry) return;
