@@ -1,0 +1,12 @@
+{
+  "id": "pin-generator",
+  "name": "PIN Generator",
+  "desc": "Random numeric PINs",
+  "cat": "security",
+  "icon": {
+    "base": "shield",
+    "motif": "asterisk",
+    "anim": "spin"
+  },
+  "keywords": "pin pin code numeric code otp"
+}

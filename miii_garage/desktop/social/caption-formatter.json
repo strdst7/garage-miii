@@ -1,0 +1,13 @@
+{
+  "id": "caption-formatter",
+  "name": "Caption Formatter",
+  "desc": "Instagram-safe line breaks and tidy hashtags",
+  "cat": "social",
+  "icon": {
+    "base": "bubble",
+    "motif": "hash",
+    "anim": "pulse"
+  },
+  "keywords": "caption instagram caption line breaks spacing format caption",
+  "rank": 1
+}

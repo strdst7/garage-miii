@@ -1,0 +1,12 @@
+{
+  "id": "pdf-extract-odd-even",
+  "name": "Extract Odd or Even Pages",
+  "desc": "Split out odd or even pages (e.g. for duplex scans)",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "split",
+    "anim": "out"
+  },
+  "keywords": "odd pages even pages duplex every other page"
+}

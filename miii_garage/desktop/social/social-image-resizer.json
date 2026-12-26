@@ -1,0 +1,12 @@
+{
+  "id": "social-image-resizer",
+  "name": "Social Image Resizer",
+  "desc": "Fit a photo to any platform size with safe areas",
+  "cat": "social",
+  "icon": {
+    "base": "bubble",
+    "motif": "resize",
+    "anim": "out"
+  },
+  "keywords": "resize for instagram social resize crop for social aspect ratio social post"
+}

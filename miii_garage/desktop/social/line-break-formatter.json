@@ -1,0 +1,12 @@
+{
+  "id": "line-break-formatter",
+  "name": "Line Break Formatter",
+  "desc": "Keep blank lines in Instagram and LinkedIn posts",
+  "cat": "social",
+  "icon": {
+    "base": "bubble",
+    "motif": "hash",
+    "anim": "pulse"
+  },
+  "keywords": "line break instagram line break paragraph blank line spacing"
+}

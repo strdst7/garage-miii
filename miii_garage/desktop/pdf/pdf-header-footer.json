@@ -1,0 +1,12 @@
+{
+  "id": "pdf-header-footer",
+  "name": "PDF Header & Footer",
+  "desc": "Add file name, dates and page numbers to the top and bottom",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "hash",
+    "anim": "pulse"
+  },
+  "keywords": "header footer pdf header pdf footer running head"
+}

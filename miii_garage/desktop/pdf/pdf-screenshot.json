@@ -1,0 +1,12 @@
+{
+  "id": "pdf-screenshot",
+  "name": "PDF Screenshot",
+  "desc": "Capture a region of a page as a crisp PNG",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "device",
+    "anim": "bob"
+  },
+  "keywords": "screenshot capture snip region clip crop page"
+}

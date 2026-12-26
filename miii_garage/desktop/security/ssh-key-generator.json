@@ -1,0 +1,12 @@
+{
+  "id": "ssh-key-generator",
+  "name": "SSH Key Generator",
+  "desc": "id_ed25519 / id_rsa key pairs ready for ~/.ssh and GitHub",
+  "cat": "security",
+  "icon": {
+    "base": "shield",
+    "motif": "key",
+    "anim": "turn"
+  },
+  "keywords": "ssh key ssh-keygen id_rsa id_ed25519 authorized_keys github ssh key"
+}

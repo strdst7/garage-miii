@@ -1,0 +1,12 @@
+{
+  "id": "x-header-image",
+  "name": "X / Twitter Header (1500×500)",
+  "desc": "Profile header with avatar overlap guide",
+  "cat": "social",
+  "icon": {
+    "base": "bubble",
+    "motif": "image",
+    "anim": "pulse"
+  },
+  "keywords": "twitter header x header banner social post template"
+}

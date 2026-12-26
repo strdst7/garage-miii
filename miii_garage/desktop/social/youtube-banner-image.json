@@ -1,0 +1,12 @@
+{
+  "id": "youtube-banner-image",
+  "name": "YouTube Banner (2560×1440)",
+  "desc": "Channel art with the TV/desktop/mobile safe area",
+  "cat": "social",
+  "icon": {
+    "base": "bubble",
+    "motif": "image",
+    "anim": "pulse"
+  },
+  "keywords": "youtube banner channel art social post template size"
+}

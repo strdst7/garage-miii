@@ -1,0 +1,12 @@
+{
+  "id": "pdf-watermark",
+  "name": "Add Watermark",
+  "desc": "Stamp text diagonally across pages",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "watermark",
+    "anim": "drop"
+  },
+  "keywords": "watermark stamp confidential draft overlay"
+}

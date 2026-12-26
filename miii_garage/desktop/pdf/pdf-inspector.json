@@ -1,0 +1,12 @@
+{
+  "id": "pdf-inspector",
+  "name": "PDF Metadata",
+  "desc": "View and edit title, author and document info",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "info",
+    "anim": "pulse"
+  },
+  "keywords": "metadata properties title author producer info"
+}

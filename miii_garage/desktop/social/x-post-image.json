@@ -1,0 +1,12 @@
+{
+  "id": "x-post-image",
+  "name": "X / Twitter Post Image (1600×900)",
+  "desc": "In-feed images that don’t get cropped",
+  "cat": "social",
+  "icon": {
+    "base": "bubble",
+    "motif": "image",
+    "anim": "pulse"
+  },
+  "keywords": "twitter x tweet image social post template"
+}

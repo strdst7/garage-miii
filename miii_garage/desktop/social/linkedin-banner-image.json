@@ -1,0 +1,12 @@
+{
+  "id": "linkedin-banner-image",
+  "name": "LinkedIn Banner (1584×396)",
+  "desc": "Profile background banner",
+  "cat": "social",
+  "icon": {
+    "base": "bubble",
+    "motif": "image",
+    "anim": "pulse"
+  },
+  "keywords": "linkedin banner linkedin cover social post template size"
+}

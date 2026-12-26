@@ -1,0 +1,12 @@
+{
+  "id": "pptx-to-pdf",
+  "name": "PowerPoint to PDF",
+  "desc": "Convert PowerPoint slides (PPTX) to a PDF, one slide per page",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "ppt to pdf pptx to pdf powerpoint to pdf slides to pdf presentation to pdf convert ppt to pdf"
+}

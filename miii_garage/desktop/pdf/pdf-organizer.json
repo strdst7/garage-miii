@@ -1,0 +1,12 @@
+{
+  "id": "pdf-organizer",
+  "name": "Page Organizer",
+  "desc": "Visual page grid for any document",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "sort",
+    "anim": "bob"
+  },
+  "keywords": "organize page manager thumbnails arrange"
+}

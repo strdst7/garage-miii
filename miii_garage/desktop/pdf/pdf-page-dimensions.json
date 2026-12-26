@@ -1,0 +1,12 @@
+{
+  "id": "pdf-page-dimensions",
+  "name": "PDF Page Size & Orientation",
+  "desc": "Exact size, paper name, rotation and boxes for every page",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "resize",
+    "anim": "out"
+  },
+  "keywords": "page size dimensions orientation a4 or letter media box landscape"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "meta-tag-previewer",
+  "name": "Meta Tag & SERP / OG Previewer",
+  "desc": "Preview Google SERP snippets, X cards and Open Graph link previews with pixel width checks",
+  "cat": "social",
+  "icon": {
+    "base": "bubble",
+    "motif": "eye",
+    "anim": "blink"
+  },
+  "keywords": "meta tag preview google serp simulator og tag generator open graph preview twitter card preview title tag checker",
+  "rank": 1
+}

@@ -1,0 +1,12 @@
+{
+  "id": "pdf-editor",
+  "name": "PDF Editor",
+  "desc": "Add text, images and signatures, fill forms, organize pages and redact PDFs",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "pen",
+    "anim": "wiggle"
+  },
+  "keywords": "edit pdf pdf editor edit pdf text add text to pdf sign pdf fill pdf form"
+}

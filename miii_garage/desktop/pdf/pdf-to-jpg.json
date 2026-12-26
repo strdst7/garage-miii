@@ -1,0 +1,12 @@
+{
+  "id": "pdf-to-jpg",
+  "name": "PDF to JPG",
+  "desc": "Render pages as JPEG images",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "pdf to jpg pdf to jpeg convert pdf to image"
+}

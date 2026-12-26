@@ -1,0 +1,12 @@
+{
+  "id": "pdf-reorder",
+  "name": "Reorder Pages",
+  "desc": "Drag pages into a new order",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "sort",
+    "anim": "bob"
+  },
+  "keywords": "reorder rearrange sort pages move pages"
+}

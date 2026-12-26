@@ -1,0 +1,12 @@
+{
+  "id": "instagram-story-image",
+  "name": "Instagram Story (1080×1920)",
+  "desc": "Stories and Reels covers with safe areas",
+  "cat": "social",
+  "icon": {
+    "base": "bubble",
+    "motif": "image",
+    "anim": "pulse"
+  },
+  "keywords": "instagram story reels story 9:16 social post"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "pdf-page-numbers",
+  "name": "Add Page Numbers",
+  "desc": "Number pages with your choice of format and position",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "hash",
+    "anim": "pulse"
+  },
+  "keywords": "page numbers numbering pagination footer bates"
+}

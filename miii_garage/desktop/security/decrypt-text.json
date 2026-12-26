@@ -1,0 +1,12 @@
+{
+  "id": "decrypt-text",
+  "name": "Decrypt Text",
+  "desc": "Read a message encrypted with Encrypt Text",
+  "cat": "security",
+  "icon": {
+    "base": "shield",
+    "motif": "lock",
+    "anim": "turn"
+  },
+  "keywords": "decrypt text decrypt message secret message"
+}

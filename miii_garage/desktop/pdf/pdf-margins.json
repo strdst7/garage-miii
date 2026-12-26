@@ -1,0 +1,12 @@
+{
+  "id": "pdf-margins",
+  "name": "Add Margins to PDF",
+  "desc": "Add white space around pages for binding or notes",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "crop",
+    "anim": "crop"
+  },
+  "keywords": "add margins pdf margin binding margin white border padding pdf gutter"
+}

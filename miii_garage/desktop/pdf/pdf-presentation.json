@@ -1,0 +1,12 @@
+{
+  "id": "pdf-presentation",
+  "name": "PDF Presentation Mode",
+  "desc": "Full-screen slides with keyboard navigation",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "play",
+    "anim": "pulse"
+  },
+  "keywords": "present slides presentation fullscreen slideshow kiosk"
+}

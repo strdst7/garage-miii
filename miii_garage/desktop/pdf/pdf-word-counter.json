@@ -1,0 +1,12 @@
+{
+  "id": "pdf-word-counter",
+  "name": "PDF Word Counter",
+  "desc": "Words, characters, reading time and per-page counts",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "hash",
+    "anim": "pulse"
+  },
+  "keywords": "pdf word count count words pdf reading time character count"
+}

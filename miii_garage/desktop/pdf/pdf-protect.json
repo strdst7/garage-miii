@@ -1,0 +1,12 @@
+{
+  "id": "pdf-protect",
+  "name": "Protect PDF",
+  "desc": "Encrypt a PDF with a password (AES-256)",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "lock",
+    "anim": "turn"
+  },
+  "keywords": "protect pdf password protect pdf encrypt pdf lock pdf secure pdf aes pdf"
+}

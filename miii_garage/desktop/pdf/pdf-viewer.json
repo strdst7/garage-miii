@@ -1,0 +1,12 @@
+{
+  "id": "pdf-viewer",
+  "name": "PDF Viewer",
+  "desc": "Fast, private PDF reading with zoom and search",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "eye",
+    "anim": "blink"
+  },
+  "keywords": "view read open pdf reader viewer search"
+}

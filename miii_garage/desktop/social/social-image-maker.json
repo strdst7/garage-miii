@@ -1,0 +1,13 @@
+{
+  "id": "social-image-maker",
+  "name": "Social Image Maker",
+  "desc": "Post images for every platform, photo, background, headline",
+  "cat": "social",
+  "icon": {
+    "base": "bubble",
+    "motif": "image",
+    "anim": "pulse"
+  },
+  "keywords": "social image post image graphic banner canva social",
+  "rank": 1
+}

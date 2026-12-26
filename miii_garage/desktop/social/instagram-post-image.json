@@ -1,0 +1,12 @@
+{
+  "id": "instagram-post-image",
+  "name": "Instagram Post (1080×1080)",
+  "desc": "Square posts",
+  "cat": "social",
+  "icon": {
+    "base": "bubble",
+    "motif": "image",
+    "anim": "pulse"
+  },
+  "keywords": "instagram ig square post social post template"
+}

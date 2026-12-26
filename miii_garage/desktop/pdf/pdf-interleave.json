@@ -1,0 +1,12 @@
+{
+  "id": "pdf-interleave",
+  "name": "Merge Front & Back Scans",
+  "desc": "Interleave two PDFs: front 1, back 1, front 2…",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "merge",
+    "anim": "in"
+  },
+  "keywords": "interleave alternate duplex scan front and back collate mix pages"
+}

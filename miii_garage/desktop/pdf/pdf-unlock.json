@@ -1,0 +1,12 @@
+{
+  "id": "pdf-unlock",
+  "name": "Unlock PDF",
+  "desc": "Remove a PDF’s password or printing/copying restrictions",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "unlock",
+    "anim": "turn"
+  },
+  "keywords": "unlock pdf remove pdf password decrypt pdf pdf password remover unprotect pdf remove restrictions"
+}

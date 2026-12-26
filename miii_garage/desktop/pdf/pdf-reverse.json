@@ -1,0 +1,12 @@
+{
+  "id": "pdf-reverse",
+  "name": "Reverse Pages",
+  "desc": "Flip the page order",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "undo",
+    "anim": "swap"
+  },
+  "keywords": "reverse backwards invert order"
+}

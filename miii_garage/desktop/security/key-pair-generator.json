@@ -1,0 +1,12 @@
+{
+  "id": "key-pair-generator",
+  "name": "Key Pair Generator",
+  "desc": "Ed25519, RSA and ECDSA keys as OpenSSH, PEM and JWK",
+  "cat": "security",
+  "icon": {
+    "base": "shield",
+    "motif": "key",
+    "anim": "turn"
+  },
+  "keywords": "key pair public key private key pem jwk ecdsa"
+}

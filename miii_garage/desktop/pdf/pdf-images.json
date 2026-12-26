@@ -1,0 +1,12 @@
+{
+  "id": "pdf-images",
+  "name": "Extract PDF Images",
+  "desc": "Save the images embedded inside a PDF",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "image",
+    "anim": "pulse"
+  },
+  "keywords": "extract images save images embedded photos from pdf jpg"
+}

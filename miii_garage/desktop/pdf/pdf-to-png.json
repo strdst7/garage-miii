@@ -1,0 +1,12 @@
+{
+  "id": "pdf-to-png",
+  "name": "PDF to PNG",
+  "desc": "Render pages as lossless PNG images",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "pdf to png convert pdf"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "random-string",
+  "name": "Random String Generator",
+  "desc": "Random strings from any character set",
+  "cat": "security",
+  "icon": {
+    "base": "shield",
+    "motif": "dots",
+    "anim": "fade"
+  },
+  "keywords": "random string token characters alphanumeric generator"
+}

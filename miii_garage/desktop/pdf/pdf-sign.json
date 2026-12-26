@@ -1,0 +1,12 @@
+{
+  "id": "pdf-sign",
+  "name": "Sign PDF",
+  "desc": "Draw or type a signature and place it",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "pen",
+    "anim": "wiggle"
+  },
+  "keywords": "sign signature e-sign initials fill"
+}

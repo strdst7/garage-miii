@@ -1,0 +1,12 @@
+{
+  "id": "pdf-page-counter",
+  "name": "PDF Page Counter",
+  "desc": "How many pages: plus paper sizes and orientation",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "hash",
+    "anim": "pulse"
+  },
+  "keywords": "page count how many pages count pages"
+}

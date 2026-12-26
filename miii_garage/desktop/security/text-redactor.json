@@ -1,0 +1,13 @@
+{
+  "id": "text-redactor",
+  "name": "Text Redactor",
+  "desc": "Black out emails, phone numbers, cards and names",
+  "cat": "security",
+  "icon": {
+    "base": "shield",
+    "motif": "blur",
+    "anim": "fade"
+  },
+  "keywords": "redact anonymize pii censor mask black out",
+  "rank": 1
+}

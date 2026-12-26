@@ -1,0 +1,12 @@
+{
+  "id": "pdf-redact",
+  "name": "Redact PDF (secure)",
+  "desc": "Black out text so it’s truly removed, search or draw, then flatten",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "blur",
+    "anim": "fade"
+  },
+  "keywords": "redact pdf black out censor remove sensitive secure redaction privacy"
+}

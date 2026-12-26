@@ -1,0 +1,12 @@
+{
+  "id": "pdf-to-images",
+  "name": "PDF to Images",
+  "desc": "Render pages to PNG or JPEG at any DPI",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "pdf to png pdf to jpg render rasterize convert export pages"
+}

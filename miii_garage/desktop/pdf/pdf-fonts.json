@@ -1,0 +1,12 @@
+{
+  "id": "pdf-fonts",
+  "name": "PDF Font Inspector",
+  "desc": "Which fonts are used, embedded or substituted",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "info",
+    "anim": "pulse"
+  },
+  "keywords": "pdf fonts embedded fonts font list missing fonts"
+}

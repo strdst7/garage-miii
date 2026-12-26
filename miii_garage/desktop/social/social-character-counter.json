@@ -1,0 +1,13 @@
+{
+  "id": "social-character-counter",
+  "name": "Social Character Counter",
+  "desc": "Live limits for X, Instagram, LinkedIn, TikTok, YouTube, SEO and SMS",
+  "cat": "social",
+  "icon": {
+    "base": "bubble",
+    "motif": "hash",
+    "anim": "pulse"
+  },
+  "keywords": "character counter character limit tweet length 280 caption length meta description length",
+  "rank": 1
+}

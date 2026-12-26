@@ -1,0 +1,12 @@
+{
+  "id": "encrypt-file",
+  "name": "Encrypt File",
+  "desc": "Lock any file with a password (AES-256-GCM)",
+  "cat": "security",
+  "icon": {
+    "base": "shield",
+    "motif": "lock",
+    "anim": "turn"
+  },
+  "keywords": "encrypt file password protect file aes aes-256 secure file lock file"
+}

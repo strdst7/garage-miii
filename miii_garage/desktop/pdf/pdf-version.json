@@ -1,0 +1,12 @@
+{
+  "id": "pdf-version",
+  "name": "PDF Version Checker",
+  "desc": "PDF version, encryption, tagging and fast web view",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "info",
+    "anim": "pulse"
+  },
+  "keywords": "pdf version pdf/a encrypted tagged pdf linearized"
+}

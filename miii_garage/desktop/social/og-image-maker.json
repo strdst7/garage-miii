@@ -1,0 +1,12 @@
+{
+  "id": "og-image-maker",
+  "name": "Open Graph Image (1200×630)",
+  "desc": "Link-preview images for websites and blogs",
+  "cat": "social",
+  "icon": {
+    "base": "bubble",
+    "motif": "image",
+    "anim": "pulse"
+  },
+  "keywords": "og image open graph link preview meta image social card social"
+}

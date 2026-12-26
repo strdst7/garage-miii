@@ -1,0 +1,13 @@
+{
+  "id": "pdf-studio",
+  "name": "PDF Studio",
+  "desc": "Organize, annotate, sign and watermark, all in one workspace",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "sliders",
+    "anim": "peek"
+  },
+  "keywords": "pdf editor pages reorder rotate delete",
+  "rank": 1
+}

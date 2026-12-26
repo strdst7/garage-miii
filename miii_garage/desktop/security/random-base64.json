@@ -1,0 +1,12 @@
+{
+  "id": "random-base64",
+  "name": "Random Base64 / Key Generator",
+  "desc": "Secure random bytes as hex, Base64 and Base64URL",
+  "cat": "security",
+  "icon": {
+    "base": "shield",
+    "motif": "dots",
+    "anim": "fade"
+  },
+  "keywords": "random base64 base64 key api key session key random bytes"
+}

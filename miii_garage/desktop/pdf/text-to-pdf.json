@@ -1,0 +1,12 @@
+{
+  "id": "text-to-pdf",
+  "name": "Text to PDF",
+  "desc": "Turn plain text into a clean, paginated PDF",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "text to pdf txt to pdf notes to pdf convert text"
+}

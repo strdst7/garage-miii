@@ -1,0 +1,12 @@
+{
+  "id": "pdf-structure",
+  "name": "PDF Structure Inspector",
+  "desc": "Version, pages, fonts, attachments, color spaces and annotations",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "info",
+    "anim": "pulse"
+  },
+  "keywords": "pdf structure pdf info inspect pdf pdf details"
+}

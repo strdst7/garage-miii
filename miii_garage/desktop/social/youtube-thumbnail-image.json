@@ -1,0 +1,12 @@
+{
+  "id": "youtube-thumbnail-image",
+  "name": "YouTube Thumbnail (1280×720)",
+  "desc": "Bold thumbnails with big readable text",
+  "cat": "social",
+  "icon": {
+    "base": "bubble",
+    "motif": "image",
+    "anim": "pulse"
+  },
+  "keywords": "youtube thumbnail thumbnail yt social post template"
+}

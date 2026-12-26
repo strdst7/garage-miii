@@ -1,0 +1,12 @@
+{
+  "id": "bubble-text",
+  "name": "Bubble Text",
+  "desc": "Ⓒⓘⓡⓒⓛⓔⓓ and squared letters",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "text",
+    "anim": "pulse"
+  },
+  "keywords": "bubble text circle letters bubble letters squared text"
+}

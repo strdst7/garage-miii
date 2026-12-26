@@ -1,0 +1,12 @@
+{
+  "id": "totp-generator",
+  "name": "2FA Code Generator (TOTP)",
+  "desc": "Live authenticator codes from a secret or otpauth:// link, plus setup QR codes",
+  "cat": "security",
+  "icon": {
+    "base": "shield",
+    "motif": "clock",
+    "anim": "tick"
+  },
+  "keywords": "2fa totp authenticator one-time password otp google authenticator"
+}

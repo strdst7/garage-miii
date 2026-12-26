@@ -1,0 +1,12 @@
+{
+  "id": "pdf-n-up",
+  "name": "N-up PDF (Pages per Sheet)",
+  "desc": "Put 2, 4, 6, 9 or 16 pages on each sheet to save paper",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "grid",
+    "anim": "fade"
+  },
+  "keywords": "n-up 2 up 4 up pages per sheet multiple pages per page handout"
+}

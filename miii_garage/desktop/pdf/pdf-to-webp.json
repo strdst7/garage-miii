@@ -1,0 +1,12 @@
+{
+  "id": "pdf-to-webp",
+  "name": "PDF to WebP",
+  "desc": "Render pages as WebP images (where the browser supports it)",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "pdf to webp webp"
+}

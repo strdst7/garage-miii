@@ -1,0 +1,12 @@
+{
+  "id": "linkedin-post-image",
+  "name": "LinkedIn Post (1200×627)",
+  "desc": "Feed images and article covers",
+  "cat": "social",
+  "icon": {
+    "base": "bubble",
+    "motif": "image",
+    "anim": "pulse"
+  },
+  "keywords": "linkedin linkedin post social post template size"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "random-hex",
+  "name": "Random Hex Generator",
+  "desc": "Secure random hexadecimal strings",
+  "cat": "security",
+  "icon": {
+    "base": "shield",
+    "motif": "dots",
+    "anim": "fade"
+  },
+  "keywords": "random hex hex string token nonce"
+}

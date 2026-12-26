@@ -1,0 +1,12 @@
+{
+  "id": "rsa-key-generator",
+  "name": "RSA Key Generator",
+  "desc": "2048–4096-bit RSA keys in PEM (SPKI / PKCS#8)",
+  "cat": "security",
+  "icon": {
+    "base": "shield",
+    "motif": "key",
+    "anim": "turn"
+  },
+  "keywords": "rsa key rsa 2048 rsa 4096 pem key openssl genrsa pkcs8"
+}

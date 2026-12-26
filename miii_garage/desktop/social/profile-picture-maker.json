@@ -1,0 +1,12 @@
+{
+  "id": "profile-picture-maker",
+  "name": "Profile Picture Maker",
+  "desc": "Square or round avatars from any photo",
+  "cat": "social",
+  "icon": {
+    "base": "bubble",
+    "motif": "image",
+    "anim": "pulse"
+  },
+  "keywords": "profile picture avatar pfp round circle crop social"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "pdf-flatten",
+  "name": "Flatten PDF Form",
+  "desc": "Turn filled-in form fields into fixed page content",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "layers",
+    "anim": "bob"
+  },
+  "keywords": "flatten flatten form acroform fillable lock form"
+}

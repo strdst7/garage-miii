@@ -1,0 +1,12 @@
+{
+  "id": "pdf-resize",
+  "name": "Resize PDF Pages",
+  "desc": "Scale pages to A4, Letter, A3, A5 or Legal",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "resize",
+    "anim": "out"
+  },
+  "keywords": "resize pdf a4 to letter letter to a4 change page size scale pdf paper size"
+}

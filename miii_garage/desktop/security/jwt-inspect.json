@@ -1,0 +1,12 @@
+{
+  "id": "jwt-inspect",
+  "name": "Token Inspector",
+  "desc": "Check a JWT’s claims and expiry before using it",
+  "cat": "security",
+  "icon": {
+    "base": "shield",
+    "motif": "search",
+    "anim": "peek"
+  },
+  "keywords": "token expiry claims inspect jwt oauth"
+}

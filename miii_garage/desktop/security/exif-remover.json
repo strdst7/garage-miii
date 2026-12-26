@@ -1,0 +1,12 @@
+{
+  "id": "exif-remover",
+  "name": "EXIF Remover",
+  "desc": "Remove location and camera data from photos",
+  "cat": "security",
+  "icon": {
+    "base": "shield",
+    "motif": "info",
+    "anim": "pulse"
+  },
+  "keywords": "exif remover remove gps strip location privacy anonymize photo"
+}

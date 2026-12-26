@@ -1,0 +1,12 @@
+{
+  "id": "pdf-extract",
+  "name": "Extract Pages",
+  "desc": "Pick pages and save them as a new PDF",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "split",
+    "anim": "out"
+  },
+  "keywords": "extract pick pages save pages select pages page extractor"
+}

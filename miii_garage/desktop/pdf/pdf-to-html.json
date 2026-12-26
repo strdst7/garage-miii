@@ -1,0 +1,12 @@
+{
+  "id": "pdf-to-html",
+  "name": "PDF to HTML",
+  "desc": "Convert the text layer into simple semantic HTML",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "pdf to html convert pdf pdf to web"
+}

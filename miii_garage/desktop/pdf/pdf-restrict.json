@@ -1,0 +1,12 @@
+{
+  "id": "pdf-restrict",
+  "name": "Restrict PDF Permissions",
+  "desc": "Block copying, editing or printing without an open password",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "lock",
+    "anim": "turn"
+  },
+  "keywords": "pdf permissions disable copy pdf prevent printing no edit pdf owner password restrict pdf"
+}

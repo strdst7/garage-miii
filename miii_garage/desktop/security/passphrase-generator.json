@@ -1,0 +1,12 @@
+{
+  "id": "passphrase-generator",
+  "name": "Passphrase Generator",
+  "desc": "Memorable multi-word passphrases",
+  "cat": "security",
+  "icon": {
+    "base": "shield",
+    "motif": "asterisk",
+    "anim": "spin"
+  },
+  "keywords": "passphrase diceware words memorable password xkcd"
+}

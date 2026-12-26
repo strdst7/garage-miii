@@ -1,0 +1,12 @@
+{
+  "id": "pdf-remove-metadata",
+  "name": "Remove PDF Metadata",
+  "desc": "Strip author, software and XMP metadata",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "info",
+    "anim": "pulse"
+  },
+  "keywords": "remove metadata strip anonymize privacy clean pdf"
+}

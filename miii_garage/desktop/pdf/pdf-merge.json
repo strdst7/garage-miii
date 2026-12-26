@@ -1,0 +1,13 @@
+{
+  "id": "pdf-merge",
+  "name": "Merge PDF",
+  "desc": "Combine multiple PDFs in any order",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "merge",
+    "anim": "in"
+  },
+  "keywords": "merge combine join append pdf",
+  "rank": 1
+}

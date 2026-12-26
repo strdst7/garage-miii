@@ -1,0 +1,12 @@
+{
+  "id": "pdf-duplicate",
+  "name": "Duplicate Pages",
+  "desc": "Copy pages within a document",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "copy",
+    "anim": "bob"
+  },
+  "keywords": "duplicate copy pages repeat"
+}

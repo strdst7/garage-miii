@@ -1,0 +1,12 @@
+{
+  "id": "pdf-rotate",
+  "name": "Rotate Pages",
+  "desc": "Turn individual pages or all of them",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "rotate",
+    "anim": "spin"
+  },
+  "keywords": "rotate pdf turn pages landscape upside down"
+}

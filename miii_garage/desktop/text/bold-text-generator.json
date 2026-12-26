@@ -1,0 +1,12 @@
+{
+  "id": "bold-text-generator",
+  "name": "Bold Text Generator",
+  "desc": "𝐁𝐨𝐥𝐝 Unicode text for posts and bios",
+  "cat": "text",
+  "icon": {
+    "base": "page",
+    "motif": "text",
+    "anim": "pulse"
+  },
+  "keywords": "bold text bold font bold letters bold unicode"
+}

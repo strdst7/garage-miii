@@ -1,0 +1,12 @@
+{
+  "id": "hashtag-formatter",
+  "name": "Hashtag Formatter",
+  "desc": "Turn words into clean, unique #CamelCase hashtags",
+  "cat": "social",
+  "icon": {
+    "base": "bubble",
+    "motif": "hash",
+    "anim": "pulse"
+  },
+  "keywords": "hashtag hashtags hashtag generator format hashtags #"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "thread-splitter",
+  "name": "Thread Splitter",
+  "desc": "Split long text into numbered posts for X, Threads, Bluesky or Mastodon",
+  "cat": "social",
+  "icon": {
+    "base": "bubble",
+    "motif": "hash",
+    "anim": "pulse"
+  },
+  "keywords": "thread maker tweet splitter thread splitter tweetstorm split text into tweets threads"
+}

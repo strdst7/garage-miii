@@ -1,0 +1,12 @@
+{
+  "id": "file-hash",
+  "name": "File Hash / Checksum",
+  "desc": "SHA-256, SHA-384, SHA-512 and SHA-1 of any file, verify downloads",
+  "cat": "security",
+  "icon": {
+    "base": "shield",
+    "motif": "hash",
+    "anim": "pulse"
+  },
+  "keywords": "checksum file hash sha256 file verify download sha256sum integrity"
+}

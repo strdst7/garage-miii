@@ -1,0 +1,12 @@
+{
+  "id": "encrypt-text",
+  "name": "Encrypt Text",
+  "desc": "Turn a message into password-protected Base64",
+  "cat": "security",
+  "icon": {
+    "base": "shield",
+    "motif": "lock",
+    "anim": "turn"
+  },
+  "keywords": "encrypt text secret message encrypt message password text cipher"
+}

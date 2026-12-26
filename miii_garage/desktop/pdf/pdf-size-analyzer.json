@@ -1,0 +1,12 @@
+{
+  "id": "pdf-size-analyzer",
+  "name": "PDF Size Analyzer",
+  "desc": "See what makes a PDF large: images, fonts, pages",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "info",
+    "anim": "pulse"
+  },
+  "keywords": "size analyze why is my pdf large images fonts breakdown"
+}

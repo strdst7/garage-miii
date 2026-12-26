@@ -1,0 +1,12 @@
+{
+  "id": "pdf-split",
+  "name": "Split PDF",
+  "desc": "Split by ranges, every page or every N pages",
+  "cat": "pdf",
+  "icon": {
+    "base": "page",
+    "motif": "split",
+    "anim": "out"
+  },
+  "keywords": "split separate pages range divide burst"
+}

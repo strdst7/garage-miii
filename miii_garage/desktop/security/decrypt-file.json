@@ -1,0 +1,12 @@
+{
+  "id": "decrypt-file",
+  "name": "Decrypt File",
+  "desc": "Open a .enc file encrypted with Encrypt File",
+  "cat": "security",
+  "icon": {
+    "base": "shield",
+    "motif": "lock",
+    "anim": "turn"
+  },
+  "keywords": "decrypt file open enc file unlock file decryption"
+}

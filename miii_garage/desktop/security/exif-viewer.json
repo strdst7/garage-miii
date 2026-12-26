@@ -1,0 +1,12 @@
+{
+  "id": "exif-viewer",
+  "name": "EXIF Viewer",
+  "desc": "See exactly what your photos reveal",
+  "cat": "security",
+  "icon": {
+    "base": "shield",
+    "motif": "info",
+    "anim": "pulse"
+  },
+  "keywords": "exif viewer gps camera location photo metadata"
+}
