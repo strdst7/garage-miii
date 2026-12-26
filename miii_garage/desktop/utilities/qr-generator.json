@@ -1,0 +1,13 @@
+{
+  "id": "qr-generator",
+  "name": "QR Code Generator",
+  "desc": "Links, text, Wi-Fi, contacts and more, PNG or SVG",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "qr",
+    "anim": "fade"
+  },
+  "keywords": "qr qr code generator link url wifi",
+  "rank": 1
+}

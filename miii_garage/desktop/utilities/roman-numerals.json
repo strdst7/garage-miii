@@ -1,0 +1,12 @@
+{
+  "id": "roman-numerals",
+  "name": "Roman Numeral Converter",
+  "desc": "Numbers to Roman numerals and back (1–3999)",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "roman numerals roman numeral converter mmxxiv number to roman"
+}

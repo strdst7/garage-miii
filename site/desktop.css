@@ -497,3 +497,48 @@ html[data-theme="dark"] .gm-file-glyph[data-kind="text"] { color: #f0b429; }
   .gm-icon-glyph, .gm-icon-glyph *, .gm-icon-glyph svg, .gm-icon-glyph svg *, .gm-icon-glyph .gm-fx, .gm-icon-glyph .gm-fx::before, .gm-icon-glyph .gm-fx::after { animation: none !important; }
   .gm-dock-app, .gm-dock-tip { transition: none; }
 }
+
+/* ---------------------------------------------------------------- explorer windows
+   A category hub opens a File-Explorer style window: a grid of animated tool icons
+   on the left, the selected item's details on the right. Data comes from
+   miii_garage/desktop/<cat>/<id>.json via /gm-explorer.json. */
+.gm-ex { display: flex; flex-direction: column; height: 100%; background: var(--os-window); color: var(--os-ink); }
+.gm-ex-bar { display: flex; align-items: center; gap: 12px; padding: 9px 12px; border-bottom: 1px solid var(--os-line); flex: 0 0 auto; }
+.gm-ex-crumb { display: flex; align-items: center; gap: 6px; min-width: 0; font: 500 11.5px/1.2 "JetBrains Mono", ui-monospace, monospace; color: var(--os-ink-soft); }
+.gm-ex-crumb i { opacity: .45; font-style: normal; }
+.gm-ex-crumb b { color: var(--os-ink); font-weight: 700; }
+.gm-ex-find { margin-left: auto; display: flex; align-items: center; gap: 6px; padding: 5px 10px; border: 1px solid var(--os-line); border-radius: 999px; background: color-mix(in srgb, var(--os-ink) 4%, transparent); flex: 0 1 240px; }
+.gm-ex-find svg { width: 14px; height: 14px; flex: none; color: var(--os-ink-soft); }
+.gm-ex-find input { border: 0; background: none; outline: none; color: var(--os-ink); font: 600 12.5px/1.2 "Plus Jakarta Sans", system-ui, sans-serif; width: 100%; }
+.gm-ex-main { flex: 1 1 auto; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) 268px; }
+.gm-ex-grid { overflow: auto; padding: 14px 12px 18px; display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 4px 6px; align-content: start; }
+.gm-ex-item { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 6px 8px; border: 1px solid transparent; border-radius: 12px; background: none; cursor: default; color: var(--os-ink); font: 600 12px/1.25 "Plus Jakarta Sans", system-ui, sans-serif; text-align: center; }
+.gm-ex-item:hover { background: color-mix(in srgb, var(--os-ink) 6%, transparent); }
+.gm-ex-item.is-sel { background: color-mix(in srgb, var(--os-accent) 16%, transparent); border-color: color-mix(in srgb, var(--os-accent) 55%, transparent); }
+.gm-ex-item .gm-ex-ico { width: 60px; height: 60px; pointer-events: none; }
+.gm-ex-name { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.gm-ex-side { border-left: 1px solid var(--os-line); padding: 16px 16px 20px; overflow: auto; display: flex; flex-direction: column; gap: 10px; background: color-mix(in srgb, var(--os-ink) 3%, transparent); }
+.gm-ex-prev { display: grid; place-items: center; width: 92px; height: 92px; margin: 0 auto 2px; border-radius: 18px; background: color-mix(in srgb, var(--os-ink) 5%, transparent); }
+.gm-ex-prev .gm-ti { width: 56px; height: 56px; }
+.gm-ex-side h3 { margin: 0; font: 800 16px/1.25 "Plus Jakarta Sans", system-ui, sans-serif; }
+.gm-ex-desc { margin: 0; font: 500 13px/1.5 "Plus Jakarta Sans", system-ui, sans-serif; color: var(--os-ink-soft); }
+.gm-ex-actions { display: flex; gap: 8px; margin-top: 2px; }
+.gm-ex-open, .gm-ex-ghost { flex: 1 1 auto; border: 1px solid var(--os-accent); border-radius: 999px; padding: 7px 12px; font: 700 12.5px/1.2 "Plus Jakarta Sans", system-ui, sans-serif; cursor: pointer; }
+.gm-ex-open { background: var(--os-accent); color: #fff; }
+.gm-ex-ghost { background: none; color: var(--os-ink); border-color: var(--os-line); }
+.gm-ex-ghost:hover { border-color: var(--os-accent); }
+.gm-ex-meta { margin: 6px 0 0; display: flex; flex-direction: column; gap: 7px; }
+.gm-ex-meta > div { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 8px; align-items: baseline; }
+.gm-ex-meta dt { font: 600 11px/1.3 "Plus Jakarta Sans", system-ui, sans-serif; color: var(--os-ink-soft); }
+.gm-ex-meta dd { margin: 0; font: 500 11.5px/1.35 "JetBrains Mono", ui-monospace, monospace; color: var(--os-ink); overflow-wrap: anywhere; }
+.gm-ex-empty { display: grid; place-items: center; height: 100%; text-align: center; color: var(--os-ink-soft); font: 500 13px/1.5 "Plus Jakarta Sans", system-ui, sans-serif; }
+.gm-ex-status { display: flex; gap: 14px; padding: 7px 12px; border-top: 1px solid var(--os-line); font: 500 11.5px/1.2 "Plus Jakarta Sans", system-ui, sans-serif; color: var(--os-ink-soft); flex: 0 0 auto; }
+.gm-ex-status [data-ex-sel] { margin-left: 0; }
+@media (max-width: 820px) {
+  .gm-ex-main { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) auto; }
+  .gm-ex-side { border-left: 0; border-top: 1px solid var(--os-line); max-height: 44%; }
+  .gm-ex-prev { width: 64px; height: 64px; }
+  .gm-ex-prev .gm-ti { width: 40px; height: 40px; }
+  .gm-ex-grid { grid-template-columns: repeat(auto-fill, minmax(88px, 1fr)); }
+  .gm-ex-item .gm-ex-ico { width: 50px; height: 50px; }
+}

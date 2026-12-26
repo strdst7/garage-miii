@@ -1,0 +1,12 @@
+{
+  "id": "pomodoro-timer",
+  "name": "Pomodoro Timer",
+  "desc": "Focus and break rounds (25/5/15) with sound",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "clock",
+    "anim": "tick"
+  },
+  "keywords": "pomodoro focus timer productivity work timer study timer tomato"
+}

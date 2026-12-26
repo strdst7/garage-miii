@@ -1,0 +1,12 @@
+{
+  "id": "scientific-calculator",
+  "name": "Scientific Calculator",
+  "desc": "Trigonometry, logs, powers, factorials and history",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "calc",
+    "anim": "pulse"
+  },
+  "keywords": "calculator scientific sin cos tan log"
+}

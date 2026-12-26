@@ -1,0 +1,12 @@
+{
+  "id": "gcd-lcm",
+  "name": "GCD & LCM Calculator",
+  "desc": "Greatest common divisor and least common multiple",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "calc",
+    "anim": "pulse"
+  },
+  "keywords": "gcd lcm hcf greatest common divisor least common multiple"
+}

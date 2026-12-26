@@ -1,0 +1,12 @@
+{
+  "id": "number-to-words",
+  "name": "Number to Words",
+  "desc": "Write any number out in English words",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "text",
+    "anim": "pulse"
+  },
+  "keywords": "number to words spell number numbers in words write number ordinal"
+}

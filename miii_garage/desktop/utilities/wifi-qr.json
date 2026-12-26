@@ -1,0 +1,12 @@
+{
+  "id": "wifi-qr",
+  "name": "Wi-Fi QR Code",
+  "desc": "Let guests join your Wi-Fi by scanning",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "qr",
+    "anim": "fade"
+  },
+  "keywords": "wifi qr wi-fi network password guest"
+}

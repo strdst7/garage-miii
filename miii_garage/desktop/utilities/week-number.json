@@ -1,0 +1,12 @@
+{
+  "id": "week-number",
+  "name": "Week Number",
+  "desc": "ISO week number, day of year and week date ranges",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "clock",
+    "anim": "tick"
+  },
+  "keywords": "week number iso week what week is it calendar week kw"
+}

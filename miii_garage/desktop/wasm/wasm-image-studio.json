@@ -1,0 +1,13 @@
+{
+  "id": "wasm-image-studio",
+  "name": "Image Converter",
+  "desc": "Compress and convert images to WebP, AVIF, JPEG or PNG with WebAssembly codecs (mozjpeg, libwebp, libavif)",
+  "cat": "wasm",
+  "icon": {
+    "base": "chip",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "wasm webassembly compress convert image webp avif jpeg png mozjpeg libwebp libavif squoosh batch resize wasm webassembly",
+  "rank": 1
+}

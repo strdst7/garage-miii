@@ -1,0 +1,12 @@
+{
+  "id": "number-base-converter",
+  "name": "Number Base Converter",
+  "desc": "Binary, octal, decimal, hex and any base 2–36, any size",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "base converter binary to decimal decimal to hex hex to decimal radix two's complement"
+}

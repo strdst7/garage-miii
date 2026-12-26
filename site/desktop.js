@@ -54,19 +54,19 @@
 
   /* ---------------- app registry ---------------- */
   const APPS = [
-    { id: "wasm-image-studio", name: "Image Converter", tag: "WASM", icon: "image", tint: "#4D6FFF", anim: "ink", route: "/tools/wasm-image-studio/", dock: true },
-    { id: "wasm-pdf-studio", name: "PDF Converter", tag: "WASM", icon: "pdf", tint: "#FF6B5E", anim: "split", art: "split", route: "/tools/wasm-pdf-studio/", dock: true },
+    { id: "wasm-image-studio", name: "Image Converter", tag: "WASM", icon: "image", tint: "#4D6FFF", anim: "ink", route: "/tools/wasm-image-studio/", dock: true, cat: "images", pin: "wasm-image-studio" },
+    { id: "wasm-pdf-studio", name: "PDF Converter", tag: "WASM", icon: "pdf", tint: "#FF6B5E", anim: "split", art: "split", route: "/tools/wasm-pdf-studio/", dock: true, cat: "pdf", pin: "wasm-pdf-studio" },
     { id: "my-files", name: "My Files", tag: "", icon: "files", tint: "#1E9E6A", anim: "folder", art: "folder", custom: "files" },
-    { id: "media", name: "Video & Audio", tag: "", icon: "media", tint: "#E35BFF", anim: "wave", art: "wave", route: "/media/", dock: true },
-    { id: "text", name: "Text Tools", tag: "", icon: "text", tint: "#D9A400", anim: "type", art: "type", route: "/text/", dock: true },
-    { id: "data", name: "CSV & JSON", tag: "", icon: "data", tint: "#5E8A1E", anim: "grow", route: "/data/" },
-    { id: "developer", name: "Dev Tools", tag: "", icon: "developer", tint: "#6D5BD0", anim: "code", route: "/developer/" },
-    { id: "design", name: "Design Tools", tag: "", icon: "design", tint: "#D6538F", anim: "shape", route: "/design/" },
-    { id: "utilities", name: "Everyday Tools", tag: "", icon: "utilities", tint: "#D97A16", anim: "twist", route: "/utilities/" },
-    { id: "business", name: "Business Docs", tag: "", icon: "business", tint: "#A97742", anim: "lift", route: "/business/" },
-    { id: "social", name: "Social Images", tag: "", icon: "social", tint: "#D6337F", anim: "net", route: "/social/" },
-    { id: "security", name: "Security Tools", tag: "", icon: "security", tint: "#128A9C", anim: "shield", route: "/security/" },
-    { id: "all-tools", name: "All Tools", tag: "565", icon: "grid", tint: "#111318", anim: "cells", route: "/all-tools/", dock: true, dark: true },
+    { id: "media", name: "Video & Audio", tag: "", icon: "media", tint: "#E35BFF", anim: "wave", art: "wave", route: "/media/", dock: true, cat: "media" },
+    { id: "text", name: "Text Tools", tag: "", icon: "text", tint: "#D9A400", anim: "type", art: "type", route: "/text/", dock: true, cat: "text" },
+    { id: "data", name: "CSV & JSON", tag: "", icon: "data", tint: "#5E8A1E", anim: "grow", route: "/data/", cat: "data" },
+    { id: "developer", name: "Dev Tools", tag: "", icon: "developer", tint: "#6D5BD0", anim: "code", route: "/developer/", cat: "developer" },
+    { id: "design", name: "Design Tools", tag: "", icon: "design", tint: "#D6538F", anim: "shape", route: "/design/", cat: "design" },
+    { id: "utilities", name: "Everyday Tools", tag: "", icon: "utilities", tint: "#D97A16", anim: "twist", route: "/utilities/", cat: "utilities" },
+    { id: "business", name: "Business Docs", tag: "", icon: "business", tint: "#A97742", anim: "lift", route: "/business/", cat: "business" },
+    { id: "social", name: "Social Images", tag: "", icon: "social", tint: "#D6337F", anim: "net", route: "/social/", cat: "social" },
+    { id: "security", name: "Security Tools", tag: "", icon: "security", tint: "#128A9C", anim: "shield", route: "/security/", cat: "security" },
+    { id: "all-tools", name: "All Tools", tag: "565", icon: "grid", tint: "#111318", anim: "cells", route: "/all-tools/", dock: true, dark: true, cat: "*" },
     { id: "favorites", name: "Favorites", tag: "", icon: "star", tint: "#B45309", anim: "twinkle", route: "/favorites/", minor: true },
     { id: "recent", name: "Recent", tag: "", icon: "clock", tint: "#475569", anim: "tick", route: "/recent/", minor: true, dark: true },
     { id: "settings", name: "Settings", tag: "", icon: "gear", tint: "#64748B", anim: "spin", route: "/settings/", minor: true },
@@ -260,6 +260,18 @@
       refreshDock();
       return openWins.get(app.id);
     }
+    if (app.cat) {
+      // Native window: a folder of features (miii_garage/desktop/<cat>/*.json).
+      frame.remove();
+      openWins.set(app.id, { app, el, frame: null, min: false, max: false });
+      mountExplorerWindow(el, app);
+      dockButton(app).classList.add("is-open");
+      focusWin(openWins.get(app.id));
+      closeStart();
+      bindWindowChrome(el, openWins.get(app.id), narrow);
+      refreshDock();
+      return openWins.get(app.id);
+    }
     const src = url(app.route) + (app.route.includes("?") ? "&" : "?") + "embed=1";
     frame.addEventListener("load", () => {
       el.classList.add("is-ready");
@@ -441,6 +453,147 @@
       row.querySelector('[data-row-act="delete"]').addEventListener("click", () => FS.remove(rec.id));
       wireFileDrag(row, () => fileMap.get(rec.id));
       host.appendChild(row);
+    });
+  }
+
+
+  /* ---------------- explorer windows (one folder of features per category) ----------------
+     Data: /gm-explorer.json, built from miii_garage/desktop/<cat>/<id>.json — one file per tool.
+     Left: a grid of animated icons (each one shows what the tool does).
+     Right: the details pane for whichever icon is selected. */
+  const CAT_TITLE = { images: "Image tools", pdf: "PDF tools", data: "Data tools", developer: "Developer tools",
+    text: "Text tools", design: "Design tools", files: "File tools", utilities: "Everyday tools",
+    business: "Business docs", social: "Social images", security: "Security tools", media: "Video & audio",
+    wasm: "WASM converters", "*": "All tools" };
+  let exPromise = null;
+  const exData = () => (exPromise || (exPromise = fetch(url("gm-explorer.json")).then((r) => r.json()).catch(() => [])));
+  const exIcon = (row, size) => {
+    const TI = window.GM_TOOL_ICONS || { bases: {}, motifs: {} };
+    const [, , , cat, base, motif, anim, delay] = row;
+    return `<span class="gm-ti gm-ex-ico${size === "lg" ? " gm-ti--lg" : ""}" data-c="${esc(cat)}" style="--d:${delay}s" aria-hidden="true">` +
+      `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">` +
+      (TI.bases[base] || "") + `<g class="gm-mot" data-a="${esc(anim)}">` + (TI.motifs[motif] || "") + `</g></svg></span>`;
+  };
+  function openToolRow(row, host) {
+    // the app's own WASM studio: the folder window turns into the converter window
+    if (host && host.pin && row[0] === host.pin) {
+      const cur = openWins.get(host.id);
+      if (cur) closeWin(cur);
+      const plain = Object.assign({}, host, { cat: undefined, pin: undefined });
+      openApp(plain);
+      return;
+    }
+    const cat = row[3];
+    const hub = APPS.find((a) => a.cat === cat) || appById["all-tools"];
+    openApp({ id: row[0], name: row[1], tag: "", icon: hub ? hub.icon : "grid", tint: TINTS[cat] || "#111318", route: "/tools/" + row[0] + "/" });
+  }
+  function mountExplorerWindow(el, app) {
+    const body = el.querySelector(".gm-win-body");
+    const scope = app.cat;
+    body.innerHTML = `<div class="gm-ex">
+      <header class="gm-ex-bar">
+        <nav class="gm-ex-crumb"><span>miii_garage</span><i>/</i><span>desktop</span><i>/</i><b>${esc(scope === "*" ? "all" : scope)}</b></nav>
+        <label class="gm-ex-find"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="6"/><path d="M15.5 15.5L20 20"/></svg><input type="search" placeholder="Search ${esc(CAT_TITLE[scope] || scope)}…" aria-label="Search tools"></label>
+      </header>
+      <div class="gm-ex-main">
+        <div class="gm-ex-grid" role="listbox" aria-label="${esc(CAT_TITLE[scope] || scope)}"></div>
+        <aside class="gm-ex-side" aria-live="polite"></aside>
+      </div>
+      <footer class="gm-ex-status"><span data-ex-count>—</span><span data-ex-sel></span></footer>
+    </div>`;
+    const grid = body.querySelector(".gm-ex-grid");
+    const side = body.querySelector(".gm-ex-side");
+    const countEl = body.querySelector("[data-ex-count]");
+    const selEl = body.querySelector("[data-ex-sel]");
+    const input = body.querySelector("input[type=search]");
+    let rows = [], shown = [], selected = null;
+
+    function paintDetail(row) {
+      if (!row) {
+        side.innerHTML = `<div class="gm-ex-empty"><p>Select an icon to see what it does.</p></div>`;
+        selEl.textContent = "";
+        return;
+      }
+      const [id, name, desc, cat, , motif] = row;
+      side.innerHTML = `<div class="gm-ex-prev">${exIcon(row, "lg")}</div>
+        <h3>${esc(name)}</h3>
+        <p class="gm-ex-desc">${esc(desc)}</p>
+        <div class="gm-ex-actions"><button type="button" class="gm-ex-open" data-ex-open>Open</button><button type="button" class="gm-ex-ghost" data-ex-hub>Page ↗</button></div>
+        <dl class="gm-ex-meta">
+          <div><dt>Type</dt><dd>${esc((CAT_TITLE[cat] || cat).replace(/ tools?$/i, ""))} tool</dd></div>
+          <div><dt>Folder</dt><dd>miii_garage/desktop/${esc(cat)}</dd></div>
+          <div><dt>File</dt><dd>${esc(id)}.json</dd></div>
+          <div><dt>Icon</dt><dd>${esc(motif)}</dd></div>
+          <div><dt>Runs</dt><dd>In this browser</dd></div>
+        </dl>`;
+      selEl.textContent = `1 selected · ${name}`;
+      side.querySelector("[data-ex-open]").addEventListener("click", () => openToolRow(row, app));
+      side.querySelector("[data-ex-hub]").addEventListener("click", () => {
+        const hub = APPS.find((a) => a.cat === cat);
+        openApp({ id: "hub-" + cat, name: CAT_TITLE[cat] || cat, tag: "", icon: hub ? hub.icon : "grid", tint: TINTS[cat] || "#111318", route: "/" + cat + "/" });
+      });
+    }
+    function select(row, scroll) {
+      selected = row;
+      grid.querySelectorAll(".gm-ex-item.is-sel").forEach((n) => n.classList.remove("is-sel", "aria-selected"));
+      if (row) {
+        const tile = grid.querySelector(`.gm-ex-item[data-id="${row[0]}"]`);
+        if (tile) {
+          tile.classList.add("is-sel");
+          tile.setAttribute("aria-selected", "true");
+          if (scroll !== false) tile.scrollIntoView({ block: "nearest" });
+        }
+      }
+      paintDetail(row);
+    }
+    function render(list) {
+      shown = list;
+      grid.innerHTML = list.map((row) =>
+        `<button type="button" class="gm-ex-item" role="option" data-id="${esc(row[0])}" title="${esc(row[1])}" aria-selected="false">` +
+        exIcon(row) + `<span class="gm-ex-name">${esc(row[1])}</span></button>`).join("");
+      countEl.textContent = `${list.length} item${list.length === 1 ? "" : "s"}` + (list.length !== rows.length ? ` of ${rows.length}` : "");
+      select(list.find((r) => selected && r[0] === selected[0]) || list[0] || null, false);
+    }
+    grid.addEventListener("click", (e) => {
+      const tile = e.target.closest(".gm-ex-item");
+      if (!tile) return;
+      select(shown.find((r) => r[0] === tile.dataset.id));
+    });
+    grid.addEventListener("dblclick", (e) => {
+      const tile = e.target.closest(".gm-ex-item");
+      if (!tile) return;
+      const row = shown.find((r) => r[0] === tile.dataset.id);
+      if (row) openToolRow(row, app);
+    });
+    grid.addEventListener("keydown", (e) => {
+      if (!selected) return;
+      const i = shown.indexOf(selected);
+      if (e.key === "ArrowRight" || e.key === "ArrowDown") { e.preventDefault(); select(shown[Math.min(shown.length - 1, i + 1)]); }
+      else if (e.key === "ArrowLeft" || e.key === "ArrowUp") { e.preventDefault(); select(shown[Math.max(0, i - 1)]); }
+      else if (e.key === "Enter") { e.preventDefault(); openToolRow(selected, app); }
+    });
+    input.addEventListener("input", () => {
+      const q = input.value.trim().toLowerCase();
+      render(!q ? rows : rows.filter((r) => (r[1] + " " + r[2] + " " + r[0]).toLowerCase().includes(q)));
+    });
+    exData().then((all) => {
+      rows = (all || []).filter((r) => scope === "*" || r[3] === scope)
+        .sort((a, b) => a[1].localeCompare(b[1]));
+      if (app.pin) {
+        // the app's own studio (a WASM converter) comes first, the rest of the folder follows
+        const pinned = (all || []).find((r) => r[0] === app.pin);
+        rows = rows.filter((r) => r[0] !== app.pin);
+        if (pinned) rows.unshift(pinned);
+      }
+      el.querySelector(".gm-win-tag")?.remove();
+      const tag = el.querySelector(".gm-win-title");
+      if (tag && scope !== "*") {
+        const badge = document.createElement("span");
+        badge.className = "gm-win-tag";
+        badge.textContent = rows.length + " tools";
+        tag.after(badge);
+      }
+      render(rows);
     });
   }
 

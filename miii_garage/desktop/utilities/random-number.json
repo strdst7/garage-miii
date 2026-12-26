@@ -1,0 +1,12 @@
+{
+  "id": "random-number",
+  "name": "Random Number Generator",
+  "desc": "Secure random numbers in any range, unique or sorted",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "dots",
+    "anim": "fade"
+  },
+  "keywords": "random number rng random integer lottery pick a number"
+}

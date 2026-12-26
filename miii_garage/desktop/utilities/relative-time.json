@@ -1,0 +1,12 @@
+{
+  "id": "relative-time",
+  "name": "Relative Time",
+  "desc": "“3 days ago” or “in 2 hours” for any date",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "clock",
+    "anim": "tick"
+  },
+  "keywords": "relative time time ago from now humanize date"
+}

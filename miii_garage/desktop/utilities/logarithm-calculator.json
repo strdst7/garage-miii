@@ -1,0 +1,12 @@
+{
+  "id": "logarithm-calculator",
+  "name": "Logarithm Calculator",
+  "desc": "log in any base, ln and log₂",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "calc",
+    "anim": "pulse"
+  },
+  "keywords": "log logarithm ln natural log log2"
+}

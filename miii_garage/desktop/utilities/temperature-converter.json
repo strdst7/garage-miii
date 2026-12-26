@@ -1,0 +1,12 @@
+{
+  "id": "temperature-converter",
+  "name": "Temperature Converter",
+  "desc": "Convert temperature units instantly",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "temperature celsius fahrenheit kelvin convert units"
+}

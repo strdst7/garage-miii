@@ -1,0 +1,12 @@
+{
+  "id": "simple-interest",
+  "name": "Simple Interest",
+  "desc": "Interest on a principal without compounding",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "percent",
+    "anim": "pulse"
+  },
+  "keywords": "simple interest interest principal loan"
+}

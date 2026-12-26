@@ -1,0 +1,12 @@
+{
+  "id": "timer",
+  "name": "Countdown Timer",
+  "desc": "Minutes-and-seconds timer with an alarm",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "clock",
+    "anim": "tick"
+  },
+  "keywords": "timer countdown kitchen timer alarm 5 minute timer online timer"
+}

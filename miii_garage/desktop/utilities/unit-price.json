@@ -1,0 +1,12 @@
+{
+  "id": "unit-price",
+  "name": "Unit Price Comparison",
+  "desc": "Which pack is better value per gram, ml or piece",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "percent",
+    "anim": "pulse"
+  },
+  "keywords": "unit price price per best value compare price grocery"
+}

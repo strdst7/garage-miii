@@ -1,0 +1,12 @@
+{
+  "id": "mortgage-calculator",
+  "name": "Mortgage Calculator",
+  "desc": "Monthly payment, total interest and amortization",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "percent",
+    "anim": "pulse"
+  },
+  "keywords": "mortgage home loan house monthly payment amortization"
+}

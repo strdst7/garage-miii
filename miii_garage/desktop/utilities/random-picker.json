@@ -1,0 +1,12 @@
+{
+  "id": "random-picker",
+  "name": "Random Picker",
+  "desc": "Pick winners or shuffle a list fairly",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "dots",
+    "anim": "fade"
+  },
+  "keywords": "random picker raffle giveaway wheel shuffle list choose random"
+}

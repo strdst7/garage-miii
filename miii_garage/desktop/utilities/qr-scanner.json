@@ -1,0 +1,12 @@
+{
+  "id": "qr-scanner",
+  "name": "QR Code Scanner",
+  "desc": "Read QR codes from images, screenshots or your camera",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "qr",
+    "anim": "fade"
+  },
+  "keywords": "qr scanner scan read qr decode qr camera"
+}

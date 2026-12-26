@@ -1,0 +1,12 @@
+{
+  "id": "unix-timestamp",
+  "name": "Unix Timestamp",
+  "desc": "Current epoch time and conversions",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "clock",
+    "anim": "tick"
+  },
+  "keywords": "unix timestamp epoch now current time seconds since 1970"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "tip-calculator",
+  "name": "Tip Calculator",
+  "desc": "Tip and split the bill",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "percent",
+    "anim": "pulse"
+  },
+  "keywords": "tip gratuity split bill restaurant"
+}

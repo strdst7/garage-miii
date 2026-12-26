@@ -1,0 +1,12 @@
+{
+  "id": "rule-of-72",
+  "name": "Rule of 72",
+  "desc": "Years for an investment to double",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "percent",
+    "anim": "pulse"
+  },
+  "keywords": "rule of 72 double money doubling time"
+}

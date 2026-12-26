@@ -1,0 +1,12 @@
+{
+  "id": "vat-calculator",
+  "name": "VAT / GST / Sales Tax",
+  "desc": "Add or remove tax from a price",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "percent",
+    "anim": "pulse"
+  },
+  "keywords": "vat gst sales tax tax add tax remove tax"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "vcard-qr",
+  "name": "Contact QR Code (vCard)",
+  "desc": "A scannable business card",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "qr",
+    "anim": "fade"
+  },
+  "keywords": "vcard contact business card qr"
+}

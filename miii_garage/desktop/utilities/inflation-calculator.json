@@ -1,0 +1,12 @@
+{
+  "id": "inflation-calculator",
+  "name": "Inflation Calculator",
+  "desc": "Future cost and purchasing power over time",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "percent",
+    "anim": "pulse"
+  },
+  "keywords": "inflation purchasing power future cost cpi"
+}

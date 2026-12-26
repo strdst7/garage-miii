@@ -1,0 +1,12 @@
+{
+  "id": "modulo-calculator",
+  "name": "Modulo Calculator",
+  "desc": "Modulo vs. remainder, and the integer quotient",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "calc",
+    "anim": "pulse"
+  },
+  "keywords": "modulo mod remainder division"
+}

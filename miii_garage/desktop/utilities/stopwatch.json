@@ -1,0 +1,12 @@
+{
+  "id": "stopwatch",
+  "name": "Stopwatch",
+  "desc": "Precise stopwatch with lap times",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "clock",
+    "anim": "tick"
+  },
+  "keywords": "stopwatch lap timer chronometer stop watch"
+}

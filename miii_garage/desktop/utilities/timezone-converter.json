@@ -1,0 +1,12 @@
+{
+  "id": "timezone-converter",
+  "name": "Time Zone Converter",
+  "desc": "Compare a moment across time zones",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "clock",
+    "anim": "tick"
+  },
+  "keywords": "time zone timezone world clock utc meeting planner convert time"
+}

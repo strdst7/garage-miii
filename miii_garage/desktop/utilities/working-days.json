@@ -1,0 +1,12 @@
+{
+  "id": "working-days",
+  "name": "Working Days Calculator",
+  "desc": "Business days between dates, skipping weekends and holidays",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "clock",
+    "anim": "tick"
+  },
+  "keywords": "working days business days weekdays workdays excluding weekends"
+}

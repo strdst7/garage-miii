@@ -1,0 +1,12 @@
+{
+  "id": "proportion-calculator",
+  "name": "Proportion Calculator",
+  "desc": "Solve a : b = c : x and simplify ratios",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "calc",
+    "anim": "pulse"
+  },
+  "keywords": "proportion rule of three cross multiply ratio"
+}

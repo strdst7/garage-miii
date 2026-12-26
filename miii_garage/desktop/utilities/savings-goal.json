@@ -1,0 +1,12 @@
+{
+  "id": "savings-goal",
+  "name": "Savings Goal Calculator",
+  "desc": "How long until you reach a savings target",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "percent",
+    "anim": "pulse"
+  },
+  "keywords": "savings goal save months to save"
+}

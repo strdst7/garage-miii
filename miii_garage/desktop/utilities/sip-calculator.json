@@ -1,0 +1,12 @@
+{
+  "id": "sip-calculator",
+  "name": "SIP Calculator",
+  "desc": "Future value of a monthly investment plan",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "calc",
+    "anim": "pulse"
+  },
+  "keywords": "sip systematic investment mutual fund monthly investment future value"
+}

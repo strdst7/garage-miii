@@ -1,0 +1,12 @@
+{
+  "id": "resolution-calculator",
+  "name": "Resolution Calculator",
+  "desc": "Megapixels, aspect ratio and pixel density",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "calc",
+    "anim": "pulse"
+  },
+  "keywords": "resolution megapixels ppi screen density 4k 1080p"
+}

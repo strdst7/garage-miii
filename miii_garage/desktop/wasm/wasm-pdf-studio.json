@@ -1,0 +1,13 @@
+{
+  "id": "wasm-pdf-studio",
+  "name": "PDF Converter",
+  "desc": "Render PDF pages to PNG, WebP or JPEG and extract text with PDFium compiled to WebAssembly",
+  "cat": "wasm",
+  "icon": {
+    "base": "chip",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "wasm webassembly pdfium pdf render pages images extract text png jpeg webp convert wasm webassembly",
+  "rank": 1
+}

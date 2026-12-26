@@ -1,0 +1,12 @@
+{
+  "id": "random-color",
+  "name": "Random Color Generator",
+  "desc": "Random colors with HEX, RGB and HSL",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "dots",
+    "anim": "fade"
+  },
+  "keywords": "random color color generator random hex"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "volume-converter",
+  "name": "Volume Converter",
+  "desc": "Convert volume units instantly",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "volume liters gallons cups ml convert"
+}

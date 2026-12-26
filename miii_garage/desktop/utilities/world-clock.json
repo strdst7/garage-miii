@@ -1,0 +1,12 @@
+{
+  "id": "world-clock",
+  "name": "World Clock",
+  "desc": "Current time across cities and time zones",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "clock",
+    "anim": "tick"
+  },
+  "keywords": "world clock time zones current time cities meeting planner"
+}

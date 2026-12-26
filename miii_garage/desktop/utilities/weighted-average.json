@@ -1,0 +1,12 @@
+{
+  "id": "weighted-average",
+  "name": "Weighted Average",
+  "desc": "Average where each value has a weight",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "clock",
+    "anim": "tick"
+  },
+  "keywords": "weighted average weighted mean gpa grade"
+}

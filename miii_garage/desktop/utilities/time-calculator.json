@@ -1,0 +1,12 @@
+{
+  "id": "time-calculator",
+  "name": "Time Calculator",
+  "desc": "Add and subtract hours, minutes and seconds",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "clock",
+    "anim": "tick"
+  },
+  "keywords": "time calculator add time hours minutes duration timesheet"
+}

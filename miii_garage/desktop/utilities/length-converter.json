@@ -1,0 +1,12 @@
+{
+  "id": "length-converter",
+  "name": "Length Converter",
+  "desc": "Convert length units instantly",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "length meters feet inches miles km"
+}

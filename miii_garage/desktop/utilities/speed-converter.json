@@ -1,0 +1,12 @@
+{
+  "id": "speed-converter",
+  "name": "Speed Converter",
+  "desc": "Convert speed units instantly",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "speed mph km/h knots m/s convert"
+}

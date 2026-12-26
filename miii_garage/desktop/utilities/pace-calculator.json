@@ -1,0 +1,12 @@
+{
+  "id": "pace-calculator",
+  "name": "Running Pace Calculator",
+  "desc": "Pace, speed and race-time predictions",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "calc",
+    "anim": "pulse"
+  },
+  "keywords": "pace calculator running pace min per km marathon time 5k pace race predictor"
+}

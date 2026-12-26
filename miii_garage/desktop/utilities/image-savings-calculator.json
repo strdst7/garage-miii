@@ -1,0 +1,12 @@
+{
+  "id": "image-savings-calculator",
+  "name": "WebP & AVIF Bandwidth Calculator",
+  "desc": "Estimate monthly CDN bandwidth and Core Web Vitals LCP savings from migrating PNG/JPG to WebP or AVIF",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "compress",
+    "anim": "squeeze"
+  },
+  "keywords": "webp savings calculator avif bandwidth calculator image optimization roi lcp image calculator"
+}

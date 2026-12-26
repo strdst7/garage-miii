@@ -1,0 +1,12 @@
+{
+  "id": "prime-checker",
+  "name": "Prime Number Checker",
+  "desc": "Is it prime? Prime factorization and the next prime",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "calc",
+    "anim": "pulse"
+  },
+  "keywords": "prime factorization factors composite"
+}

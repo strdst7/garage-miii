@@ -1,0 +1,12 @@
+{
+  "id": "split-bill",
+  "name": "Split Bill Calculator",
+  "desc": "Split a bill and tip between people",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "percent",
+    "anim": "pulse"
+  },
+  "keywords": "split bill split share restaurant per person"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "percentage-calculator",
+  "name": "Percentage Calculator",
+  "desc": "Percent of, what percent, change and difference",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "percent",
+    "anim": "pulse"
+  },
+  "keywords": "percent percentage calculator math of"
+}

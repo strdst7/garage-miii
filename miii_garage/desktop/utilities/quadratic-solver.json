@@ -1,0 +1,12 @@
+{
+  "id": "quadratic-solver",
+  "name": "Quadratic Equation Solver",
+  "desc": "Real and complex roots of ax² + bx + c",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "calc",
+    "anim": "pulse"
+  },
+  "keywords": "quadratic equation roots solver discriminant"
+}

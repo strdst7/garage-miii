@@ -1,0 +1,12 @@
+{
+  "id": "percentage-change",
+  "name": "Percentage Change",
+  "desc": "Increase or decrease between two values",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "percent",
+    "anim": "pulse"
+  },
+  "keywords": "percentage change increase decrease growth delta"
+}

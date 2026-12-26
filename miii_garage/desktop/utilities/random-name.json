@@ -1,0 +1,12 @@
+{
+  "id": "random-name",
+  "name": "Random Name Generator",
+  "desc": "Made-up names and usernames for testing",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "dots",
+    "anim": "fade"
+  },
+  "keywords": "random name name generator fake name"
+}

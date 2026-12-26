@@ -1,0 +1,12 @@
+{
+  "id": "loan-calculator",
+  "name": "Loan Calculator",
+  "desc": "Monthly payment, total interest and amortization",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "percent",
+    "anim": "pulse"
+  },
+  "keywords": "loan mortgage payment amortization interest schedule"
+}

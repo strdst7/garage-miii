@@ -1,0 +1,12 @@
+{
+  "id": "iso-8601-formatter",
+  "name": "ISO 8601 Formatter",
+  "desc": "A date in ISO 8601, RFC 2822, Unix and more",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "clock",
+    "anim": "tick"
+  },
+  "keywords": "iso 8601 date format rfc 2822 utc timestamp format"
+}

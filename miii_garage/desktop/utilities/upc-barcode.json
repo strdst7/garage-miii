@@ -1,0 +1,12 @@
+{
+  "id": "upc-barcode",
+  "name": "UPC-A Barcode",
+  "desc": "US/Canada retail barcodes",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "barcode",
+    "anim": "bars"
+  },
+  "keywords": "upc upc-a barcode retail"
+}

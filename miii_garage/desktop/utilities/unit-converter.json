@@ -1,0 +1,13 @@
+{
+  "id": "unit-converter",
+  "name": "Unit Converter",
+  "desc": "Length, mass, temperature, data, speed and more",
+  "cat": "utilities",
+  "icon": {
+    "base": "dial",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "unit convert metric imperial conversion",
+  "rank": 1
+}
