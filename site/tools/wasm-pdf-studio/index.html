@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-locale="en">
+<head>
+<script src="/_remake/runtime.js"></script>
+<script src="/embed.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>WASM PDF Studio — Render PDF Pages to PNG, WebP, JPEG & Extract Text | Garage Miii</title>
+<meta name="description" content="Inspect PDFs and render pages to PNG, WebP or JPEG images with PDFium compiled to WebAssembly — Google Chrome's own PDF engine. Extract text locally, zero uploads.">
+<link rel="canonical" href="/tools/wasm-pdf-studio/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link href="/_ext/fonts.googleapis.com/css2__4be0e2c8.css" rel="stylesheet">
+<link rel="stylesheet" href="/studios.css">
+<script src="/theme-init.js"></script>
+</head>
+<body class="gm-studio">
+<header class="gm-studio-head">
+  <img src="/favicon.svg" width="30" height="30" alt="">
+  <span class="st-title">PDF Studio <small>WASM · PDFium (Chrome's PDF engine)</small></span>
+  <nav>
+    <a class="st-hide-embed" href="/">Desktop</a>
+    <a class="st-hide-embed" href="/pdf/">PDF tools</a>
+    <a class="st-hide-embed" href="/all-tools/">All tools</a>
+  </nav>
+</header>
+
+<main class="gm-studio-wrap">
+  <div>
+    <h1>Read PDFs with PDFium WebAssembly</h1>
+    <p class="st-lead">Drop a PDF to inspect its pages and metadata, render every page to PNG, WebP or JPEG, and pull out the text. Rendering uses <strong>PDFium</strong> — the same open-source C++ engine inside Google Chrome — compiled to WebAssembly, with images re-encoded by libwebp / MozJPEG WASM. Everything happens in this tab.</p>
+  </div>
+
+  <div class="st-grid">
+    <section class="st-panel">
+      <h2>Document</h2>
+      <div class="st-drop" id="st-drop" tabindex="0" role="button" aria-label="Add a PDF">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3.5h7l4 4V20.5H7z"/><path d="M14 3.5v4h4"/><path d="M12 17v-6"/><path d="M9.5 13.5L12 11l2.5 2.5"/></svg>
+        <strong>Drop a PDF here, or click to choose</strong>
+        <span>One file at a time · encrypted PDFs need the password removed first</span>
+        <input id="st-file" type="file" accept="application/pdf,.pdf">
+      </div>
+      <p class="st-empty" id="st-empty" style="margin-top:14px">No PDF loaded yet.</p>
+
+      <div id="st-doc" hidden>
+        <div class="st-pdfmeta" id="st-meta"></div>
+        <div class="st-btn-row">
+          <button class="st-btn is-primary" id="st-render" type="button">Render pages to images</button>
+          <button class="st-btn is-ghost" id="st-text" type="button">Extract text</button>
+          <button class="st-btn is-ghost is-sm" id="st-dltext" type="button" hidden>Download .txt</button>
+        </div>
+        <p class="st-note" id="st-status" role="status"></p>
+        <div class="st-alert" id="st-alert" hidden></div>
+        <textarea class="st-textarea" id="st-textout" hidden placeholder="Extracted text appears here"></textarea>
+        <div id="st-pages" style="margin-top:16px"></div>
+        <p class="st-note">Thumbnails above are rendered by PDFium WASM at 0.55×. Pick a format and scale, then render full-size pages.</p>
+      </div>
+    </section>
+
+    <aside class="st-panel">
+      <h2>Output settings</h2>
+      <label class="st-label" for="st-format">Image format</label>
+      <select class="st-select" id="st-format">
+        <option value="png" selected>PNG — squoosh-png WASM</option>
+        <option value="webp">WebP — libwebp WASM</option>
+        <option value="jpeg">JPEG — MozJPEG WASM</option>
+      </select>
+
+      <label class="st-label" for="st-scale">Scale (72 DPI = 1×)</label>
+      <select class="st-select" id="st-scale">
+        <option value="1">1× — screen / preview</option>
+        <option value="1.5" selected>1.5× — ≈ 108 DPI</option>
+        <option value="2">2× — ≈ 144 DPI</option>
+        <option value="3">3× — ≈ 216 DPI print</option>
+      </select>
+
+      <label class="st-label" for="st-quality">Quality — <span id="st-quality-out">80</span></label>
+      <input class="st-range" id="st-quality" type="range" min="40" max="95" step="1" value="80">
+
+      <p class="st-note" id="st-local-note">PDFium is loaded once per tab (~5 MB WASM) and cached by the browser, so the second document opens instantly.</p>
+    </aside>
+  </div>
+</main>
+
+<script type="module" src="/studios/pdf-studio.js"></script>
+</body>
+</html>
