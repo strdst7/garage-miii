@@ -54,18 +54,18 @@
 
   /* ---------------- app registry ---------------- */
   const APPS = [
-    { id: "wasm-image-studio", name: "Image Converter", tag: "WASM", icon: "image", tint: "#4D6FFF", anim: "ink", route: "/tools/wasm-image-studio/", dock: true, cat: "images", pin: "wasm-image-studio" },
-    { id: "wasm-pdf-studio", name: "PDF Converter", tag: "WASM", icon: "pdf", tint: "#FF6B5E", anim: "split", art: "split", route: "/tools/wasm-pdf-studio/", dock: true, cat: "pdf", pin: "wasm-pdf-studio" },
-    { id: "my-files", name: "My Files", tag: "", icon: "files", tint: "#1E9E6A", anim: "folder", art: "folder", custom: "files" },
-    { id: "media", name: "Video & Audio", tag: "", icon: "media", tint: "#E35BFF", anim: "wave", art: "wave", route: "/media/", dock: true, cat: "media" },
-    { id: "text", name: "Text Tools", tag: "", icon: "text", tint: "#D9A400", anim: "type", art: "type", route: "/text/", dock: true, cat: "text" },
-    { id: "data", name: "CSV & JSON", tag: "", icon: "data", tint: "#5E8A1E", anim: "grow", route: "/data/", cat: "data" },
-    { id: "developer", name: "Dev Tools", tag: "", icon: "developer", tint: "#6D5BD0", anim: "code", route: "/developer/", cat: "developer" },
-    { id: "design", name: "Design Tools", tag: "", icon: "design", tint: "#D6538F", anim: "shape", route: "/design/", cat: "design" },
-    { id: "utilities", name: "Everyday Tools", tag: "", icon: "utilities", tint: "#D97A16", anim: "twist", route: "/utilities/", cat: "utilities" },
-    { id: "business", name: "Business Docs", tag: "", icon: "business", tint: "#A97742", anim: "lift", route: "/business/", cat: "business" },
-    { id: "social", name: "Social Images", tag: "", icon: "social", tint: "#D6337F", anim: "net", route: "/social/", cat: "social" },
-    { id: "security", name: "Security Tools", tag: "", icon: "security", tint: "#128A9C", anim: "shield", route: "/security/", cat: "security" },
+    { id: "wasm-image-studio", name: "Image Converter", tag: "WASM", icon: "image", tint: "#2563EB", anim: "ink", route: "/tools/wasm-image-studio/", dock: true, cat: "images", pin: "wasm-image-studio" },
+    { id: "wasm-pdf-studio", name: "PDF Converter", tag: "WASM", icon: "pdf", tint: "#E11D48", anim: "split", art: "split", route: "/tools/wasm-pdf-studio/", dock: true, cat: "pdf", pin: "wasm-pdf-studio" },
+    { id: "my-files", name: "My Files", tag: "", icon: "files", tint: "#16A34A", anim: "folder", art: "folder", custom: "files" },
+    { id: "media", name: "Video & Audio", tag: "", icon: "media", tint: "#D946EF", anim: "wave", art: "wave", route: "/media/", dock: true, cat: "media" },
+    { id: "text", name: "Text Tools", tag: "", icon: "text", tint: "#EAB308", anim: "type", art: "type", route: "/text/", dock: true, cat: "text" },
+    { id: "data", name: "CSV & JSON", tag: "", icon: "data", tint: "#84CC16", anim: "grow", route: "/data/", cat: "data" },
+    { id: "developer", name: "Dev Tools", tag: "", icon: "developer", tint: "#6D28D9", anim: "code", route: "/developer/", cat: "developer" },
+    { id: "design", name: "Design Tools", tag: "", icon: "design", tint: "#F472B6", anim: "shape", route: "/design/", cat: "design" },
+    { id: "utilities", name: "Everyday Tools", tag: "", icon: "utilities", tint: "#F97316", anim: "twist", route: "/utilities/", cat: "utilities" },
+    { id: "business", name: "Business Docs", tag: "", icon: "business", tint: "#8B5A2B", anim: "lift", route: "/business/", cat: "business" },
+    { id: "social", name: "Social Images", tag: "", icon: "social", tint: "#0EA5E9", anim: "net", route: "/social/", cat: "social" },
+    { id: "security", name: "Security Tools", tag: "", icon: "security", tint: "#64748B", anim: "shield", route: "/security/", cat: "security" },
     { id: "all-tools", name: "All Tools", tag: "565", icon: "grid", tint: "#111318", anim: "cells", route: "/all-tools/", dock: true, dark: true, cat: "*" },
     { id: "favorites", name: "Favorites", tag: "", icon: "star", tint: "#B45309", anim: "twinkle", route: "/favorites/", minor: true },
     { id: "recent", name: "Recent", tag: "", icon: "clock", tint: "#475569", anim: "tick", route: "/recent/", minor: true, dark: true },
@@ -73,7 +73,8 @@
     { id: "home", name: "Classic Site", tag: "", icon: "home", tint: "#111318", anim: "lift", route: "/home/", minor: true, dark: true },
   ];
   const appById = Object.fromEntries(APPS.map((a) => [a.id, a]));
-  const TINTS = { images: "#4D6FFF", pdf: "#FF6B5E", data: "#5E8A1E", developer: "#6D5BD0", text: "#D9A400", design: "#D6538F", files: "#1E9E6A", utilities: "#D97A16", business: "#A97742", social: "#D6337F", security: "#128A9C", media: "#E35BFF", wasm: "#0EA5E9" };
+  const TINTS = { pdf: "#E11D48", images: "#2563EB", media: "#D946EF", text: "#EAB308", data: "#84CC16", developer: "#6D28D9", design: "#F472B6", social: "#0EA5E9", security: "#64748B", files: "#16A34A", utilities: "#F97316", business: "#8B5A2B", wasm: "#0D9488" };
+  const CAT_ORDER = ["pdf", "images", "media", "text", "data", "developer", "design", "social", "security", "files", "utilities", "business", "wasm"];
   const CAT_LABEL = { images: "Images", pdf: "PDF", data: "Data", developer: "Developer", text: "Text", design: "Design", files: "Files", utilities: "Utilities", business: "Business", social: "Social", security: "Security", media: "Media", wasm: "WASM" };
 
   /* ---------------- desktop icons ---------------- */
@@ -495,6 +496,7 @@
         <nav class="gm-ex-crumb"><span>miii_garage</span><i>/</i><span>desktop</span><i>/</i><b>${esc(scope === "*" ? "all" : scope)}</b></nav>
         <label class="gm-ex-find"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="6"/><path d="M15.5 15.5L20 20"/></svg><input type="search" placeholder="Search ${esc(CAT_TITLE[scope] || scope)}…" aria-label="Search tools"></label>
       </header>
+      ${scope === "*" ? '<div class="gm-ex-legend" role="group" aria-label="Filter by category"></div>' : ""}
       <div class="gm-ex-main">
         <div class="gm-ex-grid" role="listbox" aria-label="${esc(CAT_TITLE[scope] || scope)}"></div>
         <aside class="gm-ex-side" aria-live="polite"></aside>
@@ -506,7 +508,12 @@
     const countEl = body.querySelector("[data-ex-count]");
     const selEl = body.querySelector("[data-ex-sel]");
     const input = body.querySelector("input[type=search]");
-    let rows = [], shown = [], selected = null;
+    const legend = body.querySelector(".gm-ex-legend");
+    let rows = [], shown = [], selected = null, catFilter = "";
+    const applyFilters = () => {
+      const q = input.value.trim().toLowerCase();
+      render(rows.filter((r) => (!catFilter || r[3] === catFilter) && (!q || (r[1] + " " + r[2] + " " + r[0]).toLowerCase().includes(q))));
+    };
 
     function paintDetail(row) {
       if (!row) {
@@ -520,7 +527,7 @@
         <p class="gm-ex-desc">${esc(desc)}</p>
         <div class="gm-ex-actions"><button type="button" class="gm-ex-open" data-ex-open>Open</button><button type="button" class="gm-ex-ghost" data-ex-hub>Page ↗</button></div>
         <dl class="gm-ex-meta">
-          <div><dt>Type</dt><dd>${esc((CAT_TITLE[cat] || cat).replace(/ tools?$/i, ""))} tool</dd></div>
+          <div><dt>Type</dt><dd><i class="gm-cdot" style="--c:${TINTS[cat] || "#64748B"}"></i>${esc((CAT_TITLE[cat] || cat).replace(/ tools?$/i, ""))} tool</dd></div>
           <div><dt>Folder</dt><dd>miii_garage/&#8203;desktop/&#8203;${esc(cat)}</dd></div>
           <div><dt>File</dt><dd>${esc(id)}.json</dd></div>
           <div><dt>Icon</dt><dd>${esc(motif)}</dd></div>
@@ -550,7 +557,7 @@
       shown = list;
       grid.innerHTML = list.map((row) =>
         `<button type="button" class="gm-ex-item" role="option" data-id="${esc(row[0])}" title="${esc(row[1])}" aria-selected="false">` +
-        exIcon(row) + `<span class="gm-ex-name">${esc(row[1])}</span></button>`).join("");
+        (scope === "*" ? `<i class="gm-cdot gm-cdot--tile" style="--c:${TINTS[row[3]] || "#64748B"}" title="${esc(CAT_TITLE[row[3]] || row[3])}"></i>` : "") + exIcon(row) + `<span class="gm-ex-name">${esc(row[1])}</span></button>`).join("");
       countEl.textContent = `${list.length} item${list.length === 1 ? "" : "s"}` + (list.length !== rows.length ? ` of ${rows.length}` : "");
       select(list.find((r) => selected && r[0] === selected[0]) || list[0] || null, false);
     }
@@ -572,13 +579,25 @@
       else if (e.key === "ArrowLeft" || e.key === "ArrowUp") { e.preventDefault(); select(shown[Math.max(0, i - 1)]); }
       else if (e.key === "Enter") { e.preventDefault(); openToolRow(selected, app); }
     });
-    input.addEventListener("input", () => {
-      const q = input.value.trim().toLowerCase();
-      render(!q ? rows : rows.filter((r) => (r[1] + " " + r[2] + " " + r[0]).toLowerCase().includes(q)));
+    input.addEventListener("input", applyFilters);
+    if (legend) legend.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-cat]");
+      if (!b) return;
+      catFilter = catFilter === b.dataset.cat ? "" : b.dataset.cat;
+      legend.querySelectorAll("[data-cat]").forEach((n) => n.setAttribute("aria-pressed", String(n.dataset.cat === catFilter)));
+      applyFilters();
     });
     exData().then((all) => {
       rows = (all || []).filter((r) => scope === "*" || r[3] === scope)
-        .sort((a, b) => a[1].localeCompare(b[1]));
+        .sort((a, b) => scope === "*"
+          ? (CAT_ORDER.indexOf(a[3]) - CAT_ORDER.indexOf(b[3])) || a[1].localeCompare(b[1])
+          : a[1].localeCompare(b[1]));
+      if (legend) {
+        const n = {};
+        rows.forEach((r) => { n[r[3]] = (n[r[3]] || 0) + 1; });
+        legend.innerHTML = CAT_ORDER.filter((c) => n[c]).map((c) =>
+          `<button type="button" class="gm-lg" data-cat="${c}" aria-pressed="false" style="--c:${TINTS[c]}"><i class="gm-cdot"></i>${esc((CAT_TITLE[c] || c).replace(/ tools?$/i, ""))}<b>${n[c]}</b></button>`).join("");
+      }
       if (app.pin) {
         // the app's own studio (a WASM converter) comes first, the rest of the folder follows
         const pinned = (all || []).find((r) => r[0] === app.pin);

@@ -83,7 +83,7 @@ code, pre, .jk-mono { font-family: var(--font-mono); }
 .jk-nav-link.is-active { background: var(--ink); color: var(--bg); font-weight: 700; }
 .jk-nav-link.is-active .jk-nav-count { color: var(--bg); opacity: 0.85; }
 .jk-nav-left { display: flex; align-items: center; gap: 9px; min-width: 0; }
-.jk-cat-dot { width: 10px; height: 10px; border-radius: 3px; flex-shrink: 0; border: 1px solid rgba(17,19,24,0.28); }
+.jk-cat-dot { width: 10px; height: 10px; border-radius: 3px; flex-shrink: 0; border: 1px solid color-mix(in srgb, var(--ink) 30%, transparent); }
 .jk-nav-count { font-variant-numeric: tabular-nums; font-size: 0.8rem; color: var(--ink-3); }
 .jk-sidebar-foot { border-top: 1px solid var(--border); padding: 10px; display: flex; flex-direction: column; gap: 2px; }
 
