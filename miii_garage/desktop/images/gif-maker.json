@@ -1,0 +1,12 @@
+{
+  "id": "gif-maker",
+  "name": "GIF Maker",
+  "desc": "Animated GIFs from a sequence of images",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "play",
+    "anim": "pulse"
+  },
+  "keywords": "gif maker animated gif make gif images to gif slideshow gif"
+}

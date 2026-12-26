@@ -1,0 +1,12 @@
+{
+  "id": "uuid-generator",
+  "name": "UUID Generator",
+  "desc": "Generate UUID v4 and time-ordered v7 IDs",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "dots",
+    "anim": "fade"
+  },
+  "keywords": "uuid guid id random generate v4"
+}

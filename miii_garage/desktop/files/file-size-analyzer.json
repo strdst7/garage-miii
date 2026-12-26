@@ -1,0 +1,12 @@
+{
+  "id": "file-size-analyzer",
+  "name": "File Size Analyzer",
+  "desc": "See what takes up space in a folder",
+  "cat": "files",
+  "icon": {
+    "base": "folder",
+    "motif": "info",
+    "anim": "pulse"
+  },
+  "keywords": "file size disk usage folder size largest files space breakdown"
+}

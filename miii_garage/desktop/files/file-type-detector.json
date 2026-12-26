@@ -1,0 +1,12 @@
+{
+  "id": "file-type-detector",
+  "name": "File Type Detector",
+  "desc": "Identify a file by its contents, not its name",
+  "cat": "files",
+  "icon": {
+    "base": "folder",
+    "motif": "info",
+    "anim": "pulse"
+  },
+  "keywords": "file type what is this file magic bytes signature extension mismatch mime inspector"
+}

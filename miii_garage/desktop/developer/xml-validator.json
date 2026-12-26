@@ -1,0 +1,12 @@
+{
+  "id": "xml-validator",
+  "name": "XML Validator",
+  "desc": "Check that XML is well-formed",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "check",
+    "anim": "draw"
+  },
+  "keywords": "xml validator well-formed lint parse error"
+}

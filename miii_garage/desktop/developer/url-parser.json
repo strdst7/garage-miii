@@ -1,0 +1,12 @@
+{
+  "id": "url-parser",
+  "name": "URL Parser",
+  "desc": "Break a URL into protocol, host, path, query and fragment",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "globe",
+    "anim": "spin"
+  },
+  "keywords": "url parser parse url query string url components host"
+}

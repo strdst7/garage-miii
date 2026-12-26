@@ -1,0 +1,13 @@
+{
+  "id": "image-compress",
+  "name": "Image Compressor",
+  "desc": "Make images smaller with a live quality preview",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "compress",
+    "anim": "squeeze"
+  },
+  "keywords": "compress optimize reduce smaller quality jpeg",
+  "rank": 1
+}

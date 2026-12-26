@@ -1,0 +1,12 @@
+{
+  "id": "contact-sheet",
+  "name": "Contact Sheet",
+  "desc": "Lay out many images in a captioned grid",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "device",
+    "anim": "bob"
+  },
+  "keywords": "contact sheet grid thumbnails overview proof sheet collage"
+}

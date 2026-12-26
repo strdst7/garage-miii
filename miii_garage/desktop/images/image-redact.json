@@ -1,0 +1,12 @@
+{
+  "id": "image-redact",
+  "name": "Blur & Redact",
+  "desc": "Hide faces, names and numbers before sharing",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "blur redact censor hide black out privacy"
+}

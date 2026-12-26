@@ -1,0 +1,12 @@
+{
+  "id": "browser-mockup",
+  "name": "Browser Mockup",
+  "desc": "Put a screenshot in a browser window",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "device",
+    "anim": "bob"
+  },
+  "keywords": "browser mockup mockup device frame screenshot frame"
+}

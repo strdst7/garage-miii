@@ -1,0 +1,12 @@
+{
+  "id": "image-metadata",
+  "name": "Image Metadata",
+  "desc": "Inspect EXIF, camera, GPS and dimensions",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "info",
+    "anim": "pulse"
+  },
+  "keywords": "exif metadata gps location camera iptc"
+}

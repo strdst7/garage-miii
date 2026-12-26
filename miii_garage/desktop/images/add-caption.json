@@ -1,0 +1,12 @@
+{
+  "id": "add-caption",
+  "name": "Add Caption to Image",
+  "desc": "A clean caption bar above or below an image",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "text",
+    "anim": "pulse"
+  },
+  "keywords": "caption image caption bar add caption image with text above screenshot caption"
+}

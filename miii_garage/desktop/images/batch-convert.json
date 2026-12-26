@@ -1,0 +1,12 @@
+{
+  "id": "batch-convert",
+  "name": "Batch Converter",
+  "desc": "Convert many images to one format",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "copy",
+    "anim": "bob"
+  },
+  "keywords": "batch convert bulk convert png to jpg to webp"
+}

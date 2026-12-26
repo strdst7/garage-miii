@@ -1,0 +1,12 @@
+{
+  "id": "image-color-blindness",
+  "name": "Color Blindness Check (Image)",
+  "desc": "Preview a screenshot or chart under four types of color blindness",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "dots",
+    "anim": "fade"
+  },
+  "keywords": "color blind accessibility chart colors"
+}

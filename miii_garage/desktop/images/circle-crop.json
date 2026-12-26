@@ -1,0 +1,12 @@
+{
+  "id": "circle-crop",
+  "name": "Circle Crop",
+  "desc": "Crop to a circle, for avatars and profile photos",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "crop",
+    "anim": "crop"
+  },
+  "keywords": "circle crop round avatar profile picture circular image"
+}

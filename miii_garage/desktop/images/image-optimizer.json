@@ -1,0 +1,12 @@
+{
+  "id": "image-optimizer",
+  "name": "Image Optimizer",
+  "desc": "One-click WebP optimization for the web",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "compress",
+    "anim": "squeeze"
+  },
+  "keywords": "optimize web webp performance lighthouse smaller"
+}

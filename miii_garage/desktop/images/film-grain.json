@@ -1,0 +1,12 @@
+{
+  "id": "film-grain",
+  "name": "Film Grain",
+  "desc": "Add analog grain and noise",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "grain noise film analog"
+}

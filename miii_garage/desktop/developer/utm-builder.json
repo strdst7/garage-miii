@@ -1,0 +1,12 @@
+{
+  "id": "utm-builder",
+  "name": "UTM Link Builder",
+  "desc": "Campaign URLs with utm_source, medium and campaign",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "globe",
+    "anim": "spin"
+  },
+  "keywords": "utm builder campaign url utm generator google analytics tracking link"
+}

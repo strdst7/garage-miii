@@ -1,0 +1,12 @@
+{
+  "id": "blur-image",
+  "name": "Blur Image",
+  "desc": "Blur a whole image (for backgrounds)",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "blur gaussian blur soft background blur"
+}

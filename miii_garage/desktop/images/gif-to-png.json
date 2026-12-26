@@ -1,0 +1,12 @@
+{
+  "id": "gif-to-png",
+  "name": "GIF to PNG",
+  "desc": "Convert GIF images to PNG, one or many",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "play",
+    "anim": "pulse"
+  },
+  "keywords": "gif to png convert gif gif converter"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "batch-compress",
+  "name": "Batch Compressor",
+  "desc": "Compress a whole folder of images",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "compress",
+    "anim": "squeeze"
+  },
+  "keywords": "batch compress bulk compress optimize folder"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "user-agent",
+  "name": "User-Agent Inspector",
+  "desc": "Parse browser, engine, OS and device from a UA string",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "globe",
+    "anim": "spin"
+  },
+  "keywords": "user agent ua browser parse device os"
+}

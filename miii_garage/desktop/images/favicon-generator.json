@@ -1,0 +1,12 @@
+{
+  "id": "favicon-generator",
+  "name": "Favicon Generator",
+  "desc": "favicon.ico, PNG favicons, Apple touch and PWA icons from a logo or letter",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "star",
+    "anim": "twinkle"
+  },
+  "keywords": "favicon favicon.ico favicon generator site icon apple touch icon pwa icons"
+}

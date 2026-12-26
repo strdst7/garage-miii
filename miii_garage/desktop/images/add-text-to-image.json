@@ -1,0 +1,12 @@
+{
+  "id": "add-text-to-image",
+  "name": "Add Text to Image",
+  "desc": "Place text with outline, font and position on a photo",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "text",
+    "anim": "pulse"
+  },
+  "keywords": "add text text on image write on photo text overlay photo text"
+}

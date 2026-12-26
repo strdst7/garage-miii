@@ -1,0 +1,12 @@
+{
+  "id": "color-extractor",
+  "name": "Color Extractor",
+  "desc": "Pull the dominant colors out of an image",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "dots",
+    "anim": "fade"
+  },
+  "keywords": "color extract dominant palette eyedropper swatches"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "image-convert",
+  "name": "Image Converter",
+  "desc": "Convert between PNG, JPEG, WebP and AVIF",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "plain",
+    "anim": "bob"
+  },
+  "keywords": "convert png jpg jpeg webp avif"
+}

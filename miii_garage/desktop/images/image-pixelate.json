@@ -1,0 +1,12 @@
+{
+  "id": "image-pixelate",
+  "name": "Pixelate",
+  "desc": "Pixelate selected areas of an image",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "pixelate mosaic censor hide"
+}

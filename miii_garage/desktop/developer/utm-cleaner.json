@@ -1,0 +1,12 @@
+{
+  "id": "utm-cleaner",
+  "name": "UTM Cleaner",
+  "desc": "Remove UTM campaign parameters from a link",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "globe",
+    "anim": "spin"
+  },
+  "keywords": "utm cleaner remove utm strip utm"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "zip-create",
+  "name": "ZIP Creator",
+  "desc": "Bundle files and folders into a ZIP",
+  "cat": "files",
+  "icon": {
+    "base": "folder",
+    "motif": "zip",
+    "anim": "drop"
+  },
+  "keywords": "zip compress archive bundle create zip download as zip"
+}

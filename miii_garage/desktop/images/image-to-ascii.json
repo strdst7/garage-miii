@@ -1,0 +1,12 @@
+{
+  "id": "image-to-ascii",
+  "name": "Image to ASCII Art",
+  "desc": "Text art from an image, plain, Unicode blocks or coloured HTML",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "text",
+    "anim": "pulse"
+  },
+  "keywords": "ascii art image to text ascii text art unicode art braille art"
+}

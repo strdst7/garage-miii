@@ -1,0 +1,12 @@
+{
+  "id": "batch-rename",
+  "name": "Batch Rename",
+  "desc": "Rename many files with patterns, then download as ZIP",
+  "cat": "files",
+  "icon": {
+    "base": "folder",
+    "motif": "text",
+    "anim": "pulse"
+  },
+  "keywords": "rename batch rename bulk rename numbering pattern find replace filenames"
+}

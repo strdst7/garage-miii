@@ -1,0 +1,12 @@
+{
+  "id": "url-cleaner",
+  "name": "URL Cleaner",
+  "desc": "Strip utm_, fbclid, gclid and other tracking from links",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "globe",
+    "anim": "spin"
+  },
+  "keywords": "clean url remove tracking utm remover fbclid gclid tracking parameters"
+}

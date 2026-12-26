@@ -1,0 +1,12 @@
+{
+  "id": "file-compare",
+  "name": "File Compare",
+  "desc": "Check whether two files are byte-for-byte identical",
+  "cat": "files",
+  "icon": {
+    "base": "folder",
+    "motif": "diff",
+    "anim": "swap"
+  },
+  "keywords": "compare files identical checksum binary diff byte"
+}

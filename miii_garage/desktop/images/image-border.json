@@ -1,0 +1,12 @@
+{
+  "id": "image-border",
+  "name": "Add Border & Frame",
+  "desc": "Borders, padding, shadows and a background around photos",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "crop",
+    "anim": "crop"
+  },
+  "keywords": "border frame padding photo frame shadow mat"
+}

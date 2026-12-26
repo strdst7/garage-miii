@@ -1,0 +1,12 @@
+{
+  "id": "folder-inspector",
+  "name": "Folder Overview",
+  "desc": "Count files by type across a dropped folder",
+  "cat": "files",
+  "icon": {
+    "base": "folder",
+    "motif": "info",
+    "anim": "pulse"
+  },
+  "keywords": "folder file types count overview directory"
+}

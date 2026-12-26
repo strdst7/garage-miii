@@ -1,0 +1,13 @@
+{
+  "id": "zip-tool",
+  "name": "ZIP Extractor",
+  "desc": "Browse a ZIP and extract selected files",
+  "cat": "files",
+  "icon": {
+    "base": "folder",
+    "motif": "unzip",
+    "anim": "out"
+  },
+  "keywords": "zip unzip extract archive open zip",
+  "rank": 1
+}

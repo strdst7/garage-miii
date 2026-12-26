@@ -1,0 +1,12 @@
+{
+  "id": "image-dimensions",
+  "name": "Image Dimensions",
+  "desc": "Width, height, aspect ratio and megapixels",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "resize",
+    "anim": "out"
+  },
+  "keywords": "dimensions size resolution aspect ratio megapixels width height"
+}

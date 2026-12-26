@@ -1,0 +1,12 @@
+{
+  "id": "image-transform",
+  "name": "Rotate, Flip & Crop (Batch)",
+  "desc": "Rotate, flip, crop to a ratio and frame, one image or hundreds",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "crop",
+    "anim": "crop"
+  },
+  "keywords": "batch rotate batch crop batch flip bulk rotate transform images"
+}

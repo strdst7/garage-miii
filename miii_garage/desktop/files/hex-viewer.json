@@ -1,0 +1,12 @@
+{
+  "id": "hex-viewer",
+  "name": "Hex Viewer",
+  "desc": "Raw bytes of any file in hex and ASCII, with search and an inspector",
+  "cat": "files",
+  "icon": {
+    "base": "folder",
+    "motif": "info",
+    "anim": "pulse"
+  },
+  "keywords": "hex viewer hex editor hexdump xxd binary viewer bytes"
+}

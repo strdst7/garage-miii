@@ -1,0 +1,12 @@
+{
+  "id": "app-icon-generator",
+  "name": "App Icon Generator",
+  "desc": "Every iOS and Android launcher icon size from one image",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "star",
+    "anim": "twinkle"
+  },
+  "keywords": "app icon ios icon android icon mipmap launcher icon app store icon"
+}

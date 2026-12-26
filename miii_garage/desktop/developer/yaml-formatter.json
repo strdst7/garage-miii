@@ -1,0 +1,12 @@
+{
+  "id": "yaml-formatter",
+  "name": "YAML Formatter",
+  "desc": "Validate and format YAML, convert to JSON",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "list",
+    "anim": "bars"
+  },
+  "keywords": "yaml yml format validate lint kubernetes"
+}

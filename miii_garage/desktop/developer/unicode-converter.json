@@ -1,0 +1,12 @@
+{
+  "id": "unicode-converter",
+  "name": "Unicode Escape Converter",
+  "desc": "Text ⇄ \\u escapes, code points and back",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "unicode escape \\u code point utf-16 emoji"
+}

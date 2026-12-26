@@ -1,0 +1,12 @@
+{
+  "id": "edge-detection",
+  "name": "Edge Detection",
+  "desc": "Sobel edges: outlines of an image",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "edge detection sobel outline edges line art"
+}

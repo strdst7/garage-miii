@@ -1,0 +1,12 @@
+{
+  "id": "url-encoder",
+  "name": "URL Encoder",
+  "desc": "Percent-encode text and parse query strings",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "url encode percent encoding encodeURIComponent query string uri"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "image-palette",
+  "name": "Palette from Image",
+  "desc": "Turn a photo into a CSS-ready palette",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "dots",
+    "anim": "fade"
+  },
+  "keywords": "palette generator image palette theme from image colors"
+}

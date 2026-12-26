@@ -1,0 +1,12 @@
+{
+  "id": "image-flip",
+  "name": "Image Flipper",
+  "desc": "Mirror an image horizontally or vertically",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "rotate",
+    "anim": "spin"
+  },
+  "keywords": "flip image mirror flip horizontal flip vertical"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "colorize-image",
+  "name": "Colorize Image",
+  "desc": "Tint a whole image with one color",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "colorize tint monotone color overlay"
+}

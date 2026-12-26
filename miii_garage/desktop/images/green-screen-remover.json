@@ -1,0 +1,12 @@
+{
+  "id": "green-screen-remover",
+  "name": "Green Screen Remover",
+  "desc": "Chroma-key green or blue backgrounds with spill suppression",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "sparkle",
+    "anim": "twinkle"
+  },
+  "keywords": "green screen chroma key blue screen key out greenscreen"
+}

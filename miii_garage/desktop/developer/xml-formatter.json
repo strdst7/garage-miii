@@ -1,0 +1,12 @@
+{
+  "id": "xml-formatter",
+  "name": "XML Formatter",
+  "desc": "Pretty-print, minify and validate XML",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "list",
+    "anim": "bars"
+  },
+  "keywords": "xml format pretty print beautify minify sitemap"
+}

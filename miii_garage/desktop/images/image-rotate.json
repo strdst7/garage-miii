@@ -1,0 +1,12 @@
+{
+  "id": "image-rotate",
+  "name": "Image Rotator",
+  "desc": "Rotate, flip and straighten images",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "rotate",
+    "anim": "spin"
+  },
+  "keywords": "rotate flip mirror straighten turn 90 degrees"
+}

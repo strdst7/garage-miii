@@ -1,0 +1,12 @@
+{
+  "id": "image-to-base64",
+  "name": "Image to Base64",
+  "desc": "Encode an image as a Base64 data URI for HTML or CSS",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "image to base64 data uri base64 image inline image img to base64 css background base64"
+}

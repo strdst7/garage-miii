@@ -1,0 +1,12 @@
+{
+  "id": "zip-browser",
+  "name": "Archive Browser",
+  "desc": "Look inside ZIP files without extracting",
+  "cat": "files",
+  "icon": {
+    "base": "folder",
+    "motif": "unzip",
+    "anim": "out"
+  },
+  "keywords": "browse zip list contents preview archive"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "file-inspector",
+  "name": "File Inspector",
+  "desc": "Type, signature, metadata and hex for any file",
+  "cat": "files",
+  "icon": {
+    "base": "folder",
+    "motif": "info",
+    "anim": "pulse"
+  },
+  "keywords": "file metadata mime inspect info hex",
+  "rank": 1
+}

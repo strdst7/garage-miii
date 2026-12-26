@@ -1,0 +1,12 @@
+{
+  "id": "image-effects",
+  "name": "Image Effects",
+  "desc": "21 effects: duotone, halftone, sketch, emboss, edges, posterize and more",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "effects filters photo effects artistic stylize"
+}

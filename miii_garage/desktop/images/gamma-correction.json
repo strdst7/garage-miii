@@ -1,0 +1,12 @@
+{
+  "id": "gamma-correction",
+  "name": "Gamma Correction",
+  "desc": "Brighten or darken midtones",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "gamma midtones levels"
+}

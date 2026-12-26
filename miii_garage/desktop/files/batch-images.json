@@ -1,0 +1,12 @@
+{
+  "id": "batch-images",
+  "name": "Batch Image Processor",
+  "desc": "Resize, convert and compress many images to a ZIP",
+  "cat": "files",
+  "icon": {
+    "base": "folder",
+    "motif": "copy",
+    "anim": "bob"
+  },
+  "keywords": "batch bulk multiple images resize convert"
+}

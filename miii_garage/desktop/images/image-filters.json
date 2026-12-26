@@ -1,0 +1,12 @@
+{
+  "id": "image-filters",
+  "name": "Image Filters",
+  "desc": "Apply film looks like Noir, Warm and Matte",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "filter effects noir vintage black and white sepia"
+}

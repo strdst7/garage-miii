@@ -1,0 +1,12 @@
+{
+  "id": "jpg-to-webp",
+  "name": "JPG to WebP",
+  "desc": "Convert JPG images to WebP, one or many",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "jpg to webp convert jpg jpg converter"
+}

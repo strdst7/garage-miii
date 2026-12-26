@@ -1,0 +1,12 @@
+{
+  "id": "hue-shift",
+  "name": "Hue Shift",
+  "desc": "Rotate every color around the color wheel",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "hue hue shift recolor color change"
+}

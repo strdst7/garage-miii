@@ -1,0 +1,12 @@
+{
+  "id": "duotone-generator",
+  "name": "Duotone Effect",
+  "desc": "Map shadows and highlights to two colors",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "duotone two tone spotify style gradient map"
+}

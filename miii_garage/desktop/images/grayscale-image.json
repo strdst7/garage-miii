@@ -1,0 +1,12 @@
+{
+  "id": "grayscale-image",
+  "name": "Grayscale Image",
+  "desc": "Convert a photo to black and white",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "grayscale black and white monochrome b&w"
+}

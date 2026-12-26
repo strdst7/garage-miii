@@ -1,0 +1,12 @@
+{
+  "id": "image-compare",
+  "name": "Image Compare",
+  "desc": "Compare two images with a slider or difference view",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "diff",
+    "anim": "swap"
+  },
+  "keywords": "compare diff before after difference slider visual regression"
+}

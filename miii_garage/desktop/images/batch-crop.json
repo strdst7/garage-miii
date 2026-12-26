@@ -1,0 +1,12 @@
+{
+  "id": "batch-crop",
+  "name": "Batch Crop to Ratio",
+  "desc": "Crop many images to 1:1, 4:5, 16:9 and more",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "crop",
+    "anim": "crop"
+  },
+  "keywords": "batch crop crop all square crop bulk crop"
+}

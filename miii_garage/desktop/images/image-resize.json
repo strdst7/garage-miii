@@ -1,0 +1,12 @@
+{
+  "id": "image-resize",
+  "name": "Image Resizer",
+  "desc": "Resize by pixels or percentage with aspect lock",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "resize",
+    "anim": "out"
+  },
+  "keywords": "resize scale dimensions width height shrink"
+}

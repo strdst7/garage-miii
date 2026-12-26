@@ -1,0 +1,12 @@
+{
+  "id": "image-to-ico",
+  "name": "Image to ICO",
+  "desc": "Convert PNG, JPG or SVG to a multi-size .ico file",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "star",
+    "anim": "twinkle"
+  },
+  "keywords": "png to ico jpg to ico svg to ico ico converter icon file windows icon"
+}

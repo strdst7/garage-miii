@@ -1,0 +1,12 @@
+{
+  "id": "toml-to-json",
+  "name": "TOML ⇄ JSON Converter",
+  "desc": "Parse, validate and convert TOML configuration files (Cargo, pyproject, wrangler) to JSON and back",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "list",
+    "anim": "bars"
+  },
+  "keywords": "toml to json json to toml toml parser toml validator wrangler toml converter"
+}

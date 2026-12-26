@@ -1,0 +1,12 @@
+{
+  "id": "duplicate-files",
+  "name": "Duplicate File Finder",
+  "desc": "Find identical files by content hash",
+  "cat": "files",
+  "icon": {
+    "base": "folder",
+    "motif": "copy",
+    "anim": "bob"
+  },
+  "keywords": "duplicate files identical same file dedupe hash cleanup"
+}

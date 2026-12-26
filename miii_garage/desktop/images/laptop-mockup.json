@@ -1,0 +1,12 @@
+{
+  "id": "laptop-mockup",
+  "name": "Laptop Mockup",
+  "desc": "Screenshot on a laptop screen",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "device",
+    "anim": "bob"
+  },
+  "keywords": "laptop mockup mockup device frame screenshot frame"
+}

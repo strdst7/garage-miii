@@ -1,0 +1,12 @@
+{
+  "id": "image-split",
+  "name": "Image Splitter",
+  "desc": "Cut an image into a grid of tiles",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "split",
+    "anim": "out"
+  },
+  "keywords": "split slice grid tiles carousel instagram grid"
+}

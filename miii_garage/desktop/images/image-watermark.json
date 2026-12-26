@@ -1,0 +1,12 @@
+{
+  "id": "image-watermark",
+  "name": "Image Watermark",
+  "desc": "Stamp text across one or many images",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "watermark",
+    "anim": "drop"
+  },
+  "keywords": "watermark stamp copyright brand logo protect"
+}

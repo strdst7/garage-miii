@@ -1,0 +1,12 @@
+{
+  "id": "halftone-generator",
+  "name": "Halftone Generator",
+  "desc": "Comic-style dot screens",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "halftone dots comic pop art print effect"
+}

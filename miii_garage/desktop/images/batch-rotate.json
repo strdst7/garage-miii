@@ -1,0 +1,12 @@
+{
+  "id": "batch-rotate",
+  "name": "Batch Rotate",
+  "desc": "Rotate or flip many images at once",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "rotate",
+    "anim": "spin"
+  },
+  "keywords": "batch rotate rotate all bulk rotate"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "image-viewer",
+  "name": "Image Viewer",
+  "desc": "Zoom, pan and flip through images with the keyboard",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "eye",
+    "anim": "blink"
+  },
+  "keywords": "image viewer view image photo viewer zoom preview"
+}

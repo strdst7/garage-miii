@@ -1,0 +1,12 @@
+{
+  "id": "invert-image",
+  "name": "Invert Colors",
+  "desc": "Negative of an image",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "invert negative invert colors"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "unicode-inspector",
+  "name": "Unicode Character Inspector",
+  "desc": "Code point, UTF-8/16 bytes and type of every character",
+  "cat": "developer",
+  "icon": {
+    "base": "code",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "unicode character inspect invisible utf-8 bytes emoji"
+}

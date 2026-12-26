@@ -1,0 +1,12 @@
+{
+  "id": "image-combine",
+  "name": "Image Combiner",
+  "desc": "Join images side by side or stacked",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "merge",
+    "anim": "in"
+  },
+  "keywords": "combine merge images stitch join side by side collage"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "avif-to-png",
+  "name": "AVIF to PNG",
+  "desc": "Convert AVIF images to PNG, one or many",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "swap",
+    "anim": "swap"
+  },
+  "keywords": "avif to png convert avif avif converter"
+}

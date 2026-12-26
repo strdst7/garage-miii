@@ -1,0 +1,12 @@
+{
+  "id": "emboss-image",
+  "name": "Emboss Effect",
+  "desc": "Raised relief look",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "swatch",
+    "anim": "pulse"
+  },
+  "keywords": "emboss relief 3d effect"
+}

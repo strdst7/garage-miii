@@ -1,0 +1,12 @@
+{
+  "id": "image-crop",
+  "name": "Image Cropper",
+  "desc": "Crop to any aspect ratio, then export",
+  "cat": "images",
+  "icon": {
+    "base": "img",
+    "motif": "crop",
+    "anim": "crop"
+  },
+  "keywords": "crop trim cut aspect ratio square instagram"
+}
