@@ -135,7 +135,7 @@ html[data-theme="dark"] .gm-chip { color: #6ee7a8; }
 /* the artwork moves and changes colour, the tinted tile underneath stays put */
 .gm-icon-glyph svg, .gm-icon-glyph svg * { transform-box: fill-box; }
 
-/* Image Studio + Images — the picture itself changes colour: white → black → green → blue → white */
+/* ---------- colour cycle: every icon glyph changes colour white → black → green → blue → white ---------- */
 @keyframes gm-ink {
   0%, 10% { color: #ffffff; }
   22%, 32% { color: #111318; }
@@ -143,7 +143,16 @@ html[data-theme="dark"] .gm-chip { color: #6ee7a8; }
   66%, 76% { color: #7dd3fc; }
   88%, 100% { color: #ffffff; }
 }
-.gm-icon-glyph[data-anim="ink"] svg { animation: gm-ink 7s ease-in-out var(--d, 0s) infinite; }
+/* tiles whose own background is near-black skip the black beat so the strokes stay readable */
+@keyframes gm-ink-light {
+  0%, 10% { color: #ffffff; }
+  22%, 32% { color: #38bdf8; }
+  44%, 54% { color: #34d399; }
+  66%, 76% { color: #fde047; }
+  88%, 100% { color: #ffffff; }
+}
+.gm-icon-glyph { animation: gm-ink 7s ease-in-out var(--d, 0s) infinite; }
+.gm-icon-glyph[data-dark="1"] { animation: gm-ink-light 7s ease-in-out var(--d, 0s) infinite; }
 .gm-icon-glyph[data-anim="ink"] .gm-fx {
   background: linear-gradient(110deg, transparent 40%, rgba(255, 255, 255, 0.45) 50%, transparent 60%);
   transform: translateX(-130%); animation: gm-sweep 7s ease-in-out var(--d, 0s) infinite;

@@ -68,11 +68,11 @@
     { id: "business", name: "Business", tag: "", icon: "business", tint: "#A97742", anim: "lift", route: "/business/" },
     { id: "social", name: "Social", tag: "", icon: "social", tint: "#D6337F", anim: "net", route: "/social/" },
     { id: "security", name: "Security", tag: "", icon: "security", tint: "#128A9C", anim: "shield", route: "/security/" },
-    { id: "all-tools", name: "All Tools", tag: "565", icon: "grid", tint: "#111318", anim: "cells", route: "/all-tools/", dock: true },
+    { id: "all-tools", name: "All Tools", tag: "565", icon: "grid", tint: "#111318", anim: "cells", route: "/all-tools/", dock: true, dark: true },
     { id: "favorites", name: "Favorites", tag: "", icon: "star", tint: "#B45309", anim: "twinkle", route: "/favorites/", minor: true },
-    { id: "recent", name: "Recent", tag: "", icon: "clock", tint: "#475569", anim: "tick", route: "/recent/", minor: true },
+    { id: "recent", name: "Recent", tag: "", icon: "clock", tint: "#475569", anim: "tick", route: "/recent/", minor: true, dark: true },
     { id: "settings", name: "Settings", tag: "", icon: "gear", tint: "#64748B", anim: "spin", route: "/settings/", minor: true },
-    { id: "home", name: "Classic Home", tag: "", icon: "home", tint: "#111318", anim: "lift", route: "/home/", minor: true },
+    { id: "home", name: "Classic Home", tag: "", icon: "home", tint: "#111318", anim: "lift", route: "/home/", minor: true, dark: true },
   ];
   const appById = Object.fromEntries(APPS.map((a) => [a.id, a]));
   const TINTS = { images: "#4D6FFF", pdf: "#FF6B5E", data: "#5E8A1E", developer: "#6D5BD0", text: "#D9A400", design: "#D6538F", files: "#1E9E6A", utilities: "#D97A16", business: "#A97742", social: "#D6337F", security: "#128A9C", media: "#E35BFF", wasm: "#0EA5E9" };
@@ -90,7 +90,7 @@
       b.dataset.anim = a.anim || "lift";
       b.title = a.tag ? `${a.name} · ${a.tag}` : a.name;
       b.style.setProperty("--d", (i * 0.19).toFixed(2) + "s");
-      b.innerHTML = `<span class="gm-icon-glyph" data-anim="${a.anim || "lift"}" style="--tint:${a.tint};--d:${(i * 0.19).toFixed(2)}s">${artSvg(a)}<i class="gm-fx" aria-hidden="true"></i></span><span class="gm-icon-name">${esc(a.name)}</span>${a.tag ? `<small>${esc(a.tag)}</small>` : ""}`;
+      b.innerHTML = `<span class="gm-icon-glyph" data-anim="${a.anim || "lift"}" style="--tint:${a.tint};--d:${(i * 0.19).toFixed(2)}s"${a.dark ? ' data-dark="1"' : ""}>${artSvg(a)}<i class="gm-fx" aria-hidden="true"></i></span><span class="gm-icon-name">${esc(a.name)}</span>${a.tag ? `<small>${esc(a.tag)}</small>` : ""}`;
       frag.appendChild(b);
     });
     iconHost.appendChild(frag);
