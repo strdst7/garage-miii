@@ -152,9 +152,35 @@ urls = "".join(
 (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {PREFIX}sitemap-0.xml\n", encoding="utf8")
 (OUT / ".nojekyll").write_text("", encoding="utf8")
 
+# ---------- /<category>/<tool>/ redirects ----------
+# Older links used /pdf/pdf-merge/ (category folder + tool). The canonical page is
+# /tools/pdf-merge/, so emit a tiny redirect stub instead of a Jekyll 404.
+_tools = json.loads((SITE / "search-index.json").read_text(encoding="utf8"))
+_red = 0
+for _t in _tools:
+    _cat, _tid = _t.get("c"), _t.get("id")
+    if not _cat or not _tid or not (OUT / _cat).is_dir():
+        continue
+    _stub = OUT / _cat / _tid / "index.html"
+    if _stub.exists():
+        continue
+    _stub.parent.mkdir(parents=True, exist_ok=True)
+    _target = PREFIX + "tools/" + _tid + "/"
+    _stub.write_text(
+        "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\">"
+        "<title>Redirecting…</title>"
+        f"<link rel=\"canonical\" href=\"{_target}\">"
+        f"<meta http-equiv=\"refresh\" content=\"0; url={_target}\">"
+        f"<script>location.replace({json.dumps(_target)});</script></head>"
+        f"<body><p>This tool lives at <a href=\"{_target}\">{_target}</a>.</p></body></html>",
+        encoding="utf8",
+    )
+    _red += 1
+
 total = sum(1 for _ in OUT.rglob("*") if _.is_file())
 size = sum(_.stat().st_size for _ in OUT.rglob("*") if _.is_file())
 print(f"GitHub Pages build: {OUT}")
 print(f"  base path : {PREFIX}")
 print(f"  files     : {total} ({size / 1048576:.1f} MB), html {counts['html']}, css {counts['css']}, js {counts['js']}, txt {counts['txt']}")
+print(f"  redirects : {_red} /<category>/<tool>/ stubs")
 print(f"  routes    : {len(routes)} in sitemap-0.xml")
