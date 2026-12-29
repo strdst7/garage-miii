@@ -41,6 +41,8 @@ def rewrite_html(text):
     text = text.replace("url(/", "url(" + PREFIX)
     # drop the Cloudflare RUM beacon (it posts to /cdn-cgi/rum, which only exists on Cloudflare)
     text = re.sub(r'<script[^>]*static\.cloudflareinsights\.com[^>]*>.*?</script>', "", text, flags=re.S)
+    text = re.sub(r'<script id="telemetry-config".*?</script>', "", text, flags=re.S)
+    text = re.sub(r'<script[^>]*src="/telemetry\.js"[^>]*>\s*</script>', "", text)
     if "<head>" in text and "__GM_BASE__" not in text:
         text = text.replace("<head>", "<head>" + INJECT, 1)
     else:

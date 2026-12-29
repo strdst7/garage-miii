@@ -24,6 +24,12 @@ def _load_tools():
 TOOLS = _load_tools()
 TICONS = json.load(open(ROOT / "remake" / "tool-icons.json"))
 BASE = (SITE / "home" / "index.html").read_text(encoding="utf8")
+# Strip the analytics tags the original site shipped (GA4 / Clarity / PostHog via
+# telemetry.js, plus the Cloudflare RUM beacon) — Garage Miii runs nothing third-party.
+for _pat in (r'<script id="telemetry-config".*?</script>',
+             r'<script[^>]*src="/telemetry\.js"[^>]*>\s*</script>',
+             r'<script[^>]*static\.cloudflareinsights\.com[^>]*>.*?</script>'):
+    BASE = re.sub(_pat, "", BASE, flags=re.S)
 
 BRAND = "Garage Miii"
 SITE_DESC = ("563 free local browser tools for PDFs, images, video, audio, design, "
