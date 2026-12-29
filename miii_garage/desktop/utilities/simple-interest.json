@@ -5,8 +5,10 @@
   "cat": "utilities",
   "icon": {
     "base": "dial",
-    "motif": "percent",
-    "anim": "pulse"
+    "motif": "percent2",
+    "anim": "bars",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"14\" rx=\"4.5\"/><circle cx=\"19\" cy=\"19\" r=\"2.6\"/><circle cx=\"29\" cy=\"29\" r=\"2.6\"/><path d=\"M30 17l-12 14\"/>",
+    "accent": "none"
   },
   "keywords": "simple interest interest principal loan"
 }

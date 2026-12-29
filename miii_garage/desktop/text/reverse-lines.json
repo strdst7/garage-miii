@@ -5,8 +5,10 @@
   "cat": "text",
   "icon": {
     "base": "page",
-    "motif": "sort",
-    "anim": "bob"
+    "motif": "undoarrow",
+    "anim": "turn",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><path d=\"M30 24a6 6 0 10-6 6\"/><path d=\"M30 18v6h-6\"/><path d=\"M16 17h16M16 24h16M16 31h16\"/><path d=\"M19 17v14\" stroke-dasharray=\"1 3\"/>",
+    "accent": "none"
   },
   "keywords": "reverse lines flip invert order"
 }

@@ -5,8 +5,10 @@
   "cat": "data",
   "icon": {
     "base": "table",
-    "motif": "filter",
-    "anim": "squeeze"
+    "motif": "sortaz",
+    "anim": "swap",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"11\" rx=\"2\"/><path d=\"M26 30h14M26 33.5h14M33 26v11\"/><path d=\"M17 17v14M14 28l3 3 3-3\"/><path d=\"M24 18h9M24 24h7M24 30h5\"/>",
+    "accent": "none"
   },
   "keywords": "sort filter search rows query data sorter data filter"
 }

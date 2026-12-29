@@ -5,8 +5,10 @@
   "cat": "media",
   "icon": {
     "base": "media",
-    "motif": "wave",
-    "anim": "eq"
+    "motif": "arrowback",
+    "anim": "turn",
+    "svg": "<rect x=\"25\" y=\"26\" width=\"16\" height=\"11\" rx=\"2.5\"/><path d=\"M25 29.6h16\" stroke-dasharray=\"1 2.4\"/><path d=\"M34 24H16M21 19l-5 5 5 5\"/>",
+    "accent": "none"
   },
   "keywords": "reverse audio backwards reverse sound backmasking"
 }

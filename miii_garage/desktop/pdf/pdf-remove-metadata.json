@@ -5,8 +5,10 @@
   "cat": "pdf",
   "icon": {
     "base": "page",
-    "motif": "info",
-    "anim": "pulse"
+    "motif": "inspect",
+    "anim": "wipe",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><circle cx=\"22\" cy=\"22\" r=\"6.5\"/><path d=\"M27 27l5.5 5.5\"/><path d=\"M19 22h6M22 19v6\"/><path d=\"M31 31l6 6M37 31l-6 6\"/>",
+    "accent": "xmark"
   },
   "keywords": "remove metadata strip anonymize privacy clean pdf"
 }

@@ -6,7 +6,9 @@
   "icon": {
     "base": "page",
     "motif": "calendar",
-    "anim": "drop"
+    "anim": "tick",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><rect x=\"15\" y=\"13\" width=\"18\" height=\"17\" rx=\"2.5\"/><path d=\"M15 19h18M20 10v5M28 10v5M18 24h3M24 24h3M18 27h3\"/>",
+    "accent": "none"
   },
   "keywords": "date stamp add date dated pdf"
 }

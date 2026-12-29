@@ -5,8 +5,10 @@
   "cat": "media",
   "icon": {
     "base": "media",
-    "motif": "wave",
-    "anim": "eq"
+    "motif": "tuning",
+    "anim": "wiggle",
+    "svg": "<rect x=\"25\" y=\"26\" width=\"16\" height=\"11\" rx=\"2.5\"/><path d=\"M25 29.6h16\" stroke-dasharray=\"1 2.4\"/><path d=\"M17 24a7 7 0 0114 0M20 24a4 4 0 018 0\"/><path d=\"M24 31v3\"/>",
+    "accent": "none"
   },
   "keywords": "pitch shift change key transpose pitch changer semitones voice changer"
 }

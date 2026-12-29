@@ -5,8 +5,10 @@
   "cat": "utilities",
   "icon": {
     "base": "dial",
-    "motif": "text",
-    "anim": "pulse"
+    "motif": "words",
+    "anim": "draw",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"14\" rx=\"4.5\"/><path d=\"M14 24h20\"/><path d=\"M17 20l-3 4 3 4M31 20l3 4-3 4\"/><path d=\"M24 17v14\" stroke-dasharray=\"1 4\"/><circle cx=\"24\" cy=\"24\" r=\"9\"/><path d=\"M24 18v12M21 21h4.5a2 2 0 010 4H22a2 2 0 000 4h5\"/>",
+    "accent": "none"
   },
   "keywords": "cheque writer check writer amount in words dollars in words invoice amount words"
 }

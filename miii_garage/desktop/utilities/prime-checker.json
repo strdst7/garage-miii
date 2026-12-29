@@ -5,8 +5,10 @@
   "cat": "utilities",
   "icon": {
     "base": "dial",
-    "motif": "calc",
-    "anim": "pulse"
+    "motif": "num",
+    "anim": "pop",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"14\" rx=\"4.5\"/><path d=\"M17 31h5M19.5 20v11M27 20h4a3 3 0 010 6h-4v5h5\"/><path d=\"M31 33l2.5 2.5 5-6\"/>",
+    "accent": "check"
   },
   "keywords": "prime factorization factors composite"
 }

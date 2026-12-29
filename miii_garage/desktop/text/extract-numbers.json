@@ -5,8 +5,10 @@
   "cat": "text",
   "icon": {
     "base": "page",
-    "motif": "search",
-    "anim": "peek"
+    "motif": "numbers",
+    "anim": "pop",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><path d=\"M15 18h6M18 18v12\"/><circle cx=\"27\" cy=\"21\" r=\"3\"/><circle cx=\"27\" cy=\"29\" r=\"3\"/><path d=\"M33 24h.1\"/><path d=\"M30 33h8M34 29l4 4-4 4\"/>",
+    "accent": "arrow"
   },
   "keywords": "extract numbers find numbers digits"
 }

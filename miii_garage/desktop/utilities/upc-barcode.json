@@ -5,8 +5,10 @@
   "cat": "utilities",
   "icon": {
     "base": "dial",
-    "motif": "barcode",
-    "anim": "bars"
+    "motif": "twobars",
+    "anim": "bars",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"14\" rx=\"4.5\"/><rect x=\"15\" y=\"18\" width=\"9\" height=\"14\" rx=\"1.5\"/><rect x=\"26\" y=\"18\" width=\"7\" height=\"14\" rx=\"1.5\"/><path d=\"M18 24v.1M29 24v.1\"/><path d=\"M31 34h4M33 31v6M37 37h.1\"/>",
+    "accent": "num"
   },
   "keywords": "upc upc-a barcode retail"
 }

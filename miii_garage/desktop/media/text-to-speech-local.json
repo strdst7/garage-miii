@@ -5,8 +5,10 @@
   "cat": "media",
   "icon": {
     "base": "media",
-    "motif": "play",
-    "anim": "pulse"
+    "motif": "speaker",
+    "anim": "pulse",
+    "svg": "<rect x=\"25\" y=\"26\" width=\"16\" height=\"11\" rx=\"2.5\"/><path d=\"M25 29.6h16\" stroke-dasharray=\"1 2.4\"/><path d=\"M17 21h4l5-4v14l-5-4h-4z\"/><path d=\"M30 20a6 6 0 010 8M33 17a10 10 0 010 14\"/><path d=\"M32 30l6 3.5-6 3.5z\"/>",
+    "accent": "play2"
   },
   "keywords": "text to speech browser offline tts reader read text aloud web speech api reader"
 }

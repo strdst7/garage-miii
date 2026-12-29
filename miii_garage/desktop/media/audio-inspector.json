@@ -5,8 +5,10 @@
   "cat": "media",
   "icon": {
     "base": "media",
-    "motif": "info",
-    "anim": "pulse"
+    "motif": "wavebar",
+    "anim": "peek",
+    "svg": "<rect x=\"25\" y=\"26\" width=\"16\" height=\"11\" rx=\"2.5\"/><path d=\"M25 29.6h16\" stroke-dasharray=\"1 2.4\"/><path d=\"M15 24v.1M19 18v12M23 14v20M27 20v8M31 22v4\"/><circle cx=\"22\" cy=\"22\" r=\"6.5\"/><path d=\"M27 27l5.5 5.5\"/><path d=\"M19 22h6M22 19v6\"/>",
+    "accent": "none"
   },
   "keywords": "audio metadata mp3 wav duration sample rate",
   "rank": 1

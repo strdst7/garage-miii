@@ -4,9 +4,11 @@
   "desc": "Compare a moment across time zones",
   "cat": "utilities",
   "icon": {
-    "base": "dial",
-    "motif": "clock",
-    "anim": "tick"
+    "base": "clock",
+    "motif": "world",
+    "anim": "swap",
+    "svg": "<circle cx=\"35\" cy=\"35\" r=\"7.5\"/><path d=\"M35 31v4l2.6 1.6\"/><circle cx=\"24\" cy=\"24\" r=\"9\"/><path d=\"M15 24h18M24 15v18\"/><path d=\"M30 32h8l-3-3M38 36h-8l3 3\"/>",
+    "accent": "swap"
   },
   "keywords": "time zone timezone world clock utc meeting planner convert time"
 }

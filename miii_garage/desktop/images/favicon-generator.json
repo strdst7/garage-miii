@@ -4,9 +4,11 @@
   "desc": "favicon.ico, PNG favicons, Apple touch and PWA icons from a logo or letter",
   "cat": "images",
   "icon": {
-    "base": "img",
+    "base": "window",
     "motif": "star",
-    "anim": "twinkle"
+    "anim": "pop",
+    "svg": "<rect x=\"25\" y=\"26\" width=\"16\" height=\"12\" rx=\"2\"/><path d=\"M25 29.5h16\"/><circle cx=\"27.6\" cy=\"27.8\" r=\".8\" fill=\"currentColor\"/><path d=\"M24 15l2.6 5.6 6 .7-4.4 4.1 1.2 5.9-5.4-3.1-5.4 3.1 1.2-5.9-4.4-4.1 6-.7z\"/>",
+    "accent": "none"
   },
   "keywords": "favicon favicon.ico favicon generator site icon apple touch icon pwa icons"
 }

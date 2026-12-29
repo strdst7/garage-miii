@@ -5,8 +5,10 @@
   "cat": "text",
   "icon": {
     "base": "page",
-    "motif": "text",
-    "anim": "pulse"
+    "motif": "typeonly",
+    "anim": "pop",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><path d=\"M18 30V20h12M20 30h8\"/><path d=\"M30 24v.1\"/><path d=\"M34 29l1.6 3.4 3.4.6-2.5 2.4.6 3.4-3.1-1.7-3.1 1.7.6-3.4-2.5-2.4 3.4-.6z\"/>",
+    "accent": "star"
   },
   "keywords": "small caps tiny text small capitals"
 }

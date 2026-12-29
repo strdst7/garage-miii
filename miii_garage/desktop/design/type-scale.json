@@ -5,8 +5,10 @@
   "cat": "design",
   "icon": {
     "base": "palette",
-    "motif": "ruler",
-    "anim": "out"
+    "motif": "type",
+    "anim": "bars",
+    "svg": "<path d=\"M31 25c4 0 6.5 2.6 6.5 6 0 1.8-1.2 2.4-2.6 2.4h-1.3a1.4 1.4 0 000 2.8c.5 1.4-.4 2.4-2.2 2.4-3.8 0-6.5-2.8-6.5-6C25 28 27.5 25 31 25z\"/><path d=\"M15 32l8-17 8 17M18 26h10\"/><circle cx=\"32\" cy=\"30\" r=\"4\"/><path d=\"M35 33l4 4\"/><path d=\"M29 33h9v4h-9z\"/><path d=\"M31.5 33v2M34 33v3M36.5 33v2\"/>",
+    "accent": "ruler"
   },
   "keywords": "typography type scale font size modular scale css rem"
 }

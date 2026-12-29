@@ -6,7 +6,9 @@
   "icon": {
     "base": "page",
     "motif": "rotate",
-    "anim": "spin"
+    "anim": "spin",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><path d=\"M31 24a7 7 0 10-3 6\"/><path d=\"M31 18v6h-6\"/>",
+    "accent": "none"
   },
   "keywords": "rotate pdf turn pages landscape upside down"
 }

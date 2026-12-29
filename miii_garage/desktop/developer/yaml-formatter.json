@@ -4,9 +4,11 @@
   "desc": "Validate and format YAML, convert to JSON",
   "cat": "developer",
   "icon": {
-    "base": "code",
-    "motif": "list",
-    "anim": "bars"
+    "base": "brace",
+    "motif": "list2",
+    "anim": "draw",
+    "svg": "<path d=\"M30 27c-2 0-2 2-2 3.5s-.5 2.5-2 2.5 2 1 2 2.5 0 3.5 2 3.5\"/><path d=\"M17 18h14M17 24h14M17 30h9\"/><path d=\"M14 18h.1M14 24h.1M14 30h.1\" stroke-width=\"2.4\"/>",
+    "accent": "none"
   },
   "keywords": "yaml yml format validate lint kubernetes"
 }

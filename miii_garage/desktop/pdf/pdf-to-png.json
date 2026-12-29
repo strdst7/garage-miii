@@ -5,8 +5,10 @@
   "cat": "pdf",
   "icon": {
     "base": "page",
-    "motif": "swap",
-    "anim": "swap"
+    "motif": "arrow-png",
+    "anim": "swap",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><rect x=\"18\" y=\"18\" width=\"12\" height=\"12\" rx=\"2\"/><path d=\"M30 22h6v6h-4l-2 2\"/><path d=\"M30 32h8l-3-3M38 36h-8l3 3\"/>",
+    "accent": "swap"
   },
   "keywords": "pdf to png convert pdf"
 }

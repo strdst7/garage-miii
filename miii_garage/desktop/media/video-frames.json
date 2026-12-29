@@ -5,8 +5,10 @@
   "cat": "media",
   "icon": {
     "base": "media",
-    "motif": "camera",
-    "anim": "pulse"
+    "motif": "thumbnail",
+    "anim": "pop",
+    "svg": "<rect x=\"25\" y=\"26\" width=\"16\" height=\"11\" rx=\"2.5\"/><path d=\"M25 29.6h16\" stroke-dasharray=\"1 2.4\"/><rect x=\"13\" y=\"16\" width=\"9\" height=\"7\" rx=\"1.5\"/><rect x=\"26\" y=\"16\" width=\"9\" height=\"7\" rx=\"1.5\"/><rect x=\"13\" y=\"26\" width=\"9\" height=\"7\" rx=\"1.5\"/><rect x=\"26\" y=\"26\" width=\"9\" height=\"7\" rx=\"1.5\"/><path d=\"M30 33h8M34 29l4 4-4 4\"/>",
+    "accent": "arrow"
   },
   "keywords": "frames extract frames still screenshot video png from video frame grabber",
   "rank": 1

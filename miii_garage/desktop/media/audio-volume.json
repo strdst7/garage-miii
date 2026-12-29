@@ -5,8 +5,10 @@
   "cat": "media",
   "icon": {
     "base": "media",
-    "motif": "wave",
-    "anim": "eq"
+    "motif": "volume",
+    "anim": "pulse",
+    "svg": "<rect x=\"25\" y=\"26\" width=\"16\" height=\"11\" rx=\"2.5\"/><path d=\"M25 29.6h16\" stroke-dasharray=\"1 2.4\"/><path d=\"M17 21h3l4-3v12l-4-3h-3z\"/><path d=\"M28 21a5 5 0 010 6\" /><path d=\"M31 18a9 9 0 010 12\" stroke-dasharray=\"2 2\"/>",
+    "accent": "none"
   },
   "keywords": "volume louder quieter gain normalize amplify"
 }

@@ -5,8 +5,10 @@
   "cat": "social",
   "icon": {
     "base": "bubble",
-    "motif": "image",
-    "anim": "pulse"
+    "motif": "frame",
+    "anim": "pop",
+    "svg": "<path d=\"M28 26h12a2.5 2.5 0 012.5 2.5v6a2.5 2.5 0 01-2.5 2.5h-5l-5 4v-4h-2a2.5 2.5 0 01-2.5-2.5v-6A2.5 2.5 0 0128 26z\"/><rect x=\"15\" y=\"15\" width=\"18\" height=\"18\" rx=\"6\"/>",
+    "accent": "none"
   },
   "keywords": "twitter x tweet image social post template"
 }

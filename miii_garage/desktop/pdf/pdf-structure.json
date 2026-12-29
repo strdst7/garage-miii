@@ -5,8 +5,10 @@
   "cat": "pdf",
   "icon": {
     "base": "page",
-    "motif": "info",
-    "anim": "pulse"
+    "motif": "tree",
+    "anim": "peek",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><path d=\"M15 17h5M15 24h5M15 31h5\"/><path d=\"M24 17h9M24 24h9M24 31h9\" /><path d=\"M20 17v14\" stroke-dasharray=\"1 3\"/>",
+    "accent": "none"
   },
   "keywords": "pdf structure pdf info inspect pdf pdf details"
 }

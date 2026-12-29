@@ -5,8 +5,10 @@
   "cat": "text",
   "icon": {
     "base": "page",
-    "motif": "filter",
-    "anim": "squeeze"
+    "motif": "dots",
+    "anim": "peek",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><circle cx=\"18\" cy=\"19\" r=\"2\"/><circle cx=\"24\" cy=\"24\" r=\"2\"/><circle cx=\"30\" cy=\"29\" r=\"2\"/><circle cx=\"30\" cy=\"19\" r=\"2\"/><circle cx=\"18\" cy=\"29\" r=\"2\"/><path d=\"M30 34c1.5-2.5 5-2.5 7 0-2 2.5-5.5 2.5-7 0z\"/><circle cx=\"33.5\" cy=\"34\" r=\"1.2\"/>",
+    "accent": "eye2"
   },
   "keywords": "whitespace invisible characters zero width nbsp tabs hidden characters"
 }

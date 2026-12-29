@@ -5,8 +5,10 @@
   "cat": "images",
   "icon": {
     "base": "img",
-    "motif": "swatch",
-    "anim": "pulse"
+    "motif": "pen",
+    "anim": "draw",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"11\" rx=\"2.5\"/><circle cx=\"30\" cy=\"30\" r=\"1.4\"/><path d=\"M16 33l2.5-7 9.5-9.5 4 4-9.5 9.5z\"/><path d=\"M28 17.5l4 4\"/><path d=\"M16 33l6-1\"/>",
+    "accent": "none"
   },
   "keywords": "sketch pencil drawing photo to sketch line drawing"
 }

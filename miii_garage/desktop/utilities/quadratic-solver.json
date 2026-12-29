@@ -5,8 +5,10 @@
   "cat": "utilities",
   "icon": {
     "base": "dial",
-    "motif": "calc",
-    "anim": "pulse"
+    "motif": "bezier",
+    "anim": "draw",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"14\" rx=\"4.5\"/><path d=\"M15 31c8 0 6-14 18-14\"/><circle cx=\"15\" cy=\"31\" r=\"2\"/><circle cx=\"33\" cy=\"17\" r=\"2\"/><path d=\"M31 33l2.5 2.5 5-6\"/>",
+    "accent": "check"
   },
   "keywords": "quadratic equation roots solver discriminant"
 }

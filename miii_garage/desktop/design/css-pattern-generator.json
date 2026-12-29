@@ -5,8 +5,10 @@
   "cat": "design",
   "icon": {
     "base": "palette",
-    "motif": "swatch",
-    "anim": "pulse"
+    "motif": "tiles",
+    "anim": "fade",
+    "svg": "<path d=\"M31 25c4 0 6.5 2.6 6.5 6 0 1.8-1.2 2.4-2.6 2.4h-1.3a1.4 1.4 0 000 2.8c.5 1.4-.4 2.4-2.2 2.4-3.8 0-6.5-2.8-6.5-6C25 28 27.5 25 31 25z\"/><rect x=\"15\" y=\"15\" width=\"7\" height=\"7\"/><rect x=\"26\" y=\"15\" width=\"7\" height=\"7\"/><rect x=\"15\" y=\"26\" width=\"7\" height=\"7\"/><rect x=\"26\" y=\"26\" width=\"7\" height=\"7\"/><path d=\"M22 18.5h4M18.5 22v4\" stroke-dasharray=\"1 2\"/>",
+    "accent": "none"
   },
   "keywords": "css pattern css background repeating gradient stripes css"
 }

@@ -5,8 +5,10 @@
   "cat": "social",
   "icon": {
     "base": "bubble",
-    "motif": "eye",
-    "anim": "blink"
+    "motif": "serp",
+    "anim": "peek",
+    "svg": "<path d=\"M28 26h12a2.5 2.5 0 012.5 2.5v6a2.5 2.5 0 01-2.5 2.5h-5l-5 4v-4h-2a2.5 2.5 0 01-2.5-2.5v-6A2.5 2.5 0 0128 26z\"/><rect x=\"13\" y=\"16\" width=\"22\" height=\"16\" rx=\"2.5\"/><path d=\"M17 21h9l-3-3M26 27h-9l3 3\"/><path d=\"M30 34c1.5-2.5 5-2.5 7 0-2 2.5-5.5 2.5-7 0z\"/><circle cx=\"33.5\" cy=\"34\" r=\"1.2\"/>",
+    "accent": "eye2"
   },
   "keywords": "meta tag preview google serp simulator og tag generator open graph preview twitter card preview title tag checker",
   "rank": 1

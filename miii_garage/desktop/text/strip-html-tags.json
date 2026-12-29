@@ -5,8 +5,10 @@
   "cat": "text",
   "icon": {
     "base": "page",
-    "motif": "filter",
-    "anim": "squeeze"
+    "motif": "notrans",
+    "anim": "wipe",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><rect x=\"15\" y=\"15\" width=\"16\" height=\"16\" rx=\"3\"/><path d=\"M26 15L15 26\"/><path d=\"M38 33h-8M34 29l-4 4 4 4\"/>",
+    "accent": "arrowback"
   },
   "keywords": "strip html remove tags html to text"
 }

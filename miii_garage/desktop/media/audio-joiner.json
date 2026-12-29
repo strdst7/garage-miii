@@ -5,8 +5,10 @@
   "cat": "media",
   "icon": {
     "base": "media",
-    "motif": "swap",
-    "anim": "swap"
+    "motif": "merge2",
+    "anim": "in",
+    "svg": "<rect x=\"25\" y=\"26\" width=\"16\" height=\"11\" rx=\"2.5\"/><path d=\"M25 29.6h16\" stroke-dasharray=\"1 2.4\"/><path d=\"M13 18h6v13h-6z\"/><path d=\"M20 21h5v9h-5z\"/><path d=\"M29 18h6v13h-6z\"/><path d=\"M18.5 24h7M23 21l3 3-3 3\"/>",
+    "accent": "none"
   },
   "keywords": "join audio merge audio combine mp3 audio merger concatenate crossfade"
 }

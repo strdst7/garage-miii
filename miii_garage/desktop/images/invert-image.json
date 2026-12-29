@@ -5,8 +5,10 @@
   "cat": "images",
   "icon": {
     "base": "img",
-    "motif": "swatch",
-    "anim": "pulse"
+    "motif": "halfcircle",
+    "anim": "turn",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"11\" rx=\"2.5\"/><circle cx=\"30\" cy=\"30\" r=\"1.4\"/><circle cx=\"24\" cy=\"24\" r=\"9\"/><path d=\"M24 15a9 9 0 010 18z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M30 33h8M32 31l-2 2 2 2M36 31l2 2-2 2\"/>",
+    "accent": "arrowsboth"
   },
   "keywords": "invert negative invert colors"
 }

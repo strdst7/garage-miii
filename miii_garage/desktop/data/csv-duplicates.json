@@ -5,8 +5,10 @@
   "cat": "data",
   "icon": {
     "base": "table",
-    "motif": "copy",
-    "anim": "bob"
+    "motif": "dupes",
+    "anim": "shake",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"11\" rx=\"2\"/><path d=\"M26 30h14M26 33.5h14M33 26v11\"/><rect x=\"15\" y=\"15\" width=\"11\" height=\"14\" rx=\"1.5\"/><rect x=\"22\" y=\"19\" width=\"11\" height=\"14\" rx=\"1.5\"/><path d=\"M19 20h4M19 24h4\"/><path d=\"M31 31l6 6M37 31l-6 6\"/>",
+    "accent": "xmark"
   },
   "keywords": "duplicates dedupe unique rows duplicate finder"
 }

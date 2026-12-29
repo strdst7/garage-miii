@@ -5,8 +5,10 @@
   "cat": "social",
   "icon": {
     "base": "bubble",
-    "motif": "hash",
-    "anim": "pulse"
+    "motif": "textlines",
+    "anim": "draw",
+    "svg": "<path d=\"M28 26h12a2.5 2.5 0 012.5 2.5v6a2.5 2.5 0 01-2.5 2.5h-5l-5 4v-4h-2a2.5 2.5 0 01-2.5-2.5v-6A2.5 2.5 0 0128 26z\"/><path d=\"M16 20h16M16 24h16M16 28h10\"/><path d=\"M30 33h8M34 29l4 4-4 4\"/>",
+    "accent": "arrow"
   },
   "keywords": "line break instagram line break paragraph blank line spacing"
 }

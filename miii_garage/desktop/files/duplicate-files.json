@@ -5,8 +5,10 @@
   "cat": "files",
   "icon": {
     "base": "folder",
-    "motif": "copy",
-    "anim": "bob"
+    "motif": "dupes",
+    "anim": "shake",
+    "svg": "<path d=\"M26 29h6l2.5 3H43v9.5H26z\"/><rect x=\"15\" y=\"15\" width=\"11\" height=\"14\" rx=\"1.5\"/><rect x=\"22\" y=\"19\" width=\"11\" height=\"14\" rx=\"1.5\"/><path d=\"M19 20h4M19 24h4\"/><path d=\"M31 31l6 6M37 31l-6 6\"/>",
+    "accent": "xmark"
   },
   "keywords": "duplicate files identical same file dedupe hash cleanup"
 }

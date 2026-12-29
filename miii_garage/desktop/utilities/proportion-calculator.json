@@ -5,8 +5,10 @@
   "cat": "utilities",
   "icon": {
     "base": "dial",
-    "motif": "calc",
-    "anim": "pulse"
+    "motif": "fraction",
+    "anim": "swap",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"14\" rx=\"4.5\"/><path d=\"M18 17h12\" /><circle cx=\"24\" cy=\"24\" r=\"2.4\"/><path d=\"M18 32h12\"/><path d=\"M30 33h8M32 31l-2 2 2 2M36 31l2 2-2 2\"/>",
+    "accent": "arrowsboth"
   },
   "keywords": "proportion rule of three cross multiply ratio"
 }

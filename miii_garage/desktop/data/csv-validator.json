@@ -5,8 +5,10 @@
   "cat": "data",
   "icon": {
     "base": "table",
-    "motif": "check",
-    "anim": "draw"
+    "motif": "validate",
+    "anim": "pop",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"11\" rx=\"2\"/><path d=\"M26 30h14M26 33.5h14M33 26v11\"/><rect x=\"15\" y=\"15\" width=\"18\" height=\"18\" rx=\"3\"/><path d=\"M20 24l3 3 6-7\"/><path d=\"M31 33l2.5 2.5 5-6\"/>",
+    "accent": "check"
   },
   "keywords": "csv validator validate csv csv lint check csv"
 }

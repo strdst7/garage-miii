@@ -5,8 +5,10 @@
   "cat": "utilities",
   "icon": {
     "base": "dial",
-    "motif": "calc",
-    "anim": "pulse"
+    "motif": "tiles",
+    "anim": "bars",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"14\" rx=\"4.5\"/><rect x=\"15\" y=\"15\" width=\"7\" height=\"7\"/><rect x=\"26\" y=\"15\" width=\"7\" height=\"7\"/><rect x=\"15\" y=\"26\" width=\"7\" height=\"7\"/><rect x=\"26\" y=\"26\" width=\"7\" height=\"7\"/><path d=\"M22 18.5h4M18.5 22v4\" stroke-dasharray=\"1 2\"/><path d=\"M31 34h4M33 31v6M37 37h.1\"/>",
+    "accent": "num"
   },
   "keywords": "resolution megapixels ppi screen density 4k 1080p"
 }

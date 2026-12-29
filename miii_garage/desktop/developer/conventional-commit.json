@@ -4,9 +4,11 @@
   "desc": "Well-formed commit messages with type, scope and breaking changes",
   "cat": "developer",
   "icon": {
-    "base": "code",
-    "motif": "tag",
-    "anim": "bob"
+    "base": "tag",
+    "motif": "textlines",
+    "anim": "drop",
+    "svg": "<path d=\"M28 28l5-2.5 6 2.5v7l-6 2.5-5-2.5z\"/><circle cx=\"33.5\" cy=\"31.5\" r=\"1.4\"/><path d=\"M16 20h16M16 24h16M16 28h10\"/><path d=\"M31 33l2.5 2.5 5-6\"/>",
+    "accent": "check"
   },
   "keywords": "conventional commits commit message git commit changelog semantic commit"
 }

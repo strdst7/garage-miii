@@ -5,8 +5,10 @@
   "cat": "security",
   "icon": {
     "base": "shield",
-    "motif": "asterisk",
-    "anim": "spin"
+    "motif": "pinpad",
+    "anim": "pop",
+    "svg": "<path d=\"M33 24l8 2.8v6c0 4.8-4 8.4-8 10.4-4-2-8-5.6-8-10.4v-6z\" transform=\"scale(.92) translate(2.6,1.6)\"/><rect x=\"14\" y=\"17\" width=\"20\" height=\"14\" rx=\"2.5\"/><path d=\"M18 22h.1M24 22h.1M30 22h.1M18 27h.1M24 27h.1M30 27h.1\" stroke-width=\"2.6\"/>",
+    "accent": "none"
   },
   "keywords": "pin pin code numeric code otp"
 }

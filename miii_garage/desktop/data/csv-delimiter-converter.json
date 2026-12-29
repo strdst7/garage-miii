@@ -5,8 +5,10 @@
   "cat": "data",
   "icon": {
     "base": "table",
-    "motif": "swap",
-    "anim": "swap"
+    "motif": "patternstrip",
+    "anim": "swap",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"11\" rx=\"2\"/><path d=\"M26 30h14M26 33.5h14M33 26v11\"/><path d=\"M14 20h20M14 24h20M14 28h20\"/><path d=\"M18 18v12M24 18v12M30 18v12\" stroke-dasharray=\"1 3\"/><path d=\"M30 33h8M32 31l-2 2 2 2M36 31l2 2-2 2\"/>",
+    "accent": "arrowsboth"
   },
   "keywords": "delimiter semicolon csv pipe delimited change separator"
 }

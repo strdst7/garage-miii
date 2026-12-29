@@ -4,9 +4,11 @@
   "desc": "Exact age in years, months and days, and the next birthday",
   "cat": "utilities",
   "icon": {
-    "base": "dial",
-    "motif": "calendar",
-    "anim": "drop"
+    "base": "calendar",
+    "motif": "num",
+    "anim": "tick",
+    "svg": "<rect x=\"26\" y=\"27\" width=\"14\" height=\"12\" rx=\"2\"/><path d=\"M26 31h14M30 24.5v3M36 24.5v3\"/><path d=\"M17 31h5M19.5 20v11M27 20h4a3 3 0 010 6h-4v5h5\"/><path d=\"M34 36c-3-2-4.6-3.4-4.6-5.2a2 2 0 014-0.6 2 2 0 014 .6c0 1.8-1.6 3.2-4.6 5.2z\"/>",
+    "accent": "heart"
   },
   "keywords": "age calculator how old am i date of birth birthday age in days"
 }

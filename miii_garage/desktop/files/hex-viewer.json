@@ -4,9 +4,11 @@
   "desc": "Raw bytes of any file in hex and ASCII, with search and an inspector",
   "cat": "files",
   "icon": {
-    "base": "folder",
-    "motif": "info",
-    "anim": "pulse"
+    "base": "code",
+    "motif": "hexview",
+    "anim": "peek",
+    "svg": "<path d=\"M19 35l-5 5.5 5 5.5M29 35l5 5.5-5 5.5\" transform=\"translate(0,-12) scale(.86) translate(3,10)\"/><path d=\"M15 18h3M20 18h3M25 18h3M30 18h3M15 22h3M20 22h3M25 22h3M30 22h3M15 26h3M20 26h3M25 26h3\"/><path d=\"M15 31h12\"/>",
+    "accent": "none"
   },
   "keywords": "hex viewer hex editor hexdump xxd binary viewer bytes"
 }

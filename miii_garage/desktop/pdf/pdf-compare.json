@@ -5,8 +5,10 @@
   "cat": "pdf",
   "icon": {
     "base": "page",
-    "motif": "diff",
-    "anim": "swap"
+    "motif": "compare",
+    "anim": "swap",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><rect x=\"12\" y=\"17\" width=\"9\" height=\"14\" rx=\"1.5\"/><rect x=\"27\" y=\"17\" width=\"9\" height=\"14\" rx=\"1.5\"/><path d=\"M24 13v22\" stroke-dasharray=\"2 3\"/>",
+    "accent": "none"
   },
   "keywords": "compare pdf pdf diff difference changes redline versions"
 }

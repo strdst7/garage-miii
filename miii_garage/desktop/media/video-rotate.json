@@ -6,7 +6,9 @@
   "icon": {
     "base": "media",
     "motif": "rotate",
-    "anim": "spin"
+    "anim": "spin",
+    "svg": "<rect x=\"25\" y=\"26\" width=\"16\" height=\"11\" rx=\"2.5\"/><path d=\"M25 29.6h16\" stroke-dasharray=\"1 2.4\"/><path d=\"M31 24a7 7 0 10-3 6\"/><path d=\"M31 18v6h-6\"/>",
+    "accent": "none"
   },
   "keywords": "rotate video flip video mirror video sideways video upside down video portrait video"
 }

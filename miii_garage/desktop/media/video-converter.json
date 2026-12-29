@@ -5,8 +5,10 @@
   "cat": "media",
   "icon": {
     "base": "media",
-    "motif": "swap",
-    "anim": "swap"
+    "motif": "film",
+    "anim": "swap",
+    "svg": "<rect x=\"25\" y=\"26\" width=\"16\" height=\"11\" rx=\"2.5\"/><path d=\"M25 29.6h16\" stroke-dasharray=\"1 2.4\"/><rect x=\"13\" y=\"16\" width=\"22\" height=\"16\" rx=\"2.5\"/><path d=\"M18 16v16M30 16v16M13 20h5M13 28h5M30 20h5M30 28h5\"/><path d=\"M15 20h15l-4-4M33 28H18l4 4\"/><path d=\"M30 32h8l-3-3M38 36h-8l3 3\"/>",
+    "accent": "swap"
   },
   "keywords": "video converter mov to mp4 mp4 to webm webm to mp4 convert video mkv to mp4"
 }

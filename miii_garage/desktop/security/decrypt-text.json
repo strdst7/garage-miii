@@ -5,8 +5,10 @@
   "cat": "security",
   "icon": {
     "base": "shield",
-    "motif": "lock",
-    "anim": "turn"
+    "motif": "encode",
+    "anim": "turn",
+    "svg": "<path d=\"M33 24l8 2.8v6c0 4.8-4 8.4-8 10.4-4-2-8-5.6-8-10.4v-6z\" transform=\"scale(.92) translate(2.6,1.6)\"/><path d=\"M13 24h7M24 24h11M20 21l-4 3 4 3M28 21l4 3-4 3\"/><circle cx=\"33\" cy=\"33\" r=\"3\"/><path d=\"M33 32v2M30.5 33.5a2.5 2.5 0 010-1\"/>",
+    "accent": "unlockdot"
   },
   "keywords": "decrypt text decrypt message secret message"
 }

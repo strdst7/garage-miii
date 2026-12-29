@@ -5,8 +5,10 @@
   "cat": "utilities",
   "icon": {
     "base": "dial",
-    "motif": "percent",
-    "anim": "pulse"
+    "motif": "box2",
+    "anim": "bars",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"14\" rx=\"4.5\"/><path d=\"M15 19l9-5 9 5v10l-9 5-9-5z\"/><path d=\"M15 19l9 5 9-5M24 24v10\"/>",
+    "accent": "none"
   },
   "keywords": "mortgage home loan house monthly payment amortization"
 }

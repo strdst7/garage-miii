@@ -5,8 +5,10 @@
   "cat": "media",
   "icon": {
     "base": "media",
-    "motif": "swap",
-    "anim": "swap"
+    "motif": "wavebar",
+    "anim": "swap",
+    "svg": "<rect x=\"25\" y=\"26\" width=\"16\" height=\"11\" rx=\"2.5\"/><path d=\"M25 29.6h16\" stroke-dasharray=\"1 2.4\"/><path d=\"M15 24v.1M19 18v12M23 14v20M27 20v8M31 22v4\"/><path d=\"M15 20h15l-4-4M33 28H18l4 4\"/><path d=\"M30 32h8l-3-3M38 36h-8l3 3\"/>",
+    "accent": "swap"
   },
   "keywords": "mp3 to wav m4a to wav audio converter flac to wav ogg to wav sample rate"
 }

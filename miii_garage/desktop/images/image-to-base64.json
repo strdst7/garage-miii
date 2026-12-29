@@ -5,8 +5,10 @@
   "cat": "images",
   "icon": {
     "base": "img",
-    "motif": "swap",
-    "anim": "swap"
+    "motif": "encode",
+    "anim": "draw",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"11\" rx=\"2.5\"/><circle cx=\"30\" cy=\"30\" r=\"1.4\"/><path d=\"M13 24h7M24 24h11M20 21l-4 3 4 3M28 21l4 3-4 3\"/>",
+    "accent": "none"
   },
   "keywords": "image to base64 data uri base64 image inline image img to base64 css background base64"
 }

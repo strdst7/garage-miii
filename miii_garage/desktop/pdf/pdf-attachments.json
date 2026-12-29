@@ -5,8 +5,10 @@
   "cat": "pdf",
   "icon": {
     "base": "page",
-    "motif": "out",
-    "anim": "out"
+    "motif": "paperclip",
+    "anim": "drop",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><path d=\"M29 17l-9 9a4 4 0 105.7 5.7l8-8a6.5 6.5 0 10-9.2-9.2l-9 9\"/>",
+    "accent": "none"
   },
   "keywords": "pdf attachments embedded files extract attachment portfolio"
 }

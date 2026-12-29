@@ -5,8 +5,10 @@
   "cat": "design",
   "icon": {
     "base": "palette",
-    "motif": "swatch",
-    "anim": "pulse"
+    "motif": "type",
+    "anim": "fade",
+    "svg": "<path d=\"M31 25c4 0 6.5 2.6 6.5 6 0 1.8-1.2 2.4-2.6 2.4h-1.3a1.4 1.4 0 000 2.8c.5 1.4-.4 2.4-2.2 2.4-3.8 0-6.5-2.8-6.5-6C25 28 27.5 25 31 25z\"/><path d=\"M15 32l8-17 8 17M18 26h10\"/><circle cx=\"32\" cy=\"30\" r=\"4\"/><path d=\"M35 33l4 4\"/><rect x=\"14\" y=\"14\" width=\"14\" height=\"14\" rx=\"3\"/><path d=\"M20 31h10a4 4 0 004-4V20\" stroke-dasharray=\"2 3\"/>",
+    "accent": "none"
   },
   "keywords": "text shadow css text shadow 3d text long shadow"
 }

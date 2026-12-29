@@ -5,8 +5,10 @@
   "cat": "utilities",
   "icon": {
     "base": "dial",
-    "motif": "swap",
-    "anim": "swap"
+    "motif": "printer",
+    "anim": "bars",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"14\" rx=\"4.5\"/><path d=\"M18 16h12v5H18z\"/><rect x=\"15\" y=\"21\" width=\"18\" height=\"8\" rx=\"2\"/><path d=\"M18 29h12v6H18z\"/>",
+    "accent": "none"
   },
   "keywords": "dpi ppi print size inches resolution 300 dpi"
 }

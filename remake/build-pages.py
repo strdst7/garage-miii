@@ -126,8 +126,7 @@ def page(route, title, desc, body, extra_js=None, ld=None):
     assert "".join(["jel", "ly"]) not in out.lower(), route
     path = SITE / route.strip("/") / "index.html" if route != "/" else SITE / "index.html"
     path.parent.mkdir(parents=True, exist_ok=True)
-    if not route.startswith("/tools/"):  # site/tools/ is in the gitignored 2 MB push path
-        path.write_text(out, encoding="utf8")
+    path.write_text(out, encoding="utf8")
     return out
 
 # ---------- helpers for main blocks ----------

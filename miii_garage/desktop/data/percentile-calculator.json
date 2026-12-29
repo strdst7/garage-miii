@@ -5,8 +5,10 @@
   "cat": "data",
   "icon": {
     "base": "table",
-    "motif": "chart",
-    "anim": "bars"
+    "motif": "percent",
+    "anim": "bars",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"11\" rx=\"2\"/><path d=\"M26 30h14M26 33.5h14M33 26v11\"/><path d=\"M18 30l12-12\"/><circle cx=\"19\" cy=\"19\" r=\"2.4\"/><circle cx=\"29\" cy=\"29\" r=\"2.4\"/>",
+    "accent": "none"
   },
   "keywords": "percentile quartile iqr p90 p95"
 }

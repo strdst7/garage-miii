@@ -4,9 +4,11 @@
   "desc": "INSERT statements (and CREATE TABLE) from CSV",
   "cat": "developer",
   "icon": {
-    "base": "code",
-    "motif": "list",
-    "anim": "bars"
+    "base": "table",
+    "motif": "sql",
+    "anim": "swap",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"11\" rx=\"2\"/><path d=\"M26 30h14M26 33.5h14M33 26v11\"/><ellipse cx=\"24\" cy=\"18\" rx=\"9\" ry=\"3.4\"/><path d=\"M15 18v7c0 1.9 4 3.4 9 3.4s9-1.5 9-3.4v-7\"/><path d=\"M15 25v6c0 1.9 4 3.4 9 3.4s9-1.5 9-3.4v-6\"/><path d=\"M30 32h8l-3-3M38 36h-8l3 3\"/>",
+    "accent": "swap"
   },
   "keywords": "csv to sql sql insert insert statements import csv"
 }

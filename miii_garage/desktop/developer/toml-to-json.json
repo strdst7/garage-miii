@@ -4,9 +4,11 @@
   "desc": "Parse, validate and convert TOML configuration files (Cargo, pyproject, wrangler) to JSON and back",
   "cat": "developer",
   "icon": {
-    "base": "code",
-    "motif": "list",
-    "anim": "bars"
+    "base": "brace",
+    "motif": "switch",
+    "anim": "swap",
+    "svg": "<path d=\"M30 27c-2 0-2 2-2 3.5s-.5 2.5-2 2.5 2 1 2 2.5 0 3.5 2 3.5\"/><path d=\"M15 20h15l-4-4M33 28H18l4 4\"/>",
+    "accent": "none"
   },
   "keywords": "toml to json json to toml toml parser toml validator wrangler toml converter"
 }

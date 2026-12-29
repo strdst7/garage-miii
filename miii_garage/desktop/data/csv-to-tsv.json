@@ -5,8 +5,10 @@
   "cat": "data",
   "icon": {
     "base": "table",
-    "motif": "swap",
-    "anim": "swap"
+    "motif": "fmt-braces",
+    "anim": "swap",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"11\" rx=\"2\"/><path d=\"M26 30h14M26 33.5h14M33 26v11\"/><path d=\"M19 17c-2 .8-2 3-2 7s0 6.2-2 7M29 17c2 .8 2 3 2 7s0 6.2 2 7\"/><path d=\"M30 33h8M34 29l4 4-4 4\"/>",
+    "accent": "arrow"
   },
   "keywords": "csv to tsv comma to tab excel paste"
 }

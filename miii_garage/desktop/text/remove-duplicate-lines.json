@@ -5,8 +5,10 @@
   "cat": "text",
   "icon": {
     "base": "page",
-    "motif": "copy",
-    "anim": "bob"
+    "motif": "dupes",
+    "anim": "shake",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><rect x=\"15\" y=\"15\" width=\"11\" height=\"14\" rx=\"1.5\"/><rect x=\"22\" y=\"19\" width=\"11\" height=\"14\" rx=\"1.5\"/><path d=\"M19 20h4M19 24h4\"/><path d=\"M31 31l6 6M37 31l-6 6\"/>",
+    "accent": "xmark"
   },
   "keywords": "duplicate lines unique lines dedupe"
 }

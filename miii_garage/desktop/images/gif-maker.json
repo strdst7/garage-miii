@@ -5,8 +5,10 @@
   "cat": "images",
   "icon": {
     "base": "img",
-    "motif": "play",
-    "anim": "pulse"
+    "motif": "gif",
+    "anim": "pop",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"11\" rx=\"2.5\"/><circle cx=\"30\" cy=\"30\" r=\"1.4\"/><rect x=\"14\" y=\"17\" width=\"20\" height=\"14\" rx=\"3\"/><path d=\"M18 27v-6h4M28 21h-3v6h3v-3\"/><path d=\"M32 30v8M28 34h8\"/>",
+    "accent": "plus"
   },
   "keywords": "gif maker animated gif make gif images to gif slideshow gif"
 }

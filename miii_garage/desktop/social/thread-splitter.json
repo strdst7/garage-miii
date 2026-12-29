@@ -5,8 +5,10 @@
   "cat": "social",
   "icon": {
     "base": "bubble",
-    "motif": "hash",
-    "anim": "pulse"
+    "motif": "thread",
+    "anim": "out",
+    "svg": "<path d=\"M28 26h12a2.5 2.5 0 012.5 2.5v6a2.5 2.5 0 01-2.5 2.5h-5l-5 4v-4h-2a2.5 2.5 0 01-2.5-2.5v-6A2.5 2.5 0 0128 26z\"/><path d=\"M15 19h18M15 24h14M15 29h9\"/><path d=\"M30 27v6M27 30l3 3 3-3\"/>",
+    "accent": "none"
   },
   "keywords": "thread maker tweet splitter thread splitter tweetstorm split text into tweets threads"
 }

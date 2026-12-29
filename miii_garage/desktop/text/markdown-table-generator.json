@@ -4,9 +4,11 @@
   "desc": "Build, edit, align and import CSV/TSV into clean GitHub-Flavored Markdown tables",
   "cat": "text",
   "icon": {
-    "base": "page",
+    "base": "table",
     "motif": "grid",
-    "anim": "fade"
+    "anim": "pop",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"11\" rx=\"2\"/><path d=\"M26 30h14M26 33.5h14M33 26v11\"/><rect x=\"12\" y=\"13\" width=\"24\" height=\"22\" rx=\"2\"/><path d=\"M24 13v22M12 24h24\"/><path d=\"M33 20l5 4.5-5 4.5\"/><path d=\"M18 18h3M27 18h3\"/><path d=\"M32 30v8M28 34h8\"/>",
+    "accent": "plus"
   },
   "keywords": "markdown table generator csv to markdown table gfm table editor format markdown table"
 }

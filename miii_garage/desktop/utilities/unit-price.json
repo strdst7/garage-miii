@@ -5,8 +5,10 @@
   "cat": "utilities",
   "icon": {
     "base": "dial",
-    "motif": "percent",
-    "anim": "pulse"
+    "motif": "scale",
+    "anim": "bars",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"14\" rx=\"4.5\"/><path d=\"M24 15v18M18 33h12\"/><path d=\"M14 21h20\"/><path d=\"M14 21l-3 6h6zM34 21l-3 6h6z\"/><path d=\"M31 33l2.5 2.5 5-6\"/>",
+    "accent": "check"
   },
   "keywords": "unit price price per best value compare price grocery"
 }

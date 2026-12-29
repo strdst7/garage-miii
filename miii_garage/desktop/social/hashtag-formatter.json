@@ -5,8 +5,10 @@
   "cat": "social",
   "icon": {
     "base": "bubble",
-    "motif": "hash",
-    "anim": "pulse"
+    "motif": "hashtag",
+    "anim": "pop",
+    "svg": "<path d=\"M28 26h12a2.5 2.5 0 012.5 2.5v6a2.5 2.5 0 01-2.5 2.5h-5l-5 4v-4h-2a2.5 2.5 0 01-2.5-2.5v-6A2.5 2.5 0 0128 26z\"/><path d=\"M20 14l-2 20M30 14l-2 20M14 21h20M13 28h20\"/><path d=\"M31 33l2.5 2.5 5-6\"/>",
+    "accent": "check"
   },
   "keywords": "hashtag hashtags hashtag generator format hashtags #"
 }

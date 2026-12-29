@@ -4,9 +4,11 @@
   "desc": "Cut a section of audio and save it as WAV",
   "cat": "media",
   "icon": {
-    "base": "media",
-    "motif": "scissors",
-    "anim": "snip"
+    "base": "code",
+    "motif": "trim",
+    "anim": "crop",
+    "svg": "<path d=\"M19 35l-5 5.5 5 5.5M29 35l5 5.5-5 5.5\" transform=\"translate(0,-12) scale(.86) translate(3,10)\"/><path d=\"M14 24h20\"/><path d=\"M18 18v12M30 18v12\" stroke-dasharray=\"2 2\"/>",
+    "accent": "none"
   },
   "keywords": "trim audio cut clip ringtone wav fade",
   "rank": 1

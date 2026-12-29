@@ -5,8 +5,10 @@
   "cat": "social",
   "icon": {
     "base": "bubble",
-    "motif": "hash",
-    "anim": "pulse"
+    "motif": "chars",
+    "anim": "bars",
+    "svg": "<path d=\"M28 26h12a2.5 2.5 0 012.5 2.5v6a2.5 2.5 0 01-2.5 2.5h-5l-5 4v-4h-2a2.5 2.5 0 01-2.5-2.5v-6A2.5 2.5 0 0128 26z\"/><path d=\"M15 22l4-8 4 8M16.5 19h5\"/><path d=\"M27 22v-8h3a2.5 2.5 0 010 5h-3M27 19h3.5a2.5 2.5 0 010 5H27\"/><path d=\"M31 34h4M33 31v6M37 37h.1\"/>",
+    "accent": "num"
   },
   "keywords": "character counter character limit tweet length 280 caption length meta description length",
   "rank": 1

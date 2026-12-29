@@ -5,8 +5,10 @@
   "cat": "files",
   "icon": {
     "base": "folder",
-    "motif": "info",
-    "anim": "pulse"
+    "motif": "sizes",
+    "anim": "bars",
+    "svg": "<path d=\"M26 29h6l2.5 3H43v9.5H26z\"/><rect x=\"14\" y=\"20\" width=\"8\" height=\"8\" rx=\"1.5\"/><rect x=\"24\" y=\"24\" width=\"10\" height=\"10\" rx=\"1.5\" stroke-dasharray=\"2 2\"/><path d=\"M31 36v-4M34 36v-7M37 36v-2.5\"/>",
+    "accent": "chart"
   },
   "keywords": "file size disk usage folder size largest files space breakdown"
 }

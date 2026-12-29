@@ -5,8 +5,10 @@
   "cat": "images",
   "icon": {
     "base": "img",
-    "motif": "text",
-    "anim": "pulse"
+    "motif": "chars",
+    "anim": "bars",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"11\" rx=\"2.5\"/><circle cx=\"30\" cy=\"30\" r=\"1.4\"/><path d=\"M15 22l4-8 4 8M16.5 19h5\"/><path d=\"M27 22v-8h3a2.5 2.5 0 010 5h-3M27 19h3.5a2.5 2.5 0 010 5H27\"/>",
+    "accent": "none"
   },
   "keywords": "ascii art image to text ascii text art unicode art braille art"
 }

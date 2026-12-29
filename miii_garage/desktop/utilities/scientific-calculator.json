@@ -6,7 +6,9 @@
   "icon": {
     "base": "dial",
     "motif": "calc",
-    "anim": "pulse"
+    "anim": "pop",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"14\" rx=\"4.5\"/><rect x=\"16\" y=\"14\" width=\"16\" height=\"20\" rx=\"2.5\"/><path d=\"M19 19h10M19 24h1M23 24h1M27 24h1M19 29h1M23 29h1M27 29h1\"/>",
+    "accent": "none"
   },
   "keywords": "calculator scientific sin cos tan log"
 }

@@ -5,8 +5,10 @@
   "cat": "pdf",
   "icon": {
     "base": "page",
-    "motif": "hash",
-    "anim": "pulse"
+    "motif": "bates",
+    "anim": "tick",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><path d=\"M15 18h8l3 3v13H15z\"/><path d=\"M15 21h8\"/><circle cx=\"30\" cy=\"27\" r=\"2.6\"/><circle cx=\"36\" cy=\"27\" r=\"2.6\"/><path d=\"M31 33h4\"/><path d=\"M31 34h4M33 31v6M37 37h.1\"/>",
+    "accent": "num"
   },
   "keywords": "bates bates numbering legal numbering discovery exhibit"
 }

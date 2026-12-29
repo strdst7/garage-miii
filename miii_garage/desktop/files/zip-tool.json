@@ -5,8 +5,10 @@
   "cat": "files",
   "icon": {
     "base": "folder",
-    "motif": "unzip",
-    "anim": "out"
+    "motif": "zip",
+    "anim": "squeeze",
+    "svg": "<path d=\"M26 29h6l2.5 3H43v9.5H26z\"/><rect x=\"21\" y=\"14\" width=\"6\" height=\"20\" rx=\"1.5\"/><path d=\"M24 17v2M24 21v2M24 25v2M24 29v4\"/>",
+    "accent": "none"
   },
   "keywords": "zip unzip extract archive open zip",
   "rank": 1

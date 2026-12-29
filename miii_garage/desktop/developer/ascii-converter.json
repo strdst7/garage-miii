@@ -5,8 +5,10 @@
   "cat": "developer",
   "icon": {
     "base": "code",
-    "motif": "swap",
-    "anim": "swap"
+    "motif": "chars",
+    "anim": "swap",
+    "svg": "<path d=\"M19 35l-5 5.5 5 5.5M29 35l5 5.5-5 5.5\" transform=\"translate(0,-12) scale(.86) translate(3,10)\"/><path d=\"M15 22l4-8 4 8M16.5 19h5\"/><path d=\"M27 22v-8h3a2.5 2.5 0 010 5h-3M27 19h3.5a2.5 2.5 0 010 5H27\"/><path d=\"M30 32h8l-3-3M38 36h-8l3 3\"/>",
+    "accent": "swap"
   },
   "keywords": "ascii ascii codes char codes decimal bytes"
 }

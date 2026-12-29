@@ -5,8 +5,10 @@
   "cat": "utilities",
   "icon": {
     "base": "dial",
-    "motif": "percent",
-    "anim": "pulse"
+    "motif": "arrowsboth",
+    "anim": "bars",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"14\" rx=\"4.5\"/><path d=\"M15 24h18M20 20l-4 4 4 4M28 20l4 4-4 4\"/><path d=\"M31 34h4M33 31v6M37 37h.1\"/>",
+    "accent": "num"
   },
   "keywords": "rule of 72 double money doubling time"
 }

@@ -4,9 +4,11 @@
   "desc": "All 128 ASCII characters with decimal, hex, octal and binary",
   "cat": "developer",
   "icon": {
-    "base": "code",
-    "motif": "info",
-    "anim": "pulse"
+    "base": "table",
+    "motif": "chars",
+    "anim": "bars",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"11\" rx=\"2\"/><path d=\"M26 30h14M26 33.5h14M33 26v11\"/><path d=\"M15 22l4-8 4 8M16.5 19h5\"/><path d=\"M27 22v-8h3a2.5 2.5 0 010 5h-3M27 19h3.5a2.5 2.5 0 010 5H27\"/>",
+    "accent": "none"
   },
   "keywords": "ascii table ascii codes character codes control characters"
 }

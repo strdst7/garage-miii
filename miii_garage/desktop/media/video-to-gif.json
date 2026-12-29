@@ -5,8 +5,10 @@
   "cat": "media",
   "icon": {
     "base": "media",
-    "motif": "play",
-    "anim": "pulse"
+    "motif": "gif",
+    "anim": "swap",
+    "svg": "<rect x=\"25\" y=\"26\" width=\"16\" height=\"11\" rx=\"2.5\"/><path d=\"M25 29.6h16\" stroke-dasharray=\"1 2.4\"/><rect x=\"14\" y=\"17\" width=\"20\" height=\"14\" rx=\"3\"/><path d=\"M18 27v-6h4M28 21h-3v6h3v-3\"/><path d=\"M30 32h8l-3-3M38 36h-8l3 3\"/>",
+    "accent": "swap"
   },
   "keywords": "gif video to gif animated meme clip mp4 to gif"
 }

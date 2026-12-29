@@ -5,8 +5,10 @@
   "cat": "images",
   "icon": {
     "base": "img",
-    "motif": "sparkle",
-    "anim": "twinkle"
+    "motif": "magnet",
+    "anim": "pop",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"11\" rx=\"2.5\"/><circle cx=\"30\" cy=\"30\" r=\"1.4\"/><path d=\"M18 18v7a6 6 0 0012 0v-7M18 22h4M26 22h4\"/><path d=\"M38 33h-8M34 29l-4 4 4 4\"/>",
+    "accent": "arrowback"
   },
   "keywords": "remove background transparent background background remover cut out make transparent png transparent"
 }

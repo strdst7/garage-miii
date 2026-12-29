@@ -5,8 +5,10 @@
   "cat": "media",
   "icon": {
     "base": "media",
-    "motif": "wave",
-    "anim": "eq"
+    "motif": "wavebar",
+    "anim": "eq",
+    "svg": "<rect x=\"25\" y=\"26\" width=\"16\" height=\"11\" rx=\"2.5\"/><path d=\"M25 29.6h16\" stroke-dasharray=\"1 2.4\"/><path d=\"M15 24v.1M19 18v12M23 14v20M27 20v8M31 22v4\"/><path d=\"M30 34c1.5-2.5 5-2.5 7 0-2 2.5-5.5 2.5-7 0z\"/><circle cx=\"33.5\" cy=\"34\" r=\"1.2\"/>",
+    "accent": "eye2"
   },
   "keywords": "waveform audio visualization peaks png waveform"
 }

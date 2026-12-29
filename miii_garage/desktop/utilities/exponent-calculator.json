@@ -5,8 +5,10 @@
   "cat": "utilities",
   "icon": {
     "base": "dial",
-    "motif": "calc",
-    "anim": "pulse"
+    "motif": "power2",
+    "anim": "pop",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"14\" rx=\"4.5\"/><path d=\"M18 20l6-4M18 28l6-4M24 16v16\"/>",
+    "accent": "none"
   },
   "keywords": "exponent power root nth root square"
 }

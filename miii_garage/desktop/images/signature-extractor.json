@@ -5,8 +5,10 @@
   "cat": "images",
   "icon": {
     "base": "img",
-    "motif": "sparkle",
-    "anim": "twinkle"
+    "motif": "signature",
+    "anim": "draw",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"11\" rx=\"2.5\"/><circle cx=\"30\" cy=\"30\" r=\"1.4\"/><path d=\"M14 28c4-8 7-10 8-6s-3 10 1 10 5-6 8-6 3 4 6 2\"/>",
+    "accent": "none"
   },
   "keywords": "signature transparent signature scan signature signature png e-signature"
 }

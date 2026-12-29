@@ -5,8 +5,10 @@
   "cat": "utilities",
   "icon": {
     "base": "dial",
-    "motif": "calc",
-    "anim": "pulse"
+    "motif": "chartline",
+    "anim": "draw",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"14\" rx=\"4.5\"/><path d=\"M14 30l6-7 5 4 8-10\"/><path d=\"M13 34h22\"/>",
+    "accent": "none"
   },
   "keywords": "log logarithm ln natural log log2"
 }

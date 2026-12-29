@@ -4,9 +4,11 @@
   "desc": "Parse, compare and bump versions; check npm ranges",
   "cat": "developer",
   "icon": {
-    "base": "code",
-    "motif": "tag",
-    "anim": "bob"
+    "base": "tag",
+    "motif": "numbers",
+    "anim": "tick",
+    "svg": "<path d=\"M28 28l5-2.5 6 2.5v7l-6 2.5-5-2.5z\"/><circle cx=\"33.5\" cy=\"31.5\" r=\"1.4\"/><path d=\"M15 18h6M18 18v12\"/><circle cx=\"27\" cy=\"21\" r=\"3\"/><circle cx=\"27\" cy=\"29\" r=\"3\"/><path d=\"M33 24h.1\"/>",
+    "accent": "none"
   },
   "keywords": "semver semantic version version bump npm range caret tilde"
 }

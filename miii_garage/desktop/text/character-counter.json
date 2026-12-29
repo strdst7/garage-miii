@@ -4,9 +4,11 @@
   "desc": "Characters with and without spaces, bytes",
   "cat": "text",
   "icon": {
-    "base": "page",
-    "motif": "hash",
-    "anim": "pulse"
+    "base": "code",
+    "motif": "chars",
+    "anim": "bars",
+    "svg": "<path d=\"M19 35l-5 5.5 5 5.5M29 35l5 5.5-5 5.5\" transform=\"translate(0,-12) scale(.86) translate(3,10)\"/><path d=\"M15 22l4-8 4 8M16.5 19h5\"/><path d=\"M27 22v-8h3a2.5 2.5 0 010 5h-3M27 19h3.5a2.5 2.5 0 010 5H27\"/><path d=\"M31 34h4M33 31v6M37 37h.1\"/>",
+    "accent": "num"
   },
   "keywords": "character count letters tweet length chars bytes"
 }

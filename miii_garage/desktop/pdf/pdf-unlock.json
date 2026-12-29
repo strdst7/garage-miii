@@ -6,7 +6,9 @@
   "icon": {
     "base": "page",
     "motif": "unlock",
-    "anim": "turn"
+    "anim": "turn",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><rect x=\"17\" y=\"22\" width=\"14\" height=\"11\" rx=\"2.5\"/><path d=\"M20 22v-3.5a4 4 0 017-2.6\"/><path d=\"M24 26v3\"/>",
+    "accent": "none"
   },
   "keywords": "unlock pdf remove pdf password decrypt pdf pdf password remover unprotect pdf remove restrictions"
 }

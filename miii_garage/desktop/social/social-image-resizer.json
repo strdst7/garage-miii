@@ -6,7 +6,9 @@
   "icon": {
     "base": "bubble",
     "motif": "resize",
-    "anim": "out"
+    "anim": "out",
+    "svg": "<path d=\"M28 26h12a2.5 2.5 0 012.5 2.5v6a2.5 2.5 0 01-2.5 2.5h-5l-5 4v-4h-2a2.5 2.5 0 01-2.5-2.5v-6A2.5 2.5 0 0128 26z\"/><path d=\"M16 32l16-16\"/><path d=\"M32 22v-6h-6\"/><rect x=\"14\" y=\"14\" width=\"9\" height=\"9\" rx=\"2\"/>",
+    "accent": "none"
   },
   "keywords": "resize for instagram social resize crop for social aspect ratio social post"
 }

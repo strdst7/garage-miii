@@ -4,9 +4,11 @@
   "desc": "Capture a region of a page as a crisp PNG",
   "cat": "pdf",
   "icon": {
-    "base": "page",
-    "motif": "device",
-    "anim": "bob"
+    "base": "window",
+    "motif": "frame",
+    "anim": "crop",
+    "svg": "<rect x=\"25\" y=\"26\" width=\"16\" height=\"12\" rx=\"2\"/><path d=\"M25 29.5h16\"/><circle cx=\"27.6\" cy=\"27.8\" r=\".8\" fill=\"currentColor\"/><rect x=\"15\" y=\"15\" width=\"18\" height=\"18\" rx=\"6\"/><circle cx=\"34\" cy=\"32\" r=\"2.2\"/><path d=\"M34 27v-1M34 38v-1M28 32h-1M41 32h-1\"/>",
+    "accent": "sun"
   },
   "keywords": "screenshot capture snip region clip crop page"
 }

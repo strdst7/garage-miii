@@ -5,8 +5,10 @@
   "cat": "utilities",
   "icon": {
     "base": "dial",
-    "motif": "calc",
-    "anim": "pulse"
+    "motif": "fraction",
+    "anim": "bars",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"14\" rx=\"4.5\"/><path d=\"M18 17h12\" /><circle cx=\"24\" cy=\"24\" r=\"2.4\"/><path d=\"M18 32h12\"/>",
+    "accent": "none"
   },
   "keywords": "fraction fractions mixed number simplify"
 }

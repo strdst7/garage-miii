@@ -5,8 +5,10 @@
   "cat": "pdf",
   "icon": {
     "base": "page",
-    "motif": "merge",
-    "anim": "in"
+    "motif": "merge2",
+    "anim": "in",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><path d=\"M13 18h6v13h-6z\"/><path d=\"M20 21h5v9h-5z\"/><path d=\"M29 18h6v13h-6z\"/><path d=\"M18.5 24h7M23 21l3 3-3 3\"/><path d=\"M32 30v8M28 34h8\"/>",
+    "accent": "plus"
   },
   "keywords": "merge combine join append pdf",
   "rank": 1

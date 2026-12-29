@@ -5,8 +5,10 @@
   "cat": "media",
   "icon": {
     "base": "media",
-    "motif": "crop",
-    "anim": "crop"
+    "motif": "cropbox",
+    "anim": "crop",
+    "svg": "<rect x=\"25\" y=\"26\" width=\"16\" height=\"11\" rx=\"2.5\"/><path d=\"M25 29.6h16\" stroke-dasharray=\"1 2.4\"/><path d=\"M18 13v22h22\"/><path d=\"M11 18h22v22\"/>",
+    "accent": "none"
   },
   "keywords": "crop video vertical video square video reels tiktok"
 }

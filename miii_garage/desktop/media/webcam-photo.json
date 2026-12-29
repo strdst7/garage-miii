@@ -6,7 +6,9 @@
   "icon": {
     "base": "media",
     "motif": "camera",
-    "anim": "pulse"
+    "anim": "pop",
+    "svg": "<rect x=\"25\" y=\"26\" width=\"16\" height=\"11\" rx=\"2.5\"/><path d=\"M25 29.6h16\" stroke-dasharray=\"1 2.4\"/><rect x=\"13\" y=\"19\" width=\"16\" height=\"12\" rx=\"2.5\"/><path d=\"M29 24l6-4v9z\"/><circle cx=\"34\" cy=\"32\" r=\"2.2\"/><path d=\"M34 27v-1M34 38v-1M28 32h-1M41 32h-1\"/>",
+    "accent": "sun"
   },
   "keywords": "webcam photo take photo camera selfie photo booth webcam test"
 }

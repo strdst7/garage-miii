@@ -5,8 +5,10 @@
   "cat": "utilities",
   "icon": {
     "base": "dial",
-    "motif": "calc",
-    "anim": "pulse"
+    "motif": "chartline",
+    "anim": "bars",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"14\" rx=\"4.5\"/><path d=\"M14 30l6-7 5 4 8-10\"/><path d=\"M13 34h22\"/><path d=\"M31 36l6-6\"/><circle cx=\"31.6\" cy=\"30.6\" r=\"1.6\"/><circle cx=\"36.4\" cy=\"35.4\" r=\"1.6\"/>",
+    "accent": "percent"
   },
   "keywords": "cagr annual growth return investment rate"
 }

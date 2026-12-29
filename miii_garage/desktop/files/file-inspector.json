@@ -5,8 +5,10 @@
   "cat": "files",
   "icon": {
     "base": "folder",
-    "motif": "info",
-    "anim": "pulse"
+    "motif": "inspect",
+    "anim": "peek",
+    "svg": "<path d=\"M26 29h6l2.5 3H43v9.5H26z\"/><circle cx=\"22\" cy=\"22\" r=\"6.5\"/><path d=\"M27 27l5.5 5.5\"/><path d=\"M19 22h6M22 19v6\"/>",
+    "accent": "none"
   },
   "keywords": "file metadata mime inspect info hex",
   "rank": 1

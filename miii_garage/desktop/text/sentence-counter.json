@@ -5,8 +5,10 @@
   "cat": "text",
   "icon": {
     "base": "page",
-    "motif": "hash",
-    "anim": "pulse"
+    "motif": "textlines",
+    "anim": "fade",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><path d=\"M16 20h16M16 24h16M16 28h10\"/><circle cx=\"34\" cy=\"33\" r=\"2\"/>",
+    "accent": "dot"
   },
   "keywords": "sentence count count sentences sentences"
 }

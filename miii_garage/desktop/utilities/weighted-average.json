@@ -5,8 +5,10 @@
   "cat": "utilities",
   "icon": {
     "base": "dial",
-    "motif": "clock",
-    "anim": "tick"
+    "motif": "stats",
+    "anim": "bars",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"14\" rx=\"4.5\"/><path d=\"M15 30h18\"/><path d=\"M15 26l4-6 4 4 6-8\"/><circle cx=\"29\" cy=\"16\" r=\"1.6\"/><path d=\"M31 32h6l1 6h-8z\"/>",
+    "accent": "weight"
   },
   "keywords": "weighted average weighted mean gpa grade"
 }

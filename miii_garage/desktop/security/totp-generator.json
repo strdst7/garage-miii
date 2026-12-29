@@ -5,8 +5,10 @@
   "cat": "security",
   "icon": {
     "base": "shield",
-    "motif": "clock",
-    "anim": "tick"
+    "motif": "otp",
+    "anim": "tick",
+    "svg": "<path d=\"M33 24l8 2.8v6c0 4.8-4 8.4-8 10.4-4-2-8-5.6-8-10.4v-6z\" transform=\"scale(.92) translate(2.6,1.6)\"/><rect x=\"15\" y=\"17\" width=\"7\" height=\"7\" rx=\"1.5\"/><rect x=\"26\" y=\"17\" width=\"7\" height=\"7\" rx=\"1.5\"/><rect x=\"15\" y=\"26\" width=\"7\" height=\"7\" rx=\"1.5\"/><rect x=\"26\" y=\"26\" width=\"7\" height=\"7\" rx=\"1.5\"/><path d=\"M24 24h2.5\" stroke-dasharray=\"1 2\"/><circle cx=\"34\" cy=\"33\" r=\"3.4\"/><path d=\"M34 31v2.2l1.6 1\"/>",
+    "accent": "clock"
   },
   "keywords": "2fa totp authenticator one-time password otp google authenticator"
 }

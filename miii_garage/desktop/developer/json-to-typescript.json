@@ -4,9 +4,11 @@
   "desc": "Generate interfaces from a JSON sample",
   "cat": "developer",
   "icon": {
-    "base": "code",
-    "motif": "list",
-    "anim": "bars"
+    "base": "brace",
+    "motif": "type",
+    "anim": "draw",
+    "svg": "<path d=\"M30 27c-2 0-2 2-2 3.5s-.5 2.5-2 2.5 2 1 2 2.5 0 3.5 2 3.5\"/><path d=\"M15 32l8-17 8 17M18 26h10\"/><circle cx=\"32\" cy=\"30\" r=\"4\"/><path d=\"M35 33l4 4\"/><path d=\"M30 33h8M34 29l4 4-4 4\"/>",
+    "accent": "arrow"
   },
   "keywords": "json to typescript interface types ts codegen"
 }

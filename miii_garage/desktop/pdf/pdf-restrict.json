@@ -5,8 +5,10 @@
   "cat": "pdf",
   "icon": {
     "base": "page",
-    "motif": "lock",
-    "anim": "turn"
+    "motif": "padlock",
+    "anim": "shake",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><rect x=\"18\" y=\"22\" width=\"12\" height=\"10\" rx=\"2\"/><path d=\"M21 22v-4a3 3 0 016 0v4\"/><path d=\"M24 26v2\"/><path d=\"M31 31l6 6M37 31l-6 6\"/>",
+    "accent": "xmark"
   },
   "keywords": "pdf permissions disable copy pdf prevent printing no edit pdf owner password restrict pdf"
 }

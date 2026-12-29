@@ -4,9 +4,11 @@
   "desc": "Current epoch time and conversions",
   "cat": "utilities",
   "icon": {
-    "base": "dial",
-    "motif": "clock",
-    "anim": "tick"
+    "base": "clock",
+    "motif": "hash",
+    "anim": "tick",
+    "svg": "<circle cx=\"35\" cy=\"35\" r=\"7.5\"/><path d=\"M35 31v4l2.6 1.6\"/><path d=\"M21 16l-2 16M29 16l-2 16M16 21h16M15 28h16\"/>",
+    "accent": "none"
   },
   "keywords": "unix timestamp epoch now current time seconds since 1970"
 }

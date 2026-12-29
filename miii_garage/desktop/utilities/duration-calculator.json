@@ -4,9 +4,11 @@
   "desc": "Add durations like 1h 30m + 2:20:00, convert to ISO 8601",
   "cat": "utilities",
   "icon": {
-    "base": "dial",
-    "motif": "clock",
-    "anim": "tick"
+    "base": "clock",
+    "motif": "arrowsboth",
+    "anim": "swap",
+    "svg": "<circle cx=\"35\" cy=\"35\" r=\"7.5\"/><path d=\"M35 31v4l2.6 1.6\"/><path d=\"M15 24h18M20 20l-4 4 4 4M28 20l4 4-4 4\"/>",
+    "accent": "none"
   },
   "keywords": "duration add time hours minutes iso duration pt1h"
 }

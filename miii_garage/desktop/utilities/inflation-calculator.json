@@ -5,8 +5,10 @@
   "cat": "utilities",
   "icon": {
     "base": "dial",
-    "motif": "percent",
-    "anim": "pulse"
+    "motif": "arrowback",
+    "anim": "bars",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"14\" rx=\"4.5\"/><path d=\"M34 24H16M21 19l-5 5 5 5\"/>",
+    "accent": "none"
   },
   "keywords": "inflation purchasing power future cost cpi"
 }

@@ -4,9 +4,11 @@
   "desc": "“3 days ago” or “in 2 hours” for any date",
   "cat": "utilities",
   "icon": {
-    "base": "dial",
-    "motif": "clock",
-    "anim": "tick"
+    "base": "clock",
+    "motif": "arrowback",
+    "anim": "tick",
+    "svg": "<circle cx=\"35\" cy=\"35\" r=\"7.5\"/><path d=\"M35 31v4l2.6 1.6\"/><path d=\"M34 24H16M21 19l-5 5 5 5\"/>",
+    "accent": "none"
   },
   "keywords": "relative time time ago from now humanize date"
 }

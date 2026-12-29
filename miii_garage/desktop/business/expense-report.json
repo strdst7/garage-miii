@@ -5,8 +5,10 @@
   "cat": "business",
   "icon": {
     "base": "receipt",
-    "motif": "coin",
-    "anim": "bob"
+    "motif": "rows",
+    "anim": "draw",
+    "svg": "<path d=\"M28 25h11v17l-2-2-1.8 2-1.8-2-1.8 2-1.8-2-1.8 2z\"/><path d=\"M16 17h16M16 24h16M16 31h16\"/><path d=\"M19 17v14\" stroke-dasharray=\"1 3\"/><path d=\"M32 30v8M28 34h8\"/>",
+    "accent": "plus"
   },
   "keywords": "expense expense report reimbursement expenses"
 }

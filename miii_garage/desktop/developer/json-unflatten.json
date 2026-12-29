@@ -4,9 +4,11 @@
   "desc": "Dot-path keys back to nested JSON",
   "cat": "developer",
   "icon": {
-    "base": "code",
-    "motif": "sort",
-    "anim": "bob"
+    "base": "brace",
+    "motif": "layers",
+    "anim": "pop",
+    "svg": "<path d=\"M30 27c-2 0-2 2-2 3.5s-.5 2.5-2 2.5 2 1 2 2.5 0 3.5 2 3.5\"/><rect x=\"14\" y=\"16\" width=\"20\" height=\"9\" rx=\"1.5\" stroke-dasharray=\"2 2.5\"/><rect x=\"14\" y=\"27\" width=\"20\" height=\"5\" rx=\"1\"/><path d=\"M24 33v4M21 34.5l3 3 3-3\"/><path d=\"M30 33h8M34 29l4 4-4 4\"/>",
+    "accent": "arrow"
   },
   "keywords": "json unflatten nest expand"
 }

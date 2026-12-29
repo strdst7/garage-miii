@@ -5,8 +5,10 @@
   "cat": "business",
   "icon": {
     "base": "receipt",
-    "motif": "coin",
-    "anim": "bob"
+    "motif": "hours",
+    "anim": "tick",
+    "svg": "<path d=\"M28 25h11v17l-2-2-1.8 2-1.8-2-1.8 2-1.8-2-1.8 2z\"/><circle cx=\"24\" cy=\"24\" r=\"9\"/><path d=\"M24 19v5l4 2\"/><path d=\"M15 15l-2 2M33 15l2 2\"/><circle cx=\"24\" cy=\"24\" r=\"9\"/><path d=\"M24 18v12M21 21h4.5a2 2 0 010 4H22a2 2 0 000 4h5\"/>",
+    "accent": "none"
   },
   "keywords": "salary hourly annual wage pay per hour"
 }

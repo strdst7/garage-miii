@@ -4,9 +4,11 @@
   "desc": "id_ed25519 / id_rsa key pairs ready for ~/.ssh and GitHub",
   "cat": "security",
   "icon": {
-    "base": "shield",
+    "base": "bubble",
     "motif": "key",
-    "anim": "turn"
+    "anim": "drop",
+    "svg": "<path d=\"M28 26h12a2.5 2.5 0 012.5 2.5v6a2.5 2.5 0 01-2.5 2.5h-5l-5 4v-4h-2a2.5 2.5 0 01-2.5-2.5v-6A2.5 2.5 0 0128 26z\"/><circle cx=\"18.5\" cy=\"24\" r=\"3.6\"/><path d=\"M22 24h12M29 24v4M26 24v3\"/>",
+    "accent": "none"
   },
   "keywords": "ssh key ssh-keygen id_rsa id_ed25519 authorized_keys github ssh key"
 }

@@ -4,9 +4,11 @@
   "desc": "Alphabetize keys at every level",
   "cat": "developer",
   "icon": {
-    "base": "code",
-    "motif": "sort",
-    "anim": "bob"
+    "base": "brace",
+    "motif": "sortaz",
+    "anim": "swap",
+    "svg": "<path d=\"M30 27c-2 0-2 2-2 3.5s-.5 2.5-2 2.5 2 1 2 2.5 0 3.5 2 3.5\"/><path d=\"M17 17v14M14 28l3 3 3-3\"/><path d=\"M24 18h9M24 24h7M24 30h5\"/>",
+    "accent": "none"
   },
   "keywords": "json sort keys order canonical"
 }

@@ -4,9 +4,11 @@
   "desc": "INSERT statements from an array of JSON objects",
   "cat": "developer",
   "icon": {
-    "base": "code",
-    "motif": "list",
-    "anim": "bars"
+    "base": "brace",
+    "motif": "sql",
+    "anim": "swap",
+    "svg": "<path d=\"M30 27c-2 0-2 2-2 3.5s-.5 2.5-2 2.5 2 1 2 2.5 0 3.5 2 3.5\"/><ellipse cx=\"24\" cy=\"18\" rx=\"9\" ry=\"3.4\"/><path d=\"M15 18v7c0 1.9 4 3.4 9 3.4s9-1.5 9-3.4v-7\"/><path d=\"M15 25v6c0 1.9 4 3.4 9 3.4s9-1.5 9-3.4v-6\"/><path d=\"M30 32h8l-3-3M38 36h-8l3 3\"/>",
+    "accent": "swap"
   },
   "keywords": "json to sql sql insert from json"
 }

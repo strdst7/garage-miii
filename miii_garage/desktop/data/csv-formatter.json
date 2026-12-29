@@ -5,8 +5,10 @@
   "cat": "data",
   "icon": {
     "base": "table",
-    "motif": "list",
-    "anim": "bars"
+    "motif": "rows",
+    "anim": "draw",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"11\" rx=\"2\"/><path d=\"M26 30h14M26 33.5h14M33 26v11\"/><path d=\"M16 17h16M16 24h16M16 31h16\"/><path d=\"M19 17v14\" stroke-dasharray=\"1 3\"/>",
+    "accent": "none"
   },
   "keywords": "csv formatter format csv clean csv quoting"
 }

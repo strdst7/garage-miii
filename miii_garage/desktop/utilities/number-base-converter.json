@@ -5,8 +5,10 @@
   "cat": "utilities",
   "icon": {
     "base": "dial",
-    "motif": "swap",
-    "anim": "swap"
+    "motif": "switch",
+    "anim": "swap",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"14\" rx=\"4.5\"/><path d=\"M15 20h15l-4-4M33 28H18l4 4\"/><path d=\"M30 33h8M34 29l4 4-4 4\"/>",
+    "accent": "arrow"
   },
   "keywords": "base converter binary to decimal decimal to hex hex to decimal radix two's complement"
 }

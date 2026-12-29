@@ -5,8 +5,10 @@
   "cat": "pdf",
   "icon": {
     "base": "page",
-    "motif": "eye",
-    "anim": "blink"
+    "motif": "glass",
+    "anim": "blink",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><circle cx=\"22\" cy=\"22\" r=\"5\"/><path d=\"M26 26l5 5\"/>",
+    "accent": "none"
   },
   "keywords": "view read open pdf reader viewer search"
 }

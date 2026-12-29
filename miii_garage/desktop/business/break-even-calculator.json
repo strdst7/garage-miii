@@ -4,9 +4,11 @@
   "desc": "Units and revenue needed to cover costs",
   "cat": "business",
   "icon": {
-    "base": "receipt",
-    "motif": "percent",
-    "anim": "pulse"
+    "base": "table",
+    "motif": "target",
+    "anim": "pop",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"11\" rx=\"2\"/><path d=\"M26 30h14M26 33.5h14M33 26v11\"/><circle cx=\"24\" cy=\"24\" r=\"9\" stroke-dasharray=\"2 3\"/><circle cx=\"24\" cy=\"24\" r=\"3.4\"/><path d=\"M31 33l2.5 2.5 5-6\"/>",
+    "accent": "check"
   },
   "keywords": "break even breakeven fixed costs contribution margin"
 }

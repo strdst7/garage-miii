@@ -5,8 +5,10 @@
   "cat": "pdf",
   "icon": {
     "base": "page",
-    "motif": "resize",
-    "anim": "out"
+    "motif": "ruler",
+    "anim": "out",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><path d=\"M14 20h20v9H14z\"/><path d=\"M18 20v4M22 20v6M26 20v4M30 20v6\"/>",
+    "accent": "none"
   },
   "keywords": "page size dimensions orientation a4 or letter media box landscape"
 }

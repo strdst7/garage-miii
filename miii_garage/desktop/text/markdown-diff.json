@@ -6,7 +6,9 @@
   "icon": {
     "base": "page",
     "motif": "diff",
-    "anim": "swap"
+    "anim": "swap",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><path d=\"M14 19h8M28 19h6M14 29h6M26 29h8\"/><path d=\"M24 14v20\" stroke-dasharray=\"1 3\"/><path d=\"M16 33l2.5-7 9.5-9.5 4 4-9.5 9.5z\"/><path d=\"M28 17.5l4 4\"/><path d=\"M16 33l6-1\"/>",
+    "accent": "none"
   },
   "keywords": "markdown diff compare markdown readme diff"
 }

@@ -5,8 +5,10 @@
   "cat": "pdf",
   "icon": {
     "base": "page",
-    "motif": "cross",
-    "anim": "shake"
+    "motif": "emptybox",
+    "anim": "shake",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><rect x=\"15\" y=\"18\" width=\"18\" height=\"12\" rx=\"2\" stroke-dasharray=\"3 3\"/><path d=\"M17.5 17.5l13 13M30.5 17.5l-13 13\"/><path d=\"M31 31l6 6M37 31l-6 6\"/>",
+    "accent": "xmark"
   },
   "keywords": "remove range delete range cut pages"
 }

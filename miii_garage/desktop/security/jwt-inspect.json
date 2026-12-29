@@ -5,8 +5,10 @@
   "cat": "security",
   "icon": {
     "base": "shield",
-    "motif": "search",
-    "anim": "peek"
+    "motif": "inspect",
+    "anim": "peek",
+    "svg": "<path d=\"M33 24l8 2.8v6c0 4.8-4 8.4-8 10.4-4-2-8-5.6-8-10.4v-6z\" transform=\"scale(.92) translate(2.6,1.6)\"/><circle cx=\"22\" cy=\"22\" r=\"6.5\"/><path d=\"M27 27l5.5 5.5\"/><path d=\"M19 22h6M22 19v6\"/>",
+    "accent": "none"
   },
   "keywords": "token expiry claims inspect jwt oauth"
 }

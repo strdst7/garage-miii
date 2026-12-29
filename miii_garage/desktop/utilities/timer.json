@@ -4,9 +4,11 @@
   "desc": "Minutes-and-seconds timer with an alarm",
   "cat": "utilities",
   "icon": {
-    "base": "dial",
-    "motif": "clock",
-    "anim": "tick"
+    "base": "clock",
+    "motif": "timer",
+    "anim": "tick",
+    "svg": "<circle cx=\"35\" cy=\"35\" r=\"7.5\"/><path d=\"M35 31v4l2.6 1.6\"/><path d=\"M24 18v6l4 2\"/><path d=\"M18 14h12\"/>",
+    "accent": "none"
   },
   "keywords": "timer countdown kitchen timer alarm 5 minute timer online timer"
 }

@@ -5,8 +5,10 @@
   "cat": "business",
   "icon": {
     "base": "receipt",
-    "motif": "coin",
-    "anim": "bob"
+    "motif": "stamp",
+    "anim": "pulse",
+    "svg": "<path d=\"M28 25h11v17l-2-2-1.8 2-1.8-2-1.8 2-1.8-2-1.8 2z\"/><rect x=\"15\" y=\"26\" width=\"18\" height=\"7\" rx=\"2\"/><path d=\"M20 26v-4a4 4 0 018 0v4\"/><path d=\"M19 22h10\" stroke-dasharray=\"1 3\"/>",
+    "accent": "none"
   },
   "keywords": "proforma invoice pro forma preliminary invoice customs invoice"
 }

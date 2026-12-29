@@ -5,8 +5,10 @@
   "cat": "files",
   "icon": {
     "base": "folder",
-    "motif": "unzip",
-    "anim": "out"
+    "motif": "browse",
+    "anim": "peek",
+    "svg": "<path d=\"M26 29h6l2.5 3H43v9.5H26z\"/><path d=\"M15 18h9l2 3h7v11H15z\"/><circle cx=\"24\" cy=\"25\" r=\"3\"/><path d=\"M30 34c1.5-2.5 5-2.5 7 0-2 2.5-5.5 2.5-7 0z\"/><circle cx=\"33.5\" cy=\"34\" r=\"1.2\"/>",
+    "accent": "eye2"
   },
   "keywords": "browse zip list contents preview archive"
 }

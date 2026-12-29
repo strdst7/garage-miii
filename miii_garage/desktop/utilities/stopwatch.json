@@ -4,9 +4,11 @@
   "desc": "Precise stopwatch with lap times",
   "cat": "utilities",
   "icon": {
-    "base": "dial",
-    "motif": "clock",
-    "anim": "tick"
+    "base": "clock",
+    "motif": "clockface",
+    "anim": "tick",
+    "svg": "<circle cx=\"35\" cy=\"35\" r=\"7.5\"/><path d=\"M35 31v4l2.6 1.6\"/><circle cx=\"24\" cy=\"24\" r=\"9\"/><path d=\"M24 19v5l4 2\"/><path d=\"M32 30l6 3.5-6 3.5z\"/>",
+    "accent": "play2"
   },
   "keywords": "stopwatch lap timer chronometer stop watch"
 }

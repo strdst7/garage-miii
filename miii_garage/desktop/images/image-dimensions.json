@@ -5,8 +5,10 @@
   "cat": "images",
   "icon": {
     "base": "img",
-    "motif": "resize",
-    "anim": "out"
+    "motif": "ruler",
+    "anim": "tick",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"11\" rx=\"2.5\"/><circle cx=\"30\" cy=\"30\" r=\"1.4\"/><path d=\"M14 20h20v9H14z\"/><path d=\"M18 20v4M22 20v6M26 20v4M30 20v6\"/>",
+    "accent": "none"
   },
   "keywords": "dimensions size resolution aspect ratio megapixels width height"
 }

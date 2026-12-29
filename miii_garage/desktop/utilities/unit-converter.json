@@ -5,8 +5,10 @@
   "cat": "utilities",
   "icon": {
     "base": "dial",
-    "motif": "swap",
-    "anim": "swap"
+    "motif": "switch",
+    "anim": "swap",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"14\" rx=\"4.5\"/><path d=\"M15 20h15l-4-4M33 28H18l4 4\"/><path d=\"M14 24h20\"/><path d=\"M17 21v6M24 20v8M31 21v6\"/>",
+    "accent": "none"
   },
   "keywords": "unit convert metric imperial conversion",
   "rank": 1

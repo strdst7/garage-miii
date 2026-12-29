@@ -4,9 +4,11 @@
   "desc": "Screen, features and capabilities of this browser",
   "cat": "developer",
   "icon": {
-    "base": "code",
-    "motif": "info",
-    "anim": "pulse"
+    "base": "window",
+    "motif": "info2",
+    "anim": "peek",
+    "svg": "<rect x=\"25\" y=\"26\" width=\"16\" height=\"12\" rx=\"2\"/><path d=\"M25 29.5h16\"/><circle cx=\"27.6\" cy=\"27.8\" r=\".8\" fill=\"currentColor\"/><circle cx=\"24\" cy=\"24\" r=\"9\"/><path d=\"M24 23v7M24 20v.1\"/>",
+    "accent": "none"
   },
   "keywords": "browser info capabilities screen size device pixel ratio webgl features"
 }

@@ -5,8 +5,10 @@
   "cat": "utilities",
   "icon": {
     "base": "dial",
-    "motif": "barcode",
-    "anim": "bars"
+    "motif": "barscan",
+    "anim": "bars",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"14\" rx=\"4.5\"/><rect x=\"15\" y=\"16\" width=\"18\" height=\"7\" rx=\"1.5\"/><path d=\"M17 20v.1M20 20v.1M23 20v.1M26 20v.1M29 20v.1\"/><path d=\"M15 27h18M15 30h18M15 33h10\"/><path d=\"M31 34h4M33 31v6M37 37h.1\"/>",
+    "accent": "num"
   },
   "keywords": "ean ean-13 ean13 product barcode gtin"
 }

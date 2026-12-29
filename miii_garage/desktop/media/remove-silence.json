@@ -5,8 +5,10 @@
   "cat": "media",
   "icon": {
     "base": "media",
-    "motif": "wave",
-    "anim": "eq"
+    "motif": "trim",
+    "anim": "wipe",
+    "svg": "<rect x=\"25\" y=\"26\" width=\"16\" height=\"11\" rx=\"2.5\"/><path d=\"M25 29.6h16\" stroke-dasharray=\"1 2.4\"/><path d=\"M14 24h20\"/><path d=\"M18 18v12M30 18v12\" stroke-dasharray=\"2 2\"/><path d=\"M31 31l6 6M37 31l-6 6\"/>",
+    "accent": "xmark"
   },
   "keywords": "remove silence trim silence cut pauses podcast dead air silence remover"
 }

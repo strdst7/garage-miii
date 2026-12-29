@@ -5,8 +5,10 @@
   "cat": "text",
   "icon": {
     "base": "page",
-    "motif": "search",
-    "anim": "peek"
+    "motif": "hashtag",
+    "anim": "pop",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><path d=\"M20 14l-2 20M30 14l-2 20M14 21h20M13 28h20\"/><path d=\"M30 33h8M34 29l4 4-4 4\"/>",
+    "accent": "arrow"
   },
   "keywords": "hashtags tags social"
 }

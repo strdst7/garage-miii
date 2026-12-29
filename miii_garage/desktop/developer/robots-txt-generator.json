@@ -4,9 +4,11 @@
   "desc": "Generate clean robots.txt rules for Googlebot, Bingbot, OAI-SearchBot, Claude-SearchBot and PerplexityBot",
   "cat": "developer",
   "icon": {
-    "base": "code",
-    "motif": "globe",
-    "anim": "spin"
+    "base": "globeNone",
+    "motif": "spider",
+    "anim": "net",
+    "svg": "<circle cx=\"35\" cy=\"35\" r=\"7\"/><path d=\"M28 35h14M35 28c2.2 2.4 2.2 11.6 0 14\"/><path d=\"M24 26a3 3 0 100-6 3 3 0 000 6z\"/><path d=\"M24 20v-3M24 26v3M21 21l-3-2M21 25l-3 2M27 21l3-2M27 25l3 2\"/>",
+    "accent": "none"
   },
   "keywords": "robots.txt generator ai crawler robots.txt gptbot robots oai-searchbot seo robots generator perplexitybot"
 }

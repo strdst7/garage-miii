@@ -5,8 +5,10 @@
   "cat": "text",
   "icon": {
     "base": "page",
-    "motif": "text",
-    "anim": "pulse"
+    "motif": "type",
+    "anim": "pop",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><path d=\"M15 32l8-17 8 17M18 26h10\"/><circle cx=\"32\" cy=\"30\" r=\"4\"/><path d=\"M35 33l4 4\"/><path d=\"M30 33h8M34 29l4 4-4 4\"/>",
+    "accent": "arrow"
   },
   "keywords": "uppercase case convert variable name upper"
 }

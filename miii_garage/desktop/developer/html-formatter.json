@@ -5,8 +5,10 @@
   "cat": "developer",
   "icon": {
     "base": "code",
-    "motif": "list",
-    "anim": "bars"
+    "motif": "brackets",
+    "anim": "draw",
+    "svg": "<path d=\"M19 35l-5 5.5 5 5.5M29 35l5 5.5-5 5.5\" transform=\"translate(0,-12) scale(.86) translate(3,10)\"/><path d=\"M21 17l-7 7.5 7 7.5M27 17l7 7.5-7 7.5\"/><path d=\"M24 15v18\" stroke-dasharray=\"2 3\"/>",
+    "accent": "none"
   },
   "keywords": "html formatter beautify html html prettify indent html"
 }

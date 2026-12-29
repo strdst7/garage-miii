@@ -6,7 +6,9 @@
   "icon": {
     "base": "page",
     "motif": "lock",
-    "anim": "turn"
+    "anim": "turn",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><rect x=\"17\" y=\"22\" width=\"14\" height=\"11\" rx=\"2.5\"/><path d=\"M20 22v-3.5a4 4 0 018 0V22\"/><path d=\"M24 26v3\"/><circle cx=\"33\" cy=\"33\" r=\"3\"/><path d=\"M33 32v2\"/>",
+    "accent": "lockdot"
   },
   "keywords": "protect pdf password protect pdf encrypt pdf lock pdf secure pdf aes pdf"
 }

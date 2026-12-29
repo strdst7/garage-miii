@@ -4,9 +4,11 @@
   "desc": "Unix time, ISO 8601 and time zones",
   "cat": "developer",
   "icon": {
-    "base": "code",
-    "motif": "clock",
-    "anim": "tick"
+    "base": "clock",
+    "motif": "timetz",
+    "anim": "tick",
+    "svg": "<circle cx=\"35\" cy=\"35\" r=\"7.5\"/><path d=\"M35 31v4l2.6 1.6\"/><circle cx=\"24\" cy=\"24\" r=\"9\"/><path d=\"M24 19v5.5l4 2.5\"/><path d=\"M14 34h20\"/><path d=\"M30 32h8l-3-3M38 36h-8l3 3\"/>",
+    "accent": "swap"
   },
   "keywords": "timestamp unix epoch date iso time zone"
 }

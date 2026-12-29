@@ -4,9 +4,11 @@
   "desc": "Print Markdown as a styled PDF (any language)",
   "cat": "pdf",
   "icon": {
-    "base": "page",
-    "motif": "swap",
-    "anim": "swap"
+    "base": "doc",
+    "motif": "docpencil",
+    "anim": "in",
+    "svg": "<path d=\"M27 19h7l3.5 3.5V40H27z\"/><path d=\"M34 19v3.5h3.5\"/><path d=\"M29.5 32h5M29.5 35.5h4\"/><rect x=\"15\" y=\"15\" width=\"14\" height=\"17\" rx=\"2\"/><path d=\"M18 20h8M18 24h8\"/><path d=\"M30 30l2-5 3-3 2 2-3 3z\"/><path d=\"M38 33h-8M34 29l-4 4 4 4\"/>",
+    "accent": "arrowback"
   },
   "keywords": "markdown to pdf md to pdf readme to pdf"
 }

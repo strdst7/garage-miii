@@ -5,8 +5,10 @@
   "cat": "developer",
   "icon": {
     "base": "code",
-    "motif": "swap",
-    "anim": "swap"
+    "motif": "utf",
+    "anim": "peek",
+    "svg": "<path d=\"M19 35l-5 5.5 5 5.5M29 35l5 5.5-5 5.5\" transform=\"translate(0,-12) scale(.86) translate(3,10)\"/><path d=\"M15 20h6v4a3 3 0 01-6 0z\"/><path d=\"M25 20v8M31 20v8M25 24h6\"/><path d=\"M30 34c1.5-2.5 5-2.5 7 0-2 2.5-5.5 2.5-7 0z\"/><circle cx=\"33.5\" cy=\"34\" r=\"1.2\"/>",
+    "accent": "eye2"
   },
   "keywords": "unicode character inspect invisible utf-8 bytes emoji"
 }

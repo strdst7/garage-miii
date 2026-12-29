@@ -6,7 +6,9 @@
   "icon": {
     "base": "palette",
     "motif": "button",
-    "anim": "pulse"
+    "anim": "pop",
+    "svg": "<path d=\"M31 25c4 0 6.5 2.6 6.5 6 0 1.8-1.2 2.4-2.6 2.4h-1.3a1.4 1.4 0 000 2.8c.5 1.4-.4 2.4-2.2 2.4-3.8 0-6.5-2.8-6.5-6C25 28 27.5 25 31 25z\"/><rect x=\"14\" y=\"20\" width=\"20\" height=\"10\" rx=\"5\"/><path d=\"M20 25h8\"/><path d=\"M32 30v8M28 34h8\"/>",
+    "accent": "plus"
   },
   "keywords": "css button button generator button style hover"
 }

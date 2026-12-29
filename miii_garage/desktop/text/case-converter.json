@@ -5,8 +5,10 @@
   "cat": "text",
   "icon": {
     "base": "page",
-    "motif": "text",
-    "anim": "pulse"
+    "motif": "chars",
+    "anim": "swap",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><path d=\"M15 22l4-8 4 8M16.5 19h5\"/><path d=\"M27 22v-8h3a2.5 2.5 0 010 5h-3M27 19h3.5a2.5 2.5 0 010 5H27\"/><path d=\"M30 33h8M32 31l-2 2 2 2M36 31l2 2-2 2\"/>",
+    "accent": "arrowsboth"
   },
   "keywords": "case uppercase lowercase title case sentence case"
 }

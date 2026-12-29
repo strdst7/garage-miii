@@ -5,8 +5,10 @@
   "cat": "design",
   "icon": {
     "base": "palette",
-    "motif": "ruler",
-    "anim": "out"
+    "motif": "viewport",
+    "anim": "out",
+    "svg": "<path d=\"M31 25c4 0 6.5 2.6 6.5 6 0 1.8-1.2 2.4-2.6 2.4h-1.3a1.4 1.4 0 000 2.8c.5 1.4-.4 2.4-2.2 2.4-3.8 0-6.5-2.8-6.5-6C25 28 27.5 25 31 25z\"/><rect x=\"13\" y=\"17\" width=\"22\" height=\"14\" rx=\"2\"/><path d=\"M18 21h12M18 27h7\"/><path d=\"M30 33h8M32 31l-2 2 2 2M36 31l2 2-2 2\"/>",
+    "accent": "arrowsboth"
   },
   "keywords": "vw to px vh viewport units vw calculator"
 }

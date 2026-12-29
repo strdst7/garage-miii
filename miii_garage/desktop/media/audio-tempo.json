@@ -5,8 +5,10 @@
   "cat": "media",
   "icon": {
     "base": "media",
-    "motif": "wave",
-    "anim": "eq"
+    "motif": "metronome",
+    "anim": "tick",
+    "svg": "<rect x=\"25\" y=\"26\" width=\"16\" height=\"11\" rx=\"2.5\"/><path d=\"M25 29.6h16\" stroke-dasharray=\"1 2.4\"/><path d=\"M19 33l5-16 5 16z\"/><path d=\"M24 17l4-6\" /><circle cx=\"34\" cy=\"33\" r=\"2\"/>",
+    "accent": "dot"
   },
   "keywords": "tempo time stretch slow down without pitch speed up podcast practice speed bpm change"
 }

@@ -5,8 +5,10 @@
   "cat": "utilities",
   "icon": {
     "base": "dial",
-    "motif": "barcode",
-    "anim": "bars"
+    "motif": "barcodes",
+    "anim": "bars",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"14\" rx=\"4.5\"/><path d=\"M15 17v14M18 17v14M22 17v14M26 17v14M30 17v14M33 17v14\"/>",
+    "accent": "none"
   },
   "keywords": "barcode code 128 ean upc code 39 label"
 }

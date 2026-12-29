@@ -5,8 +5,10 @@
   "cat": "utilities",
   "icon": {
     "base": "dial",
-    "motif": "swap",
-    "anim": "swap"
+    "motif": "box2",
+    "anim": "swap",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"14\" rx=\"4.5\"/><path d=\"M15 19l9-5 9 5v10l-9 5-9-5z\"/><path d=\"M15 19l9 5 9-5M24 24v10\"/><path d=\"M30 33h8M32 31l-2 2 2 2M36 31l2 2-2 2\"/>",
+    "accent": "arrowsboth"
   },
   "keywords": "volume liters gallons cups ml convert"
 }

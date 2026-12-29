@@ -4,9 +4,11 @@
   "desc": "Strip utm_, fbclid, gclid and other tracking from links",
   "cat": "developer",
   "icon": {
-    "base": "code",
-    "motif": "globe",
-    "anim": "spin"
+    "base": "globeNone",
+    "motif": "clean",
+    "anim": "wipe",
+    "svg": "<circle cx=\"35\" cy=\"35\" r=\"7\"/><path d=\"M28 35h14M35 28c2.2 2.4 2.2 11.6 0 14\"/><path d=\"M16 30l4-10 10-10 5 5-10 10z\"/><path d=\"M28 22l3 3\" /><path d=\"M14 34h8\" stroke-dasharray=\"1 3\"/>",
+    "accent": "none"
   },
   "keywords": "clean url remove tracking utm remover fbclid gclid tracking parameters"
 }

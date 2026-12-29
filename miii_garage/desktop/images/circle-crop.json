@@ -5,8 +5,10 @@
   "cat": "images",
   "icon": {
     "base": "img",
-    "motif": "crop",
-    "anim": "crop"
+    "motif": "circle",
+    "anim": "crop",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"11\" rx=\"2.5\"/><circle cx=\"30\" cy=\"30\" r=\"1.4\"/><circle cx=\"24\" cy=\"24\" r=\"9\"/><path d=\"M16 16l16 16\" stroke-dasharray=\"1 4\"/>",
+    "accent": "none"
   },
   "keywords": "circle crop round avatar profile picture circular image"
 }

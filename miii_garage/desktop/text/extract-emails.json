@@ -5,8 +5,10 @@
   "cat": "text",
   "icon": {
     "base": "page",
-    "motif": "search",
-    "anim": "peek"
+    "motif": "atmark",
+    "anim": "pop",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><circle cx=\"24\" cy=\"24\" r=\"6\"/><path d=\"M30 24v3a3 3 0 006 0v-3a12 12 0 10-4.6 9.4\"/><path d=\"M30 33h8M34 29l4 4-4 4\"/>",
+    "accent": "arrow"
   },
   "keywords": "extract emails email addresses harvest"
 }

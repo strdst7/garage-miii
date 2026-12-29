@@ -5,8 +5,10 @@
   "cat": "social",
   "icon": {
     "base": "bubble",
-    "motif": "image",
-    "anim": "pulse"
+    "motif": "frame2",
+    "anim": "pop",
+    "svg": "<path d=\"M28 26h12a2.5 2.5 0 012.5 2.5v6a2.5 2.5 0 01-2.5 2.5h-5l-5 4v-4h-2a2.5 2.5 0 01-2.5-2.5v-6A2.5 2.5 0 0128 26z\"/><rect x=\"13\" y=\"18\" width=\"22\" height=\"12\" rx=\"6\"/><path d=\"M18 24h12\"/><path d=\"M30 33h8M34 29l4 4-4 4\"/>",
+    "accent": "arrow"
   },
   "keywords": "twitter header x header banner social post template"
 }

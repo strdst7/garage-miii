@@ -5,8 +5,10 @@
   "cat": "pdf",
   "icon": {
     "base": "page",
-    "motif": "swap",
-    "anim": "swap"
+    "motif": "arrow-jpg",
+    "anim": "swap",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><path d=\"M18 32l12-13M30 21v-2h-2\"/><path d=\"M30 25v5h-5\"/><path d=\"M30 32h8l-3-3M38 36h-8l3 3\"/>",
+    "accent": "swap"
   },
   "keywords": "pdf to jpg pdf to jpeg convert pdf to image"
 }

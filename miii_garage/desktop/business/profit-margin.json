@@ -5,8 +5,10 @@
   "cat": "business",
   "icon": {
     "base": "receipt",
-    "motif": "percent",
-    "anim": "pulse"
+    "motif": "chartup",
+    "anim": "bars",
+    "svg": "<path d=\"M28 25h11v17l-2-2-1.8 2-1.8-2-1.8 2-1.8-2-1.8 2z\"/><path d=\"M15 31l6-7 5 4 7-9\"/><path d=\"M29 19h4v4\"/><path d=\"M31 36l6-6\"/><circle cx=\"31.6\" cy=\"30.6\" r=\"1.6\"/><circle cx=\"36.4\" cy=\"35.4\" r=\"1.6\"/>",
+    "accent": "percent2"
   },
   "keywords": "profit margin margin gross margin profit"
 }

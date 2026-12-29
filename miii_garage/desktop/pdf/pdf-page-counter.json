@@ -5,8 +5,10 @@
   "cat": "pdf",
   "icon": {
     "base": "page",
-    "motif": "hash",
-    "anim": "pulse"
+    "motif": "numbers",
+    "anim": "tick",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><path d=\"M15 18h6M18 18v12\"/><circle cx=\"27\" cy=\"21\" r=\"3\"/><circle cx=\"27\" cy=\"29\" r=\"3\"/><path d=\"M33 24h.1\"/><circle cx=\"34\" cy=\"33\" r=\"2\"/>",
+    "accent": "dot"
   },
   "keywords": "page count how many pages count pages"
 }

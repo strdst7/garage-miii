@@ -5,8 +5,10 @@
   "cat": "text",
   "icon": {
     "base": "page",
-    "motif": "grid",
-    "anim": "fade"
+    "motif": "brackets",
+    "anim": "swap",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><path d=\"M21 17l-7 7.5 7 7.5M27 17l7 7.5-7 7.5\"/><path d=\"M24 15v18\" stroke-dasharray=\"2 3\"/><path d=\"M30 33h8M34 29l4 4-4 4\"/>",
+    "accent": "arrow"
   },
   "keywords": "markdown to html md to html convert markdown"
 }

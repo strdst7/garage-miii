@@ -4,9 +4,11 @@
   "desc": "Screenshot inside a modern phone frame",
   "cat": "images",
   "icon": {
-    "base": "img",
-    "motif": "device",
-    "anim": "bob"
+    "base": "window",
+    "motif": "person",
+    "anim": "pop",
+    "svg": "<rect x=\"25\" y=\"26\" width=\"16\" height=\"12\" rx=\"2\"/><path d=\"M25 29.5h16\"/><circle cx=\"27.6\" cy=\"27.8\" r=\".8\" fill=\"currentColor\"/><circle cx=\"24\" cy=\"21\" r=\"4\"/><path d=\"M17 31a7 7 0 0114 0\"/>",
+    "accent": "none"
   },
   "keywords": "phone mockup mockup device frame screenshot frame"
 }

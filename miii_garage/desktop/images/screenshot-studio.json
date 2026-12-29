@@ -4,9 +4,11 @@
   "desc": "Frame screenshots with backgrounds, shadows and annotations",
   "cat": "images",
   "icon": {
-    "base": "img",
-    "motif": "device",
-    "anim": "bob"
+    "base": "window",
+    "motif": "cropbox",
+    "anim": "crop",
+    "svg": "<rect x=\"25\" y=\"26\" width=\"16\" height=\"12\" rx=\"2\"/><path d=\"M25 29.5h16\"/><circle cx=\"27.6\" cy=\"27.8\" r=\".8\" fill=\"currentColor\"/><path d=\"M18 13v22h22\"/><path d=\"M11 18h22v22\"/><path d=\"M30 35l1.5-4 3.5-3.5 2 2-3.5 3.5z\"/>",
+    "accent": "pen"
   },
   "keywords": "screenshot mockup browser frame background shadow annotate",
   "rank": 1

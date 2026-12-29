@@ -5,8 +5,10 @@
   "cat": "business",
   "icon": {
     "base": "receipt",
-    "motif": "percent",
-    "anim": "pulse"
+    "motif": "percent2",
+    "anim": "bars",
+    "svg": "<path d=\"M28 25h11v17l-2-2-1.8 2-1.8-2-1.8 2-1.8-2-1.8 2z\"/><circle cx=\"19\" cy=\"19\" r=\"2.6\"/><circle cx=\"29\" cy=\"29\" r=\"2.6\"/><path d=\"M30 17l-12 14\"/><path d=\"M30 33h8M34 29l4 4-4 4\"/>",
+    "accent": "arrow"
   },
   "keywords": "markup price cost plus"
 }

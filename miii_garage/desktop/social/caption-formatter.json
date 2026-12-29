@@ -5,8 +5,10 @@
   "cat": "social",
   "icon": {
     "base": "bubble",
-    "motif": "hash",
-    "anim": "pulse"
+    "motif": "textlines",
+    "anim": "draw",
+    "svg": "<path d=\"M28 26h12a2.5 2.5 0 012.5 2.5v6a2.5 2.5 0 01-2.5 2.5h-5l-5 4v-4h-2a2.5 2.5 0 01-2.5-2.5v-6A2.5 2.5 0 0128 26z\"/><path d=\"M16 20h16M16 24h16M16 28h10\"/><path d=\"M20 14l-2 20M30 14l-2 20M14 21h20M13 28h20\"/>",
+    "accent": "none"
   },
   "keywords": "caption instagram caption line breaks spacing format caption",
   "rank": 1

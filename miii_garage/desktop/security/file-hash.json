@@ -4,9 +4,11 @@
   "desc": "SHA-256, SHA-384, SHA-512 and SHA-1 of any file, verify downloads",
   "cat": "security",
   "icon": {
-    "base": "shield",
-    "motif": "hash",
-    "anim": "pulse"
+    "base": "folder",
+    "motif": "hashalgo",
+    "anim": "draw",
+    "svg": "<path d=\"M26 29h6l2.5 3H43v9.5H26z\"/><rect x=\"15\" y=\"15\" width=\"8\" height=\"8\" rx=\"2\"/><rect x=\"25\" y=\"25\" width=\"8\" height=\"8\" rx=\"2\"/><path d=\"M23 19h4v6h-2\"/>",
+    "accent": "none"
   },
   "keywords": "checksum file hash sha256 file verify download sha256sum integrity"
 }

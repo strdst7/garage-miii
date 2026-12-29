@@ -4,9 +4,11 @@
   "desc": "Build standard 5-field cron schedules visually with human explanations and next 10 run timestamps",
   "cat": "developer",
   "icon": {
-    "base": "code",
-    "motif": "calendar",
-    "anim": "drop"
+    "base": "calendar",
+    "motif": "clock",
+    "anim": "tick",
+    "svg": "<rect x=\"26\" y=\"27\" width=\"14\" height=\"12\" rx=\"2\"/><path d=\"M26 31h14M30 24.5v3M36 24.5v3\"/><circle cx=\"24\" cy=\"24\" r=\"9\"/><path d=\"M24 19v5.5l4 2.5\"/>",
+    "accent": "none"
   },
   "keywords": "cron builder cron expression generator crontab maker schedule generator cloudflare cron"
 }

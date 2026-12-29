@@ -5,8 +5,10 @@
   "cat": "utilities",
   "icon": {
     "base": "dial",
-    "motif": "swap",
-    "anim": "swap"
+    "motif": "hexview",
+    "anim": "swap",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"14\" rx=\"4.5\"/><path d=\"M15 18h3M20 18h3M25 18h3M30 18h3M15 22h3M20 22h3M25 22h3M30 22h3M15 26h3M20 26h3M25 26h3\"/><path d=\"M15 31h12\"/><path d=\"M30 33h8M32 31l-2 2 2 2M36 31l2 2-2 2\"/>",
+    "accent": "arrowsboth"
   },
   "keywords": "bytes kb mb gb tb kib"
 }

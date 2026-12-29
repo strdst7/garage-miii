@@ -5,8 +5,10 @@
   "cat": "utilities",
   "icon": {
     "base": "dial",
-    "motif": "text",
-    "anim": "pulse"
+    "motif": "words",
+    "anim": "draw",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"14\" rx=\"4.5\"/><path d=\"M14 24h20\"/><path d=\"M17 20l-3 4 3 4M31 20l3 4-3 4\"/><path d=\"M24 17v14\" stroke-dasharray=\"1 4\"/>",
+    "accent": "none"
   },
   "keywords": "number to words spell number numbers in words write number ordinal"
 }

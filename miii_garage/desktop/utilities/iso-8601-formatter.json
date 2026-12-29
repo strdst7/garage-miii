@@ -4,9 +4,11 @@
   "desc": "A date in ISO 8601, RFC 2822, Unix and more",
   "cat": "utilities",
   "icon": {
-    "base": "dial",
-    "motif": "clock",
-    "anim": "tick"
+    "base": "clock",
+    "motif": "text",
+    "anim": "tick",
+    "svg": "<circle cx=\"35\" cy=\"35\" r=\"7.5\"/><path d=\"M35 31v4l2.6 1.6\"/><path d=\"M17 19h14M24 19v14M21 33h6\"/><path d=\"M30 32h8l-3-3M38 36h-8l3 3\"/>",
+    "accent": "swap"
   },
   "keywords": "iso 8601 date format rfc 2822 utc timestamp format"
 }

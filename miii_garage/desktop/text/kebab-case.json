@@ -5,8 +5,10 @@
   "cat": "text",
   "icon": {
     "base": "page",
-    "motif": "text",
-    "anim": "pulse"
+    "motif": "patternstrip",
+    "anim": "draw",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><path d=\"M14 20h20M14 24h20M14 28h20\"/><path d=\"M18 18v12M24 18v12M30 18v12\" stroke-dasharray=\"1 3\"/><path d=\"M30 33h8M34 29l4 4-4 4\"/>",
+    "accent": "arrow"
   },
   "keywords": "kebab-case case convert variable name kebab"
 }

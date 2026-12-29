@@ -5,8 +5,10 @@
   "cat": "files",
   "icon": {
     "base": "folder",
-    "motif": "text",
-    "anim": "pulse"
+    "motif": "rename",
+    "anim": "draw",
+    "svg": "<path d=\"M26 29h6l2.5 3H43v9.5H26z\"/><path d=\"M16 24h12\"/><path d=\"M14 21v6M33 21v6\"/><path d=\"M28 21l4 3-4 3\"/><path d=\"M32 30v8M28 34h8\"/>",
+    "accent": "plus"
   },
   "keywords": "rename batch rename bulk rename numbering pattern find replace filenames"
 }

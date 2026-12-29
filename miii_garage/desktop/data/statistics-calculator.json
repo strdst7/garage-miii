@@ -5,8 +5,10 @@
   "cat": "data",
   "icon": {
     "base": "table",
-    "motif": "chart",
-    "anim": "bars"
+    "motif": "stats",
+    "anim": "bars",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"11\" rx=\"2\"/><path d=\"M26 30h14M26 33.5h14M33 26v11\"/><path d=\"M15 30h18\"/><path d=\"M15 26l4-6 4 4 6-8\"/><circle cx=\"29\" cy=\"16\" r=\"1.6\"/><path d=\"M31 34h4M33 31v6M37 37h.1\"/>",
+    "accent": "num"
   },
   "keywords": "statistics mean median mode standard deviation variance"
 }

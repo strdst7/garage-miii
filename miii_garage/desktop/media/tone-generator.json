@@ -5,8 +5,10 @@
   "cat": "media",
   "icon": {
     "base": "media",
-    "motif": "wave",
-    "anim": "eq"
+    "motif": "waveq",
+    "anim": "eq",
+    "svg": "<rect x=\"25\" y=\"26\" width=\"16\" height=\"11\" rx=\"2.5\"/><path d=\"M25 29.6h16\" stroke-dasharray=\"1 2.4\"/><path d=\"M15 24c2-5 4-5 6 0s4 5 6 0 4-5 6 0 4 5 6 0\"/>",
+    "accent": "none"
   },
   "keywords": "tone generator frequency generator sine wave test tone 440 hz hearing test"
 }

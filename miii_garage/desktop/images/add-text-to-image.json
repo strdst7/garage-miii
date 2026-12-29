@@ -6,7 +6,9 @@
   "icon": {
     "base": "img",
     "motif": "text",
-    "anim": "pulse"
+    "anim": "draw",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"11\" rx=\"2.5\"/><circle cx=\"30\" cy=\"30\" r=\"1.4\"/><path d=\"M17 19h14M24 19v14M21 33h6\"/>",
+    "accent": "none"
   },
   "keywords": "add text text on image write on photo text overlay photo text"
 }

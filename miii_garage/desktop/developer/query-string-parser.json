@@ -4,9 +4,11 @@
   "desc": "See every parameter in a URL, decoded",
   "cat": "developer",
   "icon": {
-    "base": "code",
-    "motif": "globe",
-    "anim": "spin"
+    "base": "globeNone",
+    "motif": "tree",
+    "anim": "peek",
+    "svg": "<circle cx=\"35\" cy=\"35\" r=\"7\"/><path d=\"M28 35h14M35 28c2.2 2.4 2.2 11.6 0 14\"/><path d=\"M15 17h5M15 24h5M15 31h5\"/><path d=\"M24 17h9M24 24h9M24 31h9\" /><path d=\"M20 17v14\" stroke-dasharray=\"1 3\"/>",
+    "accent": "none"
   },
   "keywords": "query string parser parse query url params"
 }

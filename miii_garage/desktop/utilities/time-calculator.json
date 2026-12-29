@@ -4,9 +4,11 @@
   "desc": "Add and subtract hours, minutes and seconds",
   "cat": "utilities",
   "icon": {
-    "base": "dial",
-    "motif": "clock",
-    "anim": "tick"
+    "base": "clock",
+    "motif": "plus",
+    "anim": "tick",
+    "svg": "<circle cx=\"35\" cy=\"35\" r=\"7.5\"/><path d=\"M35 31v4l2.6 1.6\"/><path d=\"M24 16v16M16 24h16\"/>",
+    "accent": "none"
   },
   "keywords": "time calculator add time hours minutes duration timesheet"
 }

@@ -6,7 +6,9 @@
   "icon": {
     "base": "code",
     "motif": "dots",
-    "anim": "fade"
+    "anim": "fade",
+    "svg": "<path d=\"M19 35l-5 5.5 5 5.5M29 35l5 5.5-5 5.5\" transform=\"translate(0,-12) scale(.86) translate(3,10)\"/><circle cx=\"18\" cy=\"19\" r=\"2\"/><circle cx=\"24\" cy=\"24\" r=\"2\"/><circle cx=\"30\" cy=\"29\" r=\"2\"/><circle cx=\"30\" cy=\"19\" r=\"2\"/><circle cx=\"18\" cy=\"29\" r=\"2\"/>",
+    "accent": "none"
   },
   "keywords": "uuid guid id random generate v4"
 }

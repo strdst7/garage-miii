@@ -5,8 +5,10 @@
   "cat": "utilities",
   "icon": {
     "base": "dial",
-    "motif": "percent",
-    "anim": "pulse"
+    "motif": "billset",
+    "anim": "bars",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"14\" rx=\"4.5\"/><rect x=\"14\" y=\"18\" width=\"20\" height=\"13\" rx=\"2\"/><circle cx=\"24\" cy=\"24.5\" r=\"3.4\"/>",
+    "accent": "none"
   },
   "keywords": "loan mortgage payment amortization interest schedule"
 }

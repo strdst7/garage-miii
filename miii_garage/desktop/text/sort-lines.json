@@ -5,8 +5,10 @@
   "cat": "text",
   "icon": {
     "base": "page",
-    "motif": "sort",
-    "anim": "bob"
+    "motif": "sortaz",
+    "anim": "swap",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><path d=\"M17 17v14M14 28l3 3 3-3\"/><path d=\"M24 18h9M24 24h7M24 30h5\"/>",
+    "accent": "none"
   },
   "keywords": "sort lines alphabetize order"
 }

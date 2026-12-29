@@ -4,9 +4,11 @@
   "desc": "Record your screen, a window or a tab, with mic and system audio",
   "cat": "media",
   "icon": {
-    "base": "media",
-    "motif": "mic",
-    "anim": "pulse"
+    "base": "window",
+    "motif": "screen",
+    "anim": "pulse",
+    "svg": "<rect x=\"25\" y=\"26\" width=\"16\" height=\"12\" rx=\"2\"/><path d=\"M25 29.5h16\"/><circle cx=\"27.6\" cy=\"27.8\" r=\".8\" fill=\"currentColor\"/><rect x=\"12\" y=\"15\" width=\"24\" height=\"15\" rx=\"2\"/><path d=\"M20 34h8M24 30v4\"/><circle cx=\"24\" cy=\"22.5\" r=\"2.4\"/><circle cx=\"34\" cy=\"33\" r=\"3.4\"/><circle cx=\"34\" cy=\"33\" r=\"5.4\" stroke-dasharray=\"1 3\"/>",
+    "accent": "record"
   },
   "keywords": "screen recorder record screen screen capture screencast record tab loom"
 }

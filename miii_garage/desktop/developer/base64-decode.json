@@ -5,8 +5,10 @@
   "cat": "developer",
   "icon": {
     "base": "code",
-    "motif": "swap",
-    "anim": "swap"
+    "motif": "encode",
+    "anim": "swap",
+    "svg": "<path d=\"M19 35l-5 5.5 5 5.5M29 35l5 5.5-5 5.5\" transform=\"translate(0,-12) scale(.86) translate(3,10)\"/><path d=\"M13 24h7M24 24h11M20 21l-4 3 4 3M28 21l4 3-4 3\"/><path d=\"M38 33h-8M34 29l-4 4 4 4\"/>",
+    "accent": "arrowback"
   },
   "keywords": "base64 decode atob decode data url to file"
 }

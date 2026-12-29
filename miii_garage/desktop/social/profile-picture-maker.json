@@ -5,8 +5,10 @@
   "cat": "social",
   "icon": {
     "base": "bubble",
-    "motif": "image",
-    "anim": "pulse"
+    "motif": "avatar",
+    "anim": "pop",
+    "svg": "<path d=\"M28 26h12a2.5 2.5 0 012.5 2.5v6a2.5 2.5 0 01-2.5 2.5h-5l-5 4v-4h-2a2.5 2.5 0 01-2.5-2.5v-6A2.5 2.5 0 0128 26z\"/><circle cx=\"24\" cy=\"21\" r=\"5\"/><path d=\"M15 33a9 9 0 0118 0\"/><path d=\"M34 29l1.6 3.4 3.4.6-2.5 2.4.6 3.4-3.1-1.7-3.1 1.7.6-3.4-2.5-2.4 3.4-.6z\"/>",
+    "accent": "star"
   },
   "keywords": "profile picture avatar pfp round circle crop social"
 }

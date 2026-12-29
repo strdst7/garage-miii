@@ -5,8 +5,10 @@
   "cat": "text",
   "icon": {
     "base": "page",
-    "motif": "text",
-    "anim": "pulse"
+    "motif": "textlines",
+    "anim": "draw",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><path d=\"M16 20h16M16 24h16M16 28h10\"/><path d=\"M31 31l6 6M37 31l-6 6\"/>",
+    "accent": "xmark"
   },
   "keywords": "strikethrough cross out text strike text underline text"
 }

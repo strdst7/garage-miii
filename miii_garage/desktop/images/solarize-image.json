@@ -5,8 +5,10 @@
   "cat": "images",
   "icon": {
     "base": "img",
-    "motif": "swatch",
-    "anim": "pulse"
+    "motif": "sun",
+    "anim": "turn",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"11\" rx=\"2.5\"/><circle cx=\"30\" cy=\"30\" r=\"1.4\"/><circle cx=\"24\" cy=\"24\" r=\"5\"/><path d=\"M24 14v3M24 31v3M14 24h3M31 24h3M17 17l2 2M29 29l2 2M31 17l-2 2M19 29l-2 2\"/>",
+    "accent": "none"
   },
   "keywords": "solarize sabattier psychedelic"
 }

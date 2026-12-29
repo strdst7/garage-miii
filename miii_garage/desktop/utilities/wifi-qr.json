@@ -5,8 +5,10 @@
   "cat": "utilities",
   "icon": {
     "base": "dial",
-    "motif": "qr",
-    "anim": "fade"
+    "motif": "qrcode-wifi",
+    "anim": "pop",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"14\" rx=\"4.5\"/><path d=\"M20 30a6 6 0 016-6M17 33a10 10 0 0110-10\"/><circle cx=\"20\" cy=\"30\" r=\"1.4\" fill=\"currentColor\"/><rect x=\"27\" y=\"17\" width=\"7\" height=\"7\" rx=\"1\"/>",
+    "accent": "none"
   },
   "keywords": "wifi qr wi-fi network password guest"
 }

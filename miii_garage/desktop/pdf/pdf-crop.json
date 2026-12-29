@@ -5,8 +5,10 @@
   "cat": "pdf",
   "icon": {
     "base": "page",
-    "motif": "crop",
-    "anim": "crop"
+    "motif": "cropmarks",
+    "anim": "crop",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><path d=\"M13 20V13h7M35 13h-7M13 28v7h7M35 35h-7\"/><rect x=\"20\" y=\"20\" width=\"8\" height=\"8\" rx=\"1.5\"/>",
+    "accent": "none"
   },
   "keywords": "crop pdf trim pdf remove margins cut pdf margins crop box white space"
 }

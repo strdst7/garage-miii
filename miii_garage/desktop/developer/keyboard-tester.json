@@ -5,8 +5,10 @@
   "cat": "developer",
   "icon": {
     "base": "code",
-    "motif": "info",
-    "anim": "pulse"
+    "motif": "keyboard",
+    "anim": "pop",
+    "svg": "<path d=\"M19 35l-5 5.5 5 5.5M29 35l5 5.5-5 5.5\" transform=\"translate(0,-12) scale(.86) translate(3,10)\"/><rect x=\"12\" y=\"18\" width=\"24\" height=\"13\" rx=\"2.5\"/><path d=\"M16 22h.1M20 22h.1M28 22h.1M32 22h.1M16 27h12\"/>",
+    "accent": "none"
   },
   "keywords": "keyboard keycode event.key event.code shortcuts keyboard shortcut reference"
 }

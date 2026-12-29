@@ -5,8 +5,10 @@
   "cat": "security",
   "icon": {
     "base": "shield",
-    "motif": "key",
-    "anim": "turn"
+    "motif": "padlock",
+    "anim": "turn",
+    "svg": "<path d=\"M33 24l8 2.8v6c0 4.8-4 8.4-8 10.4-4-2-8-5.6-8-10.4v-6z\" transform=\"scale(.92) translate(2.6,1.6)\"/><rect x=\"18\" y=\"22\" width=\"12\" height=\"10\" rx=\"2\"/><path d=\"M21 22v-4a3 3 0 016 0v4\"/><path d=\"M24 26v2\"/><path d=\"M32 30v8M28 34h8\"/>",
+    "accent": "plus"
   },
   "keywords": "rsa key rsa 2048 rsa 4096 pem key openssl genrsa pkcs8"
 }

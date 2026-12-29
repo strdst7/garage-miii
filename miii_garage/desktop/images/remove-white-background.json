@@ -5,8 +5,10 @@
   "cat": "images",
   "icon": {
     "base": "img",
-    "motif": "sparkle",
-    "anim": "twinkle"
+    "motif": "checker",
+    "anim": "pop",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"11\" rx=\"2.5\"/><circle cx=\"30\" cy=\"30\" r=\"1.4\"/><path d=\"M16 16h8v8h-8zM24 24h8v8h-8z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M16 16h16v16H16z\"/><path d=\"M38 33h-8M34 29l-4 4 4 4\"/>",
+    "accent": "arrowback"
   },
   "keywords": "remove white background white to transparent logo transparent make white transparent"
 }

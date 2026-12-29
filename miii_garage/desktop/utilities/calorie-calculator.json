@@ -5,8 +5,10 @@
   "cat": "utilities",
   "icon": {
     "base": "dial",
-    "motif": "percent",
-    "anim": "pulse"
+    "motif": "flame",
+    "anim": "pulse",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"14\" rx=\"4.5\"/><path d=\"M24 32c-4 0-7-3-7-7 0-5 4-6 5-10 3 3 4 5 4 7 1-1 2-2 2-3 2 2 3 4 3 6 0 4-3 7-7 7z\"/>",
+    "accent": "none"
   },
   "keywords": "calories tdee bmr calorie calculator maintenance calories mifflin"
 }

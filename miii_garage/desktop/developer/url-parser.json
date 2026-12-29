@@ -4,9 +4,11 @@
   "desc": "Break a URL into protocol, host, path, query and fragment",
   "cat": "developer",
   "icon": {
-    "base": "code",
-    "motif": "globe",
-    "anim": "spin"
+    "base": "globeNone",
+    "motif": "inspect",
+    "anim": "peek",
+    "svg": "<circle cx=\"35\" cy=\"35\" r=\"7\"/><path d=\"M28 35h14M35 28c2.2 2.4 2.2 11.6 0 14\"/><circle cx=\"22\" cy=\"22\" r=\"6.5\"/><path d=\"M27 27l5.5 5.5\"/><path d=\"M19 22h6M22 19v6\"/>",
+    "accent": "none"
   },
   "keywords": "url parser parse url query string url components host"
 }

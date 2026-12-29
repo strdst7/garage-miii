@@ -5,8 +5,10 @@
   "cat": "data",
   "icon": {
     "base": "table",
-    "motif": "chart",
-    "anim": "bars"
+    "motif": "missing",
+    "anim": "fade",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"11\" rx=\"2\"/><path d=\"M26 30h14M26 33.5h14M33 26v11\"/><rect x=\"15\" y=\"15\" width=\"8\" height=\"8\" rx=\"1.5\"/><rect x=\"25\" y=\"15\" width=\"8\" height=\"8\" rx=\"1.5\" stroke-dasharray=\"2 2\"/><rect x=\"15\" y=\"25\" width=\"8\" height=\"8\" rx=\"1.5\" stroke-dasharray=\"2 2\"/><rect x=\"25\" y=\"25\" width=\"8\" height=\"8\" rx=\"1.5\"/><path d=\"M34 30l2 2 4-4\"/>",
+    "accent": "warn"
   },
   "keywords": "missing empty null blank completeness data quality"
 }

@@ -4,9 +4,11 @@
   "desc": "Flatten JSON arrays into a spreadsheet",
   "cat": "data",
   "icon": {
-    "base": "table",
-    "motif": "swap",
-    "anim": "swap"
+    "base": "brace",
+    "motif": "table",
+    "anim": "swap",
+    "svg": "<path d=\"M30 27c-2 0-2 2-2 3.5s-.5 2.5-2 2.5 2 1 2 2.5 0 3.5 2 3.5\"/><rect x=\"16\" y=\"16\" width=\"16\" height=\"16\" rx=\"2\"/><path d=\"M16 22h16M16 28h16M24 16v16\"/><path d=\"M30 32h8l-3-3M38 36h-8l3 3\"/>",
+    "accent": "swap"
   },
   "keywords": "json to csv flatten spreadsheet export excel"
 }

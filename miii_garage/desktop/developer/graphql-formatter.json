@@ -4,9 +4,11 @@
   "desc": "Pretty-print, indent or minify GraphQL queries, mutations and SDL schemas in your browser",
   "cat": "developer",
   "icon": {
-    "base": "code",
-    "motif": "list",
-    "anim": "bars"
+    "base": "brace",
+    "motif": "node",
+    "anim": "draw",
+    "svg": "<path d=\"M30 27c-2 0-2 2-2 3.5s-.5 2.5-2 2.5 2 1 2 2.5 0 3.5 2 3.5\"/><circle cx=\"17\" cy=\"18\" r=\"3\"/><circle cx=\"31\" cy=\"24\" r=\"3\"/><circle cx=\"17\" cy=\"31\" r=\"3\"/><path d=\"M20 18h8v6M20 31h8v-7\"/>",
+    "accent": "none"
   },
   "keywords": "graphql formatter graphql beautifier graphql minifier gql pretty print"
 }

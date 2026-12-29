@@ -4,9 +4,11 @@
   "desc": "Cost per click",
   "cat": "business",
   "icon": {
-    "base": "receipt",
-    "motif": "percent",
-    "anim": "pulse"
+    "base": "table",
+    "motif": "coin",
+    "anim": "bars",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"11\" rx=\"2\"/><path d=\"M26 30h14M26 33.5h14M33 26v11\"/><circle cx=\"24\" cy=\"24\" r=\"9\"/><path d=\"M24 18v12M21 21h4.5a2 2 0 010 4H22a2 2 0 000 4h5\"/><path d=\"M21 16l-2 16M29 16l-2 16M16 21h16M15 28h16\"/><path d=\"M31 34h4M33 31v6M37 37h.1\"/>",
+    "accent": "num"
   },
   "keywords": "cpc cost per click ppc ads"
 }

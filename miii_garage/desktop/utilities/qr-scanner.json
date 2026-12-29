@@ -5,8 +5,10 @@
   "cat": "utilities",
   "icon": {
     "base": "dial",
-    "motif": "qr",
-    "anim": "fade"
+    "motif": "qrcorners",
+    "anim": "peek",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"14\" rx=\"4.5\"/><path d=\"M18 15h-3v3M30 15h3v3M18 33h-3v-3M30 33h3v-3\"/><rect x=\"20\" y=\"20\" width=\"8\" height=\"8\"/><path d=\"M30 34c1.5-2.5 5-2.5 7 0-2 2.5-5.5 2.5-7 0z\"/><circle cx=\"33.5\" cy=\"34\" r=\"1.2\"/>",
+    "accent": "eye2"
   },
   "keywords": "qr scanner scan read qr decode qr camera"
 }

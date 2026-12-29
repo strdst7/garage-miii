@@ -5,8 +5,10 @@
   "cat": "media",
   "icon": {
     "base": "media",
-    "motif": "scissors",
-    "anim": "snip"
+    "motif": "film",
+    "anim": "crop",
+    "svg": "<rect x=\"25\" y=\"26\" width=\"16\" height=\"11\" rx=\"2.5\"/><path d=\"M25 29.6h16\" stroke-dasharray=\"1 2.4\"/><rect x=\"13\" y=\"16\" width=\"22\" height=\"16\" rx=\"2.5\"/><path d=\"M18 16v16M30 16v16M13 20h5M13 28h5M30 20h5M30 28h5\"/><path d=\"M14 24h20\"/><path d=\"M18 18v12M30 18v12\" stroke-dasharray=\"2 2\"/><circle cx=\"31\" cy=\"31\" r=\"1.8\"/><circle cx=\"31\" cy=\"37\" r=\"1.8\"/><path d=\"M32.5 32.2l4.5 3.6\"/>",
+    "accent": "scissors"
   },
   "keywords": "trim video cut video clip video shorten video"
 }

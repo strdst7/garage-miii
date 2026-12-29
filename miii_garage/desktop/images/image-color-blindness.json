@@ -5,8 +5,10 @@
   "cat": "images",
   "icon": {
     "base": "img",
-    "motif": "dots",
-    "anim": "fade"
+    "motif": "contrast",
+    "anim": "blink",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"11\" rx=\"2.5\"/><circle cx=\"30\" cy=\"30\" r=\"1.4\"/><circle cx=\"24\" cy=\"24\" r=\"9\"/><path d=\"M24 15v18\" /><path d=\"M24 15a9 9 0 010 18z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M30 34c1.5-2.5 5-2.5 7 0-2 2.5-5.5 2.5-7 0z\"/><circle cx=\"33.5\" cy=\"34\" r=\"1.2\"/>",
+    "accent": "eye2"
   },
   "keywords": "color blind accessibility chart colors"
 }

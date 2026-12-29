@@ -5,8 +5,10 @@
   "cat": "pdf",
   "icon": {
     "base": "page",
-    "motif": "swap",
-    "anim": "swap"
+    "motif": "image",
+    "anim": "swap",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><rect x=\"13\" y=\"16\" width=\"22\" height=\"16\" rx=\"2.5\" fill=\"currentColor\" opacity=\".12\"/><rect x=\"13\" y=\"16\" width=\"22\" height=\"16\" rx=\"2.5\"/><circle cx=\"18.5\" cy=\"21\" r=\"1.8\" fill=\"currentColor\"/><path d=\"M14.5 30l6-6.5 4.5 4 4-3.5 5.5 6\"/><path d=\"M30 33h8M32 31l-2 2 2 2M36 31l2 2-2 2\"/>",
+    "accent": "arrowsboth"
   },
   "keywords": "pdf to png pdf to jpg render rasterize convert export pages"
 }

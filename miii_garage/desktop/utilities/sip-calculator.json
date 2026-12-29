@@ -5,8 +5,10 @@
   "cat": "utilities",
   "icon": {
     "base": "dial",
-    "motif": "calc",
-    "anim": "pulse"
+    "motif": "calendar",
+    "anim": "bars",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"14\" rx=\"4.5\"/><rect x=\"15\" y=\"13\" width=\"18\" height=\"17\" rx=\"2.5\"/><path d=\"M15 19h18M20 10v5M28 10v5M18 24h3M24 24h3M18 27h3\"/><path d=\"M15 31l6-7 5 4 7-9\"/><path d=\"M29 19h4v4\"/>",
+    "accent": "none"
   },
   "keywords": "sip systematic investment mutual fund monthly investment future value"
 }

@@ -5,8 +5,10 @@
   "cat": "data",
   "icon": {
     "base": "table",
-    "motif": "split",
-    "anim": "out"
+    "motif": "split2",
+    "anim": "out",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"11\" rx=\"2\"/><path d=\"M26 30h14M26 33.5h14M33 26v11\"/><path d=\"M14 16h6v16h-6zM28 16h6v16h-6z\"/><path d=\"M24 12v24\" stroke-dasharray=\"1 4\"/>",
+    "accent": "none"
   },
   "keywords": "split column separate delimiter first last name"
 }

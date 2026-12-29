@@ -5,8 +5,10 @@
   "cat": "security",
   "icon": {
     "base": "shield",
-    "motif": "dots",
-    "anim": "fade"
+    "motif": "hexid",
+    "anim": "fade",
+    "svg": "<path d=\"M33 24l8 2.8v6c0 4.8-4 8.4-8 10.4-4-2-8-5.6-8-10.4v-6z\" transform=\"scale(.92) translate(2.6,1.6)\"/><path d=\"M24 14l9 5v10l-9 5-9-5V19z\"/><path d=\"M21 22h6M21 26h4\"/>",
+    "accent": "none"
   },
   "keywords": "random hex hex string token nonce"
 }

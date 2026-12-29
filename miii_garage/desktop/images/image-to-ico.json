@@ -4,9 +4,11 @@
   "desc": "Convert PNG, JPG or SVG to a multi-size .ico file",
   "cat": "images",
   "icon": {
-    "base": "img",
-    "motif": "star",
-    "anim": "twinkle"
+    "base": "window",
+    "motif": "image",
+    "anim": "swap",
+    "svg": "<rect x=\"25\" y=\"26\" width=\"16\" height=\"12\" rx=\"2\"/><path d=\"M25 29.5h16\"/><circle cx=\"27.6\" cy=\"27.8\" r=\".8\" fill=\"currentColor\"/><rect x=\"13\" y=\"16\" width=\"22\" height=\"16\" rx=\"2.5\" fill=\"currentColor\" opacity=\".12\"/><rect x=\"13\" y=\"16\" width=\"22\" height=\"16\" rx=\"2.5\"/><circle cx=\"18.5\" cy=\"21\" r=\"1.8\" fill=\"currentColor\"/><path d=\"M14.5 30l6-6.5 4.5 4 4-3.5 5.5 6\"/><path d=\"M30 32h8l-3-3M38 36h-8l3 3\"/>",
+    "accent": "swap"
   },
   "keywords": "png to ico jpg to ico svg to ico ico converter icon file windows icon"
 }

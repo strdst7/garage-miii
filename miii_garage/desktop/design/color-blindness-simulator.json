@@ -5,8 +5,10 @@
   "cat": "design",
   "icon": {
     "base": "palette",
-    "motif": "half",
-    "anim": "blink"
+    "motif": "contrast",
+    "anim": "blink",
+    "svg": "<path d=\"M31 25c4 0 6.5 2.6 6.5 6 0 1.8-1.2 2.4-2.6 2.4h-1.3a1.4 1.4 0 000 2.8c.5 1.4-.4 2.4-2.2 2.4-3.8 0-6.5-2.8-6.5-6C25 28 27.5 25 31 25z\"/><circle cx=\"24\" cy=\"24\" r=\"9\"/><path d=\"M24 15v18\" /><path d=\"M24 15a9 9 0 010 18z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M30 34c1.5-2.5 5-2.5 7 0-2 2.5-5.5 2.5-7 0z\"/><circle cx=\"33.5\" cy=\"34\" r=\"1.2\"/>",
+    "accent": "eye2"
   },
   "keywords": "color blindness colorblind deuteranopia protanopia tritanopia achromatopsia"
 }

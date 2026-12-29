@@ -4,9 +4,11 @@
   "desc": "Days, weeks and business days between dates",
   "cat": "utilities",
   "icon": {
-    "base": "dial",
-    "motif": "clock",
-    "anim": "tick"
+    "base": "calendar",
+    "motif": "arrowsboth",
+    "anim": "swap",
+    "svg": "<rect x=\"26\" y=\"27\" width=\"14\" height=\"12\" rx=\"2\"/><path d=\"M26 31h14M30 24.5v3M36 24.5v3\"/><path d=\"M15 24h18M20 20l-4 4 4 4M28 20l4 4-4 4\"/>",
+    "accent": "none"
   },
   "keywords": "date difference days between age countdown business days add days"
 }

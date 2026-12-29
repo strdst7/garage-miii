@@ -5,8 +5,10 @@
   "cat": "images",
   "icon": {
     "base": "img",
-    "motif": "watermark",
-    "anim": "drop"
+    "motif": "waterdrop",
+    "anim": "drop",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"11\" rx=\"2.5\"/><circle cx=\"30\" cy=\"30\" r=\"1.4\"/><path d=\"M24 14c4.5 5.5 7 9 7 11.5a7 7 0 01-14 0C17 23 19.5 19.5 24 14z\"/>",
+    "accent": "none"
   },
   "keywords": "watermark stamp copyright brand logo protect"
 }

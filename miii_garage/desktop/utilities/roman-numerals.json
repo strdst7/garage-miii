@@ -5,8 +5,10 @@
   "cat": "utilities",
   "icon": {
     "base": "dial",
-    "motif": "swap",
-    "anim": "swap"
+    "motif": "rom",
+    "anim": "draw",
+    "svg": "<rect x=\"26\" y=\"26\" width=\"14\" height=\"14\" rx=\"4.5\"/><path d=\"M16 31V18l4 7 4-7v13\"/><path d=\"M28 31V18M28 18h3a3 3 0 010 6h-3\"/>",
+    "accent": "none"
   },
   "keywords": "roman numerals roman numeral converter mmxxiv number to roman"
 }

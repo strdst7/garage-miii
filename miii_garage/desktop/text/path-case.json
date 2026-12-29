@@ -5,8 +5,10 @@
   "cat": "text",
   "icon": {
     "base": "page",
-    "motif": "text",
-    "anim": "pulse"
+    "motif": "fmt-braces",
+    "anim": "draw",
+    "svg": "<path d=\"M27 20h6.5l3.5 3.5V40H27z\"/><path d=\"M33.5 20v3.5H37\"/><path d=\"M19 17c-2 .8-2 3-2 7s0 6.2-2 7M29 17c2 .8 2 3 2 7s0 6.2 2 7\"/><path d=\"M30 33h8M34 29l4 4-4 4\"/>",
+    "accent": "arrow"
   },
   "keywords": "path/case case convert variable name path"
 }
