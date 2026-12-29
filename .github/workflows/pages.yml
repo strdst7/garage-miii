@@ -1,3 +1,4 @@
+
 name: Deploy to GitHub Pages
 
 on:
@@ -29,6 +30,13 @@ jobs:
 
       - name: Fetch the large WASM binaries (not stored in git)
         run: node remake/fetch-wasm-assets.mjs
+
+      # site/tools/, site/gm-explorer.json and site/search-index.json are build
+      # output: regenerate them from the one-JSON-per-tool source of truth.
+      - name: Build the tool pages and data from miii_garage/desktop
+        run: |
+          python3 remake/build-tools-data.py
+          python3 remake/build-pages.py
 
       - name: Build the /garage-miii/ sub-path copy
         run: python3 remake/build-gh-pages.py docs /garage-miii
