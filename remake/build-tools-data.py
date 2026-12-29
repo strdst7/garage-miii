@@ -36,23 +36,13 @@ CATS = ["images", "pdf", "data", "developer", "text", "design", "files",
 
 
 def icon_for(t, ticons):
-    """(base, motif, anim) from remake/tool-icons.json rules."""
-    rules = {c: [(re.compile(p, re.I), m) for p, m in v] for c, v in ticons["rules"].items()}
-    ov = ticons.get("overrides", {})
-    name, desc, cat = t["n"], t["d"], t["c"]
-    mot = ov.get(name)
-    if not mot:
-        for src in (name, name + " " + desc + " " + t.get("k", "")):
-            for rx, m in rules.get(cat, []):
-                if rx.search(src):
-                    mot = m
-                    break
-            if mot:
-                break
-    mot = mot or ticons["catFallback"].get(cat, "plain")
-    base = ticons["catBase"].get(cat, "page")
-    anim = ticons["motifs"].get(mot, {}).get("anim", "bob")
-    return base, mot, anim
+    """(base, motif, anim, svg) — authored per tool in remake/icon-table.py."""
+    ic = t.get("icon") or {}
+    art = ticons.get("tools", {}).get(t["id"]) or {}
+    return (ic.get("base") or art.get("base") or "page",
+            ic.get("motif") or art.get("motif") or "plain",
+            ic.get("anim") or art.get("anim") or "bob",
+            ic.get("svg") or art.get("svg") or "")
 
 
 def boot():
@@ -107,7 +97,7 @@ def main():
         delay = (sum(ord(ch) for ch in t["id"]) % 14) * 0.11
         rows.append([t["id"], t["name"], t["desc"], t["cat"],
                      ic.get("base", "page"), ic.get("motif", "plain"),
-                     ic.get("anim", "bob"), round(delay, 2)])
+                     ic.get("anim", "bob"), round(delay, 2), ic.get("svg", "")])
     (SITE / "gm-explorer.json").write_text(json.dumps(rows, ensure_ascii=False) + "\n", encoding="utf8")
     print(f"garage tools: {len(tools)} files in {GARAGE.relative_to(ROOT)} (booted {w})")
 

@@ -56,6 +56,7 @@
   const APPS = [
     { id: "wasm-image-studio", name: "Image Converter", tag: "WASM", icon: "image", tint: "#2563EB", anim: "ink", route: "/tools/wasm-image-studio/", dock: true, cat: "images", pin: "wasm-image-studio" },
     { id: "wasm-pdf-studio", name: "PDF Converter", tag: "WASM", icon: "pdf", tint: "#E11D48", anim: "split", art: "split", route: "/tools/wasm-pdf-studio/", dock: true, cat: "pdf", pin: "wasm-pdf-studio" },
+    { id: "os-core", name: "OS Core", tag: "WASM", icon: "wasm", tint: "#0D9488", anim: "chip", custom: "core" },
     { id: "my-files", name: "My Files", tag: "", icon: "files", tint: "#16A34A", anim: "folder", art: "folder", custom: "files" },
     { id: "media", name: "Video & Audio", tag: "", icon: "media", tint: "#D946EF", anim: "wave", art: "wave", route: "/media/", dock: true, cat: "media" },
     { id: "text", name: "Text Tools", tag: "", icon: "text", tint: "#EAB308", anim: "type", art: "type", route: "/text/", dock: true, cat: "text" },
@@ -249,6 +250,14 @@
 
     const frame = el.querySelector("iframe");
     const load = el.querySelector(".gm-win-load");
+    if (app.custom === "core") {
+      frame.remove();
+      load.remove();
+      openWins.set(app.id, { app, el, frame: null, min: false, max: false });
+      mountCoreWindow(el);
+      refreshFiles();
+      return;
+    }
     if (app.custom === "files") {
       // Native window: the GMFS file manager (no iframe).
       frame.remove();
@@ -469,11 +478,15 @@
   let exPromise = null;
   const exData = () => (exPromise || (exPromise = fetch(url("gm-explorer.json")).then((r) => r.json()).catch(() => [])));
   const exIcon = (row, size) => {
-    const TI = window.GM_TOOL_ICONS || { bases: {}, motifs: {} };
-    const [, , , cat, base, motif, anim, delay] = row;
-    return `<span class="gm-ti gm-ex-ico${size === "lg" ? " gm-ti--lg" : ""}" data-c="${esc(cat)}" style="--d:${delay}s" aria-hidden="true">` +
-      `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">` +
-      (TI.bases[base] || "") + `<g class="gm-mot" data-a="${esc(anim)}">` + (TI.motifs[motif] || "") + `</g></svg></span>`;
+    const TI = window.GM_TOOL_ICONS || { map: {} };
+    const [id, , , , , , , , , svgArt] = row;
+    const meta = TI.map ? TI.map[id] : null;      // [base, motif, cat, anim, delay, svg]
+    const art = svgArt || (meta && meta[5]) || "";
+    const anim = (meta && meta[3]) || "bob";
+    const delay = (meta && meta[4]) || 0;
+    return `<span class="gm-ti gm-ex-ico${size === "lg" ? " gm-ti--lg" : ""}" data-c="${esc(row[3])}" style="--d:${delay}s" aria-hidden="true">` +
+      `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">` +
+      `<g class="gm-mot" data-a="${esc(anim)}">` + art + `</g></svg></span>`;
   };
   function openToolRow(row, host) {
     // the app's own WASM studio: the folder window turns into the converter window
@@ -613,6 +626,40 @@
         tag.after(badge);
       }
       render(rows);
+    });
+  }
+
+  /* ---------------- OS core panel (one wasm module for the whole desktop) ---------------- */
+  function mountCoreWindow(el) {
+    const body = el.querySelector(".gm-win-body");
+    body.innerHTML = `<div class="gm-core-pane">
+      <div class="gm-core-head"><strong>OS core</strong><span class="gm-core-badge">WebAssembly</span></div>
+      <dl class="gm-core-stats" data-core-stats><div><dt>Loading</dt><dd>…</dd></div></dl>
+      <label class="gm-core-run"><span>Run a tool in the core</span>
+        <select data-core-tool></select></label>
+      <textarea class="gm-core-in" data-core-in rows="4" placeholder="Paste text here…"></textarea>
+      <button type="button" class="gm-files-btn" data-core-go>Run in WASM</button>
+      <pre class="gm-core-out" data-core-out></pre>
+      <p class="gm-core-note">One module (<code>gm-core.wasm</code>) owns the file system and runs these tools. Nothing leaves the tab.</p>
+    </div>`;
+    const stats = body.querySelector("[data-core-stats]");
+    const sel = body.querySelector("[data-core-tool]");
+    const inp = body.querySelector("[data-core-in]");
+    const out = body.querySelector("[data-core-out]");
+    const go = body.querySelector("[data-core-go]");
+    if (!window.GM_CORE) { stats.innerHTML = "<div><dt>Core</dt><dd>not loaded</dd></div>"; return; }
+    GM_CORE.info().then((i) => {
+      stats.innerHTML = [
+        ["Version", i.version], ["Tools in core", i.tools],
+        ["Memory", (i.memory / 1048576).toFixed(1) + " MB"], ["Files held", i.vfs]
+      ].map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("");
+    });
+    sel.innerHTML = GM_CORE.tools.map((t) => `<option value="${t}">${t}</option>`).join("");
+    go.addEventListener("click", () => {
+      const t = sel.value;
+      if (!GM_CORE.has(t)) { out.textContent = "that tool is still JavaScript-only"; return; }
+      try { out.textContent = GM_CORE.runNow(t, inp.value); }
+      catch (e) { out.textContent = "error: " + e.message; }
     });
   }
 

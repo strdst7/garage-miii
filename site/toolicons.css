@@ -37,15 +37,26 @@
 .gm-mot[data-a="shake"]{animation-name:gm-a-shake}
 .gm-mot[data-a="blink"]{animation-name:gm-a-blink}
 .gm-mot[data-a="peek"]{animation-name:gm-a-peek}
-.gm-mot[data-a="tick"]{animation-name:gm-a-turn}
+.gm-mot[data-a="tick"]{animation-name:gm-a-tick;animation-duration:2s}
 .gm-mot[data-a="fade"]{animation-name:gm-a-fade}
-.gm-mot[data-a="bars"]{animation-name:gm-a-squeeze}
-.gm-mot[data-a="swap"]{animation-name:gm-a-shake}
-.gm-mot[data-a="snip"]{animation-name:gm-a-wiggle}
+.gm-mot[data-a="bars"]{animation-name:gm-a-bars;animation-duration:1.9s}
+.gm-mot[data-a="swap"]{animation-name:gm-a-swap}
+.gm-mot[data-a="snip"]{animation-name:gm-a-snip}
 .gm-mot[data-a="twinkle"]{animation-name:gm-a-twinkle}
-.gm-mot[data-a="eq"]{animation-name:gm-a-squeeze}
-.gm-mot[data-a="open"]{animation-name:gm-a-out}
-.gm-mot[data-a="net"]{animation-name:gm-a-peek}
+.gm-mot[data-a="eq"]{animation-name:gm-a-eq;animation-duration:1.6s}
+.gm-mot[data-a="open"]{animation-name:gm-a-open}
+.gm-mot[data-a="net"]{animation-name:gm-a-net}
+.gm-mot[data-a="pop"]{animation-name:gm-a-pop;animation-timing-function:cubic-bezier(.34,1.56,.64,1)}
+.gm-mot[data-a="wipe"]{animation-name:gm-a-wipe}
+@keyframes gm-a-tick{0%,100%{transform:rotate(-13deg)}45%{transform:rotate(13deg)}}
+@keyframes gm-a-bars{0%,100%{transform:scaleY(.9)}50%{transform:scaleY(1.08)}}
+@keyframes gm-a-swap{0%,100%{transform:translateX(-2px)}50%{transform:translateX(2px)}}
+@keyframes gm-a-snip{0%,100%{transform:rotate(-12deg)}50%{transform:rotate(8deg)}}
+@keyframes gm-a-eq{0%,100%{transform:scaleY(.78)}40%{transform:scaleY(1.12)}}
+@keyframes gm-a-open{0%,100%{transform:scaleX(.92)}50%{transform:scaleX(1.08)}}
+@keyframes gm-a-net{0%,100%{transform:translate(1px,1px)}50%{transform:translate(-1px,-1px)}}
+@keyframes gm-a-pop{0%,100%{transform:scale(1)}55%{transform:scale(1.16)}}
+@keyframes gm-a-wipe{0%{opacity:1;transform:translateX(0)}55%{opacity:.42;transform:translateX(2.2px)}100%{opacity:1;transform:translateX(0)}}
 @keyframes gm-a-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-2.4px)}}
 @keyframes gm-a-drop{0%,100%{transform:translateY(-1px)}55%{transform:translateY(2.6px)}}
 @keyframes gm-a-out{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
