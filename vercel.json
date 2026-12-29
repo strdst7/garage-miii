@@ -3,5 +3,11 @@
   "framework": null,
   "installCommand": "npm install",
   "buildCommand": "npm run build",
-  "outputDirectory": "site"
+  "outputDirectory": "site",
+  "rewrites": [
+    {
+      "source": "/:cat(images|pdf|data|developer|text|design|files|utilities|business|social|security|media|wasm)/:tool",
+      "destination": "/tools/:tool"
+    }
+  ]
 }

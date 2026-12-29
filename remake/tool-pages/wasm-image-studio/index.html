@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-locale="en">
+<head>
+<script src="/_remake/runtime.js"></script>
+<script src="/embed.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Image Converter — Compress &amp; Convert to WebP, AVIF, JPEG, PNG Locally | Garage Miii</title>
+<meta name="description" content="Compress and convert images with WebAssembly codecs (mozjpeg, libwebp, libavif, squoosh PNG) right in your browser. Batch resize, compare sizes, zero uploads.">
+<link rel="canonical" href="/tools/wasm-image-studio/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link href="/_ext/fonts.googleapis.com/css2__4be0e2c8.css" rel="stylesheet">
+<link rel="stylesheet" href="/studios.css">
+<script src="/gmfs.js"></script>
+<script src="/theme-init.js"></script>
+</head>
+<body class="gm-studio">
+<header class="gm-studio-head">
+  <img src="/favicon.svg" width="30" height="30" alt="">
+  <span class="st-title">Image Converter <small>WASM · mozjpeg / libwebp / libavif / squoosh-png</small></span>
+  <nav>
+    <a class="st-hide-embed" href="/">Desktop</a>
+    <a class="st-hide-embed" href="/images/">Image tools</a>
+    <a class="st-hide-embed" href="/all-tools/">All tools</a>
+  </nav>
+</header>
+
+<main class="gm-studio-wrap">
+  <div>
+    <h1>Compress &amp; convert images with WebAssembly</h1>
+    <p class="st-lead">Drop JPEG, PNG, WebP or AVIF images and re-encode them with real WebAssembly codecs running inside this tab: MozJPEG for JPEG, libwebp for WebP, libavif for AVIF and squoosh&rsquo;s PNG encoder. Resize on the way out, compare before/after sizes, then download. Every file you convert is also saved to your desktop, so you can drag it straight into PDF Studio or another app. Nothing leaves your device.</p>
+  </div>
+
+  <div class="st-grid">
+    <section class="st-panel">
+      <h2>Images</h2>
+      <div class="st-drop" id="st-drop" tabindex="0" role="button" aria-label="Add images">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V5"/><path d="M7.5 9.5L12 5l4.5 4.5"/><path d="M4 15v3.5A1.5 1.5 0 0 0 5.5 20h13a1.5 1.5 0 0 0 1.5-1.5V15"/></svg>
+        <strong>Drop images here, or click to choose</strong>
+        <span>JPEG · PNG · WebP · AVIF · GIF · BMP — processed locally, batch friendly</span>
+        <input id="st-file" type="file" accept="image/*" multiple>
+      </div>
+      <div class="st-list" id="st-list" style="margin-top:14px"></div>
+      <p class="st-empty" id="st-empty">No images yet. Add a few files to see before/after sizes here.</p>
+    </section>
+
+    <aside class="st-panel">
+      <h2>Output settings</h2>
+      <label class="st-label" for="st-format">Format</label>
+      <select class="st-select" id="st-format">
+        <option value="webp" selected>WebP — libwebp WASM</option>
+        <option value="avif">AVIF — libavif WASM</option>
+        <option value="jpeg">JPEG — MozJPEG WASM</option>
+        <option value="png">PNG — squoosh-png WASM</option>
+      </select>
+
+      <label class="st-label" for="st-quality">Quality — <span id="st-quality-out">80</span></label>
+      <input class="st-range" id="st-quality" type="range" min="30" max="95" step="1" value="80">
+
+      <label class="st-label" for="st-maxside">Resize (longest side)</label>
+      <select class="st-select" id="st-maxside">
+        <option value="0" selected>Keep original size</option>
+        <option value="2560">2560 px</option>
+        <option value="1920">1920 px</option>
+        <option value="1280">1280 px</option>
+        <option value="800">800 px</option>
+      </select>
+
+      <label class="st-toggle"><input type="checkbox" id="st-lossless"> Lossless WebP (ignores quality)</label>
+
+      <div class="st-btn-row">
+        <button class="st-btn is-primary" id="st-convert" type="button">Convert all</button>
+        <button class="st-btn is-ghost is-sm" id="st-dlall" type="button">Download all</button>
+        <button class="st-btn is-ghost is-sm" id="st-clear" type="button">Clear</button>
+      </div>
+
+      <div class="st-stats">
+        <div class="st-stat"><span>Images</span><b id="st-stat-count">0</b></div>
+        <div class="st-stat"><span>Input</span><b id="st-stat-in">0 B</b></div>
+        <div class="st-stat"><span>Output</span><b id="st-stat-out">—</b></div>
+      </div>
+      <div class="st-stats" style="grid-template-columns:1fr">
+        <div class="st-stat"><span>Saved</span><b id="st-stat-saved">—</b></div>
+      </div>
+      <p class="st-note">AVIF gives the smallest files but takes longer; WebP is the fastest good default. Converted files download as <code>name.gm.ext</code>.</p>
+      <div class="st-alert" id="st-alert" hidden></div>
+    </aside>
+  </div>
+</main>
+
+<script type="module" src="/studios/image-studio.js"></script>
+</body>
+</html>

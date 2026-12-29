@@ -657,4 +657,29 @@ for _t in TOOLS:
     "map:" + json.dumps(_imap, ensure_ascii=False) + "};\n", encoding="utf8")
 
 # ---------- icon stylesheet data (motif art is inline in the pages; anim rules live in pages.css) ----------
+# ---------- 4. hand-built WASM studio pages ----------
+# site/tools/ is build output (gitignored), so the two hand-authored studio pages
+# live in remake/tool-pages/<id>/index.html and are copied in here.
+HAND = ROOT / "remake" / "tool-pages"
+_hand = 0
+for src in sorted(HAND.glob("*/index.html")):
+    dst = SITE / "tools" / src.parent.name / "index.html"
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    dst.write_text(src.read_text(encoding="utf8"), encoding="utf8")
+    _hand += 1
+print("studio pages copied:", _hand)
+
+# /tools/ itself has no index: send visitors to the All Tools hub (relative, so it
+# works under any sub-path on both GitHub Pages and Vercel).
+(SITE / "tools").mkdir(parents=True, exist_ok=True)
+(SITE / "tools" / "index.html").write_text(
+    "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\">"
+    "<title>All tools — Garage Miii</title>"
+    "<link rel=\"canonical\" href=\"../all-tools/\">"
+    "<meta http-equiv=\"refresh\" content=\"0; url=../all-tools/\">"
+    "<script>location.replace(\"../all-tools/\");</script></head>"
+    "<body><p>All tools live at <a href=\"../all-tools/\">All Tools</a>.</p></body></html>",
+    encoding="utf8",
+)
+
 print("pages built:", sum(1 for _ in SITE.rglob("index.html")))
