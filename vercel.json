@@ -6,7 +6,107 @@
   "outputDirectory": "site",
   "rewrites": [
     {
-      "source": "/:cat(images|pdf|data|developer|text|design|files|utilities|business|social|security|media|wasm)/:tool",
+      "source": "/images/:tool/",
+      "destination": "/tools/:tool/"
+    },
+    {
+      "source": "/images/:tool",
+      "destination": "/tools/:tool"
+    },
+    {
+      "source": "/pdf/:tool/",
+      "destination": "/tools/:tool/"
+    },
+    {
+      "source": "/pdf/:tool",
+      "destination": "/tools/:tool"
+    },
+    {
+      "source": "/data/:tool/",
+      "destination": "/tools/:tool/"
+    },
+    {
+      "source": "/data/:tool",
+      "destination": "/tools/:tool"
+    },
+    {
+      "source": "/developer/:tool/",
+      "destination": "/tools/:tool/"
+    },
+    {
+      "source": "/developer/:tool",
+      "destination": "/tools/:tool"
+    },
+    {
+      "source": "/text/:tool/",
+      "destination": "/tools/:tool/"
+    },
+    {
+      "source": "/text/:tool",
+      "destination": "/tools/:tool"
+    },
+    {
+      "source": "/design/:tool/",
+      "destination": "/tools/:tool/"
+    },
+    {
+      "source": "/design/:tool",
+      "destination": "/tools/:tool"
+    },
+    {
+      "source": "/files/:tool/",
+      "destination": "/tools/:tool/"
+    },
+    {
+      "source": "/files/:tool",
+      "destination": "/tools/:tool"
+    },
+    {
+      "source": "/utilities/:tool/",
+      "destination": "/tools/:tool/"
+    },
+    {
+      "source": "/utilities/:tool",
+      "destination": "/tools/:tool"
+    },
+    {
+      "source": "/business/:tool/",
+      "destination": "/tools/:tool/"
+    },
+    {
+      "source": "/business/:tool",
+      "destination": "/tools/:tool"
+    },
+    {
+      "source": "/social/:tool/",
+      "destination": "/tools/:tool/"
+    },
+    {
+      "source": "/social/:tool",
+      "destination": "/tools/:tool"
+    },
+    {
+      "source": "/security/:tool/",
+      "destination": "/tools/:tool/"
+    },
+    {
+      "source": "/security/:tool",
+      "destination": "/tools/:tool"
+    },
+    {
+      "source": "/media/:tool/",
+      "destination": "/tools/:tool/"
+    },
+    {
+      "source": "/media/:tool",
+      "destination": "/tools/:tool"
+    },
+    {
+      "source": "/wasm/:tool/",
+      "destination": "/tools/:tool/"
+    },
+    {
+      "source": "/wasm/:tool",
       "destination": "/tools/:tool"
     }
   ]
