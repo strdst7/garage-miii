@@ -169,11 +169,13 @@ Live: **<https://garage-miii.vercel.app>** (Vercel) and **<https://strdst7.githu
 
 ### Vercel
 
-`vercel.json` sets `framework: null`, `buildCommand: npm run build` (which runs `remake/fetch-wasm-assets.mjs`) and `outputDirectory: site`. Deploy with `vercel --prod`, or import the repo.
+`vercel.json` sets `framework: null`, `outputDirectory: site` and a `buildCommand` that runs the same chain CI does — `build-tool-icons.py && build-tools-data.py && build-pages.py && node fetch-wasm-assets.mjs` — because `site/tools/` is gitignored build output: a Vercel build that only fetches the wasm would serve a site with every `/tools/<id>/` page missing. The project is linked to the GitHub repo (Git integration), so **a push to `main` deploys Vercel by itself**; `vercel --prod` from the folder also works.
 
 `vercel.json` also carries **26 rewrites** so the old category-prefixed URLs work on Vercel too: `/<category>/<tool>/` → `/tools/<tool>/` (13 categories, generated both with and without the trailing slash, because Vercel does not normalise it before matching a rewrite). Example: `/pdf/pdf-merge/` → `/tools/pdf-merge/`.
 
 ### GitHub Pages
+
+> Pages **Source** must be **GitHub Actions** (Settings → Pages). With "Deploy from a branch" the built artifact is ignored and every `/garage-miii/tools/<id>/` URL 404s.
 
 GitHub Pages serves project sites from a sub-path (`/garage-miii/`), so absolute URLs have to be rewritten. `remake/build-gh-pages.py` does that and injects `window.__GM_BASE__`, which `desktop.js`, `gm-pages.js`, `gm-core-host.js` and the patched `_remake/runtime.js` respect (links, tool fetches, embedded API responses, window iframes, the wasm fetch).
 
@@ -347,7 +349,7 @@ node make-hero.mjs    # hero.png (1280×440) + sticker.png (720×280, transparen
 - **Placeholder domain.** `remake/remake.json` and a few metadata strings use `garage-miii.example` — replace with the real domain when available.
 - **Swap checklist 7%.** 27 of 370 homepage content slots are swapped to Garage Miii, so the captured homepage's long-form FAQ/comparison copy is still the original's writing; the generated sub-pages are written fresh for Garage Miii.
 - **Numerical copy.** Tool counts in copy (565) match the catalogue, not a live count of whichever tools load.
-- **Two hosts, one commit, manual deploys.** GitHub Pages deploys itself from `main` via Actions; Vercel is deployed from the CLI (`vercel --prod`) — the GitHub repo is not connected as a Vercel Git integration, so a push alone does not update `garage-miii.vercel.app`.
+- **Two hosts, one commit.** Both hosts deploy from `main`: GitHub Pages through `.github/workflows/pages.yml`, Vercel through its Git integration (whose `buildCommand` runs the same chain). Each build re-generates the 565 tool pages and fetches the 8.4 MB of WASM, so a deploy takes a few seconds longer than a plain static upload.
 
 ## Remake score
 
