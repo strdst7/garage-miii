@@ -16,3 +16,7 @@ REMAKE NOT DONE
   - Swap checklist: run `remake slots` then `remake board`
   - Live and private: run `remake ship` (after the last change)
 ```
+
+---
+
+Paste from `node <remake>/engine/bin/remake.mjs report`. The two open gates are the engine's own workflow: **Swap checklist** counts captured-homepage copy slots (this remake replaced the brand layer and generated fresh sub-pages instead), and **Live and private** is set only by `remake ship` (a passcode-gated deploy into the engine's own repo). Garage Miii is public and live on Vercel and GitHub Pages.

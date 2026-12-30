@@ -15,3 +15,7 @@ docs/
 site/wasm/pdfium/pdfium.wasm
 site/wasm/jsquash/avif/codec/enc/avif_enc.wasm
 site/tools/
+
+# Python bytecode from the icon authoring scripts
+__pycache__/
+core/target/

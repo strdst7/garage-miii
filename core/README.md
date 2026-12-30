@@ -6,11 +6,11 @@ any tool without copying it between containers — that is the whole reason this
 is a single core and not 565 separate modules.
 
 ```
-core/                 Rust crate (no_std, no wasm-bindgen, 41 KB .wasm)
+core/                 Rust crate (no_std, no wasm-bindgen, 70,302 B .wasm)
 ├─ src/lib.rs         VFS + tool implementations + the C ABI
 ├─ Cargo.toml
 site/wasm/gm-core.wasm        the built module (generated, committed)
-site/wasm/gm-core-host.js     ~200 lines of glue: memory growth, run(), vfs
+site/wasm/gm-core-host.js     glue (window.GM_CORE): memory growth, run(), vfs
 ```
 
 ## Build
@@ -19,7 +19,7 @@ site/wasm/gm-core-host.js     ~200 lines of glue: memory growth, run(), vfs
 cd core
 cargo build --release            # needs the wasm32-unknown-unknown target
 cp target/wasm32-unknown-unknown/release/gm_core.wasm ../site/wasm/gm-core.wasm
-node test-tools.mjs              # 38 tool assertions, all green
+node test-tools.mjs              # 49 tool assertions (38 + 11), all green
 node test-core.mjs               # VFS round-trip
 ```
 
