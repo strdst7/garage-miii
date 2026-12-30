@@ -2,7 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "installCommand": "npm install",
-  "buildCommand": "npm run build",
+  "buildCommand": "python3 remake/build-tool-icons.py && python3 remake/build-tools-data.py && python3 remake/build-pages.py && node remake/fetch-wasm-assets.mjs",
   "outputDirectory": "site",
   "rewrites": [
     {
